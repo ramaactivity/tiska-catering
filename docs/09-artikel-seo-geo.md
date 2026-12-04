@@ -111,6 +111,7 @@ venue/klien spesifik per wilayah tanpa data dari Rama. Kandidat berikutnya bila 
 5. Footer menambah tautan Kabar & Panduan Acara (artikel sebelumnya tidak punya tautan internal dari seluruh situs).
 6. `public/llms.txt` diganti route dinamis `app/llms.txt/route.ts` supaya daftar panduan ikut bertambah sendiri.
 7. (4 Des 2026, Rama) Label yang terlihat pengunjung = **"Artikel"** (menu atas, footer, judul halaman, breadcrumb, bagian di /kabar). Bukan "Panduan" (dikira kursus masak) dan bukan "Tips Acara". Alamat tetap `/panduan/...` supaya indeks Google tidak mulai dari nol.
+8. (4 Des 2026, Rama: "mubadzir dan redundant ada kabar dan artikel… kenapa ga digabung") Kabar **digabung** ke halaman Artikel: postingan Kabar dari /admin tampil sebagai kelompok "Kabar" paling atas di `/panduan`, menu & footer tidak lagi punya tautan Kabar, `/kabar` dialihkan permanen (308) ke `/panduan`. Detail `/kabar/<slug>` tetap hidup (alamat lama & indeks Google aman), tombol kembali + breadcrumb-nya mengarah ke Artikel. Versi EN `/en/news` tidak berubah (artikel panduan belum ada versi Inggris). Admin tetap menulis Kabar seperti biasa.
 
 ## Sampul artikel (4 Des 2026)
 

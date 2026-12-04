@@ -91,7 +91,7 @@ export default async function KabarDetail({ slug, lang }: { slug: string; lang: 
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: lang === "en" ? "Home" : "Beranda", item: lang === "en" ? `${SITE_URL}/en` : SITE_URL },
-      { "@type": "ListItem", position: 2, name: lang === "en" ? "News" : "Kabar", item: `${SITE_URL}${lang === "en" ? "/en/news" : "/kabar"}` },
+      { "@type": "ListItem", position: 2, name: lang === "en" ? "News" : "Artikel", item: `${SITE_URL}${lang === "en" ? "/en/news" : "/panduan"}` },
       { "@type": "ListItem", position: 3, name: post.judul, item: urlArtikel },
     ],
   };
@@ -200,7 +200,7 @@ export default async function KabarDetail({ slug, lang }: { slug: string; lang: 
             </a>
             <div className="mt-8">
               <Link
-                href={base(lang)}
+                href={lang === "en" ? "/en/news" : "/panduan"}
                 className="text-[12px] uppercase tracking-[0.2em] text-paper/55 transition-colors duration-300 hover:text-gold-soft"
               >
                 {ui.kembaliKabar}

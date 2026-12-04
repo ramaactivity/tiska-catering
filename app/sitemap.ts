@@ -42,9 +42,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...pair("/tentang", 0.7),
     ...pair("/menu", 0.8),
     ...pair("/galeri", 0.6),
-    ...pair("/kabar", 0.6).map((e) =>
-      kabarTerbaru ? { ...e, lastModified: kabarTerbaru } : e,
-    ),
+    // Daftar kabar ID digabung ke /panduan; daftar EN tetap di /en/news.
+    { url: `${SITE_URL}/en/news`, priority: 0.5, ...(kabarTerbaru && { lastModified: kabarTerbaru }) },
     // Panduan baru ada dalam Bahasa Indonesia — tanpa pasangan hreflang.
     { url: `${SITE_URL}/panduan`, priority: 0.7, ...(panduan[0] && { lastModified: panduan[0].terbit }) },
     ...panduan.map((p) => ({

@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/:path(.*\\.php)", destination: "/", permanent: true },
+      // Kabar digabung ke Artikel (Rama, 4 Des 2026): daftar kabar kini tampil di /panduan. Detail /kabar/<slug> tetap.
+      { source: "/kabar", destination: "/panduan", permanent: true },
       // Satu alamat resmi (tanpa www) agar Google tidak melihat situs kembar.
       {
         source: "/:path*",

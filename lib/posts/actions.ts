@@ -121,6 +121,7 @@ export async function seedPostsAction(): Promise<void> {
 function refreshPublic() {
   revalidatePath("/");
   revalidatePath("/kabar");
+  revalidatePath("/panduan");
   revalidatePath("/en");
   revalidatePath("/en/news");
   revalidatePath("/kabar/[slug]", "page");

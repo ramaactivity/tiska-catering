@@ -21,7 +21,6 @@ import PageHero from "@/components/sections/PageHero";
 import MenuKategori from "@/components/sections/MenuKategori";
 import GaleriRails from "@/components/sections/GaleriRails";
 import KabarGrid from "@/components/sections/KabarGrid";
-import { PanduanDiKabar } from "@/components/pages/Panduan";
 import { alternates, t, type Lang } from "@/lib/i18n";
 import { companyProfilePdf } from "@/lib/landing";
 import { getActiveBanners } from "@/lib/banners/store";
@@ -36,7 +35,8 @@ export function pageMetadata(
   lang: Lang,
 ): Metadata {
   const { title, description } = t(lang).seo[key];
-  const alt = alternates(`/${key}`, lang);
+  // Kabar (ID) sudah digabung ke /panduan, jadi daftar News (EN) tidak punya pasangan hreflang.
+  const alt = key === "kabar" ? { canonical: "/en/news" } : alternates(`/${key}`, lang);
   return {
     title,
     description,
@@ -220,7 +220,6 @@ export async function KabarPage({ lang }: { lang: Lang }) {
       <main>
         <PageHero eyebrow={kabarPage.eyebrow} judul={kabarPage.judul} intro={kabarPage.intro} />
         <KabarGrid posts={posts} lang={lang} />
-        {lang === "id" && <PanduanDiKabar />}
         <CTA photo={si.cta} lang={lang} />
       </main>
       <Footer lang={lang} />

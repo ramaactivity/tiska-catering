@@ -10,6 +10,7 @@ import Reveal from "@/components/motion/Reveal";
 import { waLink } from "@/lib/content";
 import { areas, landingPath, services } from "@/lib/landing";
 import { getSiteImages } from "@/lib/site-images";
+import { getPublishedPosts } from "@/lib/posts/store";
 import {
   KATEGORI_PANDUAN,
   fotoSampul,
@@ -57,11 +58,18 @@ export const panduanIndexMetadata: Metadata = {
 };
 
 export async function PanduanIndex() {
-  const [semua, si] = await Promise.all([panduanTayang(), getSiteImages()]);
-  const kelompok = KATEGORI_PANDUAN.map((k) => ({
-    kategori: k,
-    daftar: semua.filter((p) => p.kategori === k),
-  })).filter((g) => g.daftar.length);
+  const [semua, si, kabar] = await Promise.all([panduanTayang(), getSiteImages(), getPublishedPosts()]);
+  // Kabar dari /admin digabung di sini (Rama, 4 Des 2026) — tampil paling atas karena bisa berisi promo musiman.
+  const kelompok = [
+    {
+      kategori: "Kabar",
+      daftar: kabar.map((k) => ({ href: `/kabar/${k.slug}`, foto: k.imageUrl, judul: k.judul, ringkasan: k.ringkasan })),
+    },
+    ...KATEGORI_PANDUAN.map((k) => ({
+      kategori: k as string,
+      daftar: kartuPanduan(semua.filter((p) => p.kategori === k), si),
+    })),
+  ].filter((g) => g.daftar.length);
 
   return (
     <>
@@ -111,7 +119,7 @@ export async function PanduanIndex() {
                 <h2 className="mb-6 border-b border-line-d pb-4 font-display text-[clamp(26px,3vw,36px)] font-light">
                   {g.kategori}
                 </h2>
-                <DaftarPanduan daftar={g.daftar} si={si} />
+                <DaftarKartu items={g.daftar} />
               </section>
             ))}
           </div>
@@ -127,19 +135,24 @@ export async function PanduanIndex() {
 
 type SiteImages = Awaited<ReturnType<typeof getSiteImages>>;
 
-/** Daftar kartu panduan (sampul + judul + ringkasan) — dipakai di /panduan dan /kabar. */
-function DaftarPanduan({ daftar, si }: { daftar: Panduan[]; si: SiteImages }) {
+type Kartu = { href: string; foto: string; judul: string; ringkasan: string };
+
+const kartuPanduan = (daftar: Panduan[], si: SiteImages): Kartu[] =>
+  daftar.map((p) => ({ href: pathPanduan(p.slug), foto: fotoSampul(p, si), judul: p.judul, ringkasan: p.ringkasan }));
+
+/** Daftar kartu (sampul + judul + ringkasan) untuk artikel maupun kabar. */
+function DaftarKartu({ items }: { items: Kartu[] }) {
   return (
     <ul className="grid gap-x-10 gap-y-2 md:grid-cols-2">
-      {daftar.map((p) => (
-        <li key={p.slug}>
+      {items.map((k) => (
+        <li key={k.href}>
           <Link
-            href={pathPanduan(p.slug)}
+            href={k.href}
             className="group grid grid-cols-[88px_minmax(0,1fr)] gap-5 rounded-lg py-4 sm:grid-cols-[120px_minmax(0,1fr)]"
           >
             <span className="relative aspect-[4/3] overflow-hidden rounded-md">
               <Image
-                src={fotoSampul(p, si)}
+                src={k.foto}
                 alt=""
                 fill
                 sizes="120px"
@@ -148,43 +161,16 @@ function DaftarPanduan({ daftar, si }: { daftar: Panduan[]; si: SiteImages }) {
             </span>
             <span>
               <span className="block font-display text-[clamp(18px,1.8vw,21px)] font-light leading-[1.25] transition-colors group-hover:text-gold-deep">
-                {p.judul}
+                {k.judul}
               </span>
               <span className="mt-2 line-clamp-2 block text-[14px] leading-[1.65] text-paper-ink/70">
-                {p.ringkasan}
+                {k.ringkasan}
               </span>
             </span>
           </Link>
         </li>
       ))}
     </ul>
-  );
-}
-
-/** Bagian "Artikel" di halaman Kabar: kabar diisi dari admin, panduan dari repo — supaya artikel tidak hanya ditautkan dari footer. */
-export async function PanduanDiKabar() {
-  const [semua, si] = await Promise.all([panduanTayang(), getSiteImages()]);
-  if (!semua.length) return null;
-  return (
-    <section className="bg-paper-bg px-6 py-[12vh] text-paper-ink md:px-10">
-      <div className="mx-auto max-w-[1280px]">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-x-8 gap-y-4 border-b border-line-d pb-5">
-          <div>
-            <p className="mb-3 text-[11px] uppercase tracking-[0.22em] text-gold-deep">Artikel</p>
-            <h2 className="font-display text-[clamp(28px,3.4vw,42px)] font-light leading-[1.15]">
-              Catatan praktis untuk perencana acara
-            </h2>
-          </div>
-          <Link
-            href="/panduan"
-            className="rounded-full border border-line-d px-5 py-2.5 text-[12px] uppercase tracking-[0.16em] text-paper-ink/80 transition-colors hover:border-gold-deep hover:text-gold-deep"
-          >
-            Semua artikel · {semua.length}
-          </Link>
-        </div>
-        <DaftarPanduan daftar={semua.slice(0, 6)} si={si} />
-      </div>
-    </section>
   );
 }
 

@@ -9,7 +9,7 @@ import { semuaPanduan } from "../content/panduan/index.ts";
 import { areas, services } from "../lib/landing.ts";
 import { KATEGORI_PANDUAN, type Panduan } from "../lib/panduan/types.ts";
 
-const STATIS = ["/", "/layanan", "/menu", "/galeri", "/tentang", "/kabar", "/panduan"];
+const STATIS = ["/", "/layanan", "/menu", "/galeri", "/tentang", "/panduan"];
 const LANDING = [
   ...services.map((l) => `/layanan/${l.slug.id}`),
   ...areas.map((l) => `/area/${l.slug.id}`),
