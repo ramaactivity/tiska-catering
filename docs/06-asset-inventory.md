@@ -8,9 +8,9 @@ Daftar aset visual: yang sudah ada, dan yang masih perlu dikumpulkan Muhamad. **
 
 | Aset | Status | Aksi |
 |---|---|---|
-| Logo Tiska (horizontal & vertikal) | ✅ Ada (PNG, perlu versi transparan/SVG) | Minta versi SVG/transparan resolusi tinggi |
-| Foto asli Tiska | ✅ Hampir semua (4 Des 2026, dari Drive "001. TISKA EVENTS"): galeri 16 foto (`public/galeri`), hero, CTA, Sejarah 1990/2017/2019/2024, Layanan Wedding/Private/Corporate/Fine Dining, menu Indonesian, 2 banner carousel (`public/images/foto`); slot lain sudah diganti Rama via /admin/foto. ❌ Sisa stok: menu Mediterranean & Peranakan (tidak ada di Drive → generate Magnific) | Tunggu gambar Magnific Rama → simpan ke folder proyek → pasang |
-| Logo klien (BCA, BMW, dll) | ❌ Belum ada file resmi | Kumpulkan file logo resmi |
+| Logo Tiska (horizontal & vertikal) | ✅ `public/logo-tiska.webp` + favicon/apple-icon/OG dibuat lewat `app/icon.tsx`, `app/apple-icon.tsx`, `app/opengraph-image.tsx` | Versi SVG resmi tetap lebih baik kalau desainer punya |
+| Foto asli Tiska | ✅ Selesai 4 Des 2026. Dari Drive "001. TISKA EVENTS": galeri 16 foto (`public/galeri`), hero, CTA, Sejarah 1990/2017/2019/2024, Layanan Wedding/Private/Corporate/Fine Dining, menu Indonesian, 2 banner carousel (`public/images/foto`). Menu Mediterranean & Peranakan = generate Magnific (tidak ada di Drive). Slot lain diganti Rama via /admin/foto. Halaman publik 0 foto stok (kecuali /open-table, acara lampau & noindex) | Ganti lewat /admin/foto kalau ada foto acara yang lebih bagus |
+| Logo klien (BCA, BMW, dll) | ✅ 24 logo di `public/logos/klien` (mayoritas SVG Wikimedia). Dicek 4 Des 2026 di layar 2x: semua tajam. Codashop satu-satunya versi satu warna; WCS terkonfirmasi Wildlife Conservation Society (ada di database pelanggan Tiska) | Ganti Codashop kalau dapat logo berwarna resmi |
 | Foto figur publik (testimoni) | ⚠️ Hak pakai perlu dipastikan | Konfirmasi izin/sumber |
 
 ---
@@ -57,6 +57,8 @@ Untuk section "Klien". Saat ini hanya nama teks (placeholder). Untuk versi final
 - Aman: tampilkan nama + kutipan asli/dipoles tanpa foto, atau dengan foto dari acara mereka di Tiska bila ada izin.
 
 ## Item TBD (perlu konfirmasi Muhamad)
+
+> Sudah diputuskan (lihat CLAUDE.md): CTA → WhatsApp 0813-8310-8103 (Ida Raodah); kedua email tampil; sosmed @tiskacatering / facebook.com/tiskacatering / @tiska.catering; email @tiskacatering.com aktif (Google Workspace, jangan sentuh MX/TXT). Yang masih terbuka: testimoni tambahan (Slank, Eagle).
 
 - [ ] CTA utama mengarah ke mana? (default asumsi: WhatsApp 0877-8900-0968 Rakhma)
 - [ ] Email mana yang dipakai publik? (catering.tiska@gmail.com vs mktg@tiskacatering.com)
