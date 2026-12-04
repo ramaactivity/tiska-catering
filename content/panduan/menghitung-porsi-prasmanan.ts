@@ -9,7 +9,7 @@ const artikel: Panduan = {
     "Cara menghitung porsi prasmanan dimulai dari perkiraan tamu yang benar-benar hadir, bukan jumlah undangan. Kalikan undangan dengan rata-rata orang per undangan, sesuaikan dengan perkiraan kehadiran, lalu tambahkan cadangan. Setelah angkanya ada, tentukan jumlah titik prasmanan dan durasi penyajian agar antrean tidak menumpuk.",
   kategori: "Perencanaan",
   keyword: "menghitung porsi prasmanan",
-  terbit: "2026-12-15",
+  terbit: "2026-12-04",
   sampul: "layanan.5",
   sampulAlt: "Meja prasmanan dengan hidangan tertata rapi",
   terkait: ["/layanan/katering-pernikahan", "/layanan/katering-korporat"],

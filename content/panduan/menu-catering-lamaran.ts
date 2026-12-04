@@ -9,7 +9,7 @@ const artikel: Panduan = {
     "Menu catering lamaran biasanya terdiri dari kudapan dan minuman sambutan saat keluarga calon mempelai pria tiba, hidangan utama setelah acara inti selesai, lalu buah atau pencuci mulut. Jajan pasar dalam tampah memberi kesan hangat, sementara prasmanan ringkas atau set menu dipilih sesuai jumlah tamu dan ruang yang tersedia.",
   kategori: "Pernikahan",
   keyword: "menu catering lamaran",
-  terbit: "2026-12-25",
+  terbit: "2026-12-04",
   sampul: "layanan.10",
   sampulAlt: "Aneka jajan pasar tradisional dalam tampah anyaman bambu",
   terkait: ["/layanan/katering-pernikahan", "/area/jakarta-barat"],

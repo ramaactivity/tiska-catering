@@ -10,8 +10,8 @@ const artikel: Panduan = {
   kategori: "Korporat",
   keyword: "syarat catering perusahaan",
   terbit: "2026-12-04",
-  sampul: "layanan.2",
-  sampulAlt: "Meja konsumsi rapat perusahaan yang tertata rapi",
+  sampul: "/panduan/syarat-catering-perusahaan.jpg",
+  sampulAlt: "Tamu acara kantor mengambil hidangan dari meja prasmanan Tiska",
   terkait: ["/layanan/katering-korporat", "/area/jakarta"],
   isi: `Memilih catering perusahaan jarang gagal karena rasa. Yang lebih sering bermasalah justru hal administratif: dokumen yang tidak lengkap saat pengadaan meminta, kapasitas dapur yang ternyata tidak cukup untuk town hall 300 orang, atau ketentuan perubahan porsi yang baru diketahui sehari sebelum acara. Daftar periksa di bawah kami susun dari pertanyaan yang paling sering diajukan bagian HR, GA, dan procurement selama Tiska melayani [acara korporat](/layanan/katering-korporat) sejak 1980.
 
@@ -63,7 +63,7 @@ Instansi pemerintah sering punya alur pembayaran yang berbeda dengan perusahaan 
 
 ## Kenapa test food tetap perlu meski dokumen lengkap?
 
-Dokumen membuktikan vendor layak secara administrasi. Test food membuktikan rasanya cocok untuk peserta Anda. Untuk katering harian atau acara rutin, rasa yang konsisten dari minggu ke minggu sama pentingnya dengan rasa di hari pertama. Tiska dapat mengantar hidangan test food langsung ke kantor, sehingga tim yang memutuskan bisa mencicipi tanpa meninggalkan pekerjaan.
+Dokumen membuktikan vendor layak secara administrasi. Test food membuktikan rasanya cocok untuk peserta Anda. Untuk katering harian atau acara rutin, rasa yang konsisten dari minggu ke minggu sama pentingnya dengan rasa di hari pertama. Tiska dapat mengantar hidangan test food langsung ke kantor, sehingga tim yang memutuskan bisa mencicipi tanpa meninggalkan pekerjaan. Cara menyusun menu agar tetap disukai dari minggu ke minggu kami bahas di [menu catering harian kantor](/panduan/menu-catering-harian-kantor).
 
 ## Daftar periksa ringkas sebelum menunjuk vendor
 

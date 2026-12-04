@@ -9,9 +9,9 @@ const artikel: Panduan = {
     "Untuk cek catering halal, minta salinan sertifikat halal lalu cocokkan nama usahanya dengan nama di penawaran. Pastikan memakai logo Halal Indonesia dari BPJPH dan cakupannya meliputi jasa boga atau dapur yang memasak pesanan Anda. Tanyakan juga hidangan yang rawan bahan non-halal, seperti saus Asian dan Western, serta kudapan yang dibeli dari pihak lain.",
   kategori: "Korporat",
   keyword: "cek catering halal",
-  terbit: "2026-12-29",
-  sampul: "layanan.5",
-  sampulAlt: "Sajian prasmanan tertata di meja hidangan",
+  terbit: "2026-12-04",
+  sampul: "/panduan/cara-cek-catering-halal.jpg",
+  sampulAlt: "Meja prasmanan dengan kartu nama hidangan Chicken Cordon Bleu dan salad bar",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-pusat"],
   isi: `Bagi banyak perusahaan dan keluarga, kehalalan hidangan adalah syarat yang tidak bisa ditawar. Masalahnya, kata "halal" di brosur atau media sosial vendor tidak selalu berarti hal yang sama. Ada yang memiliki sertifikat resmi, ada yang hanya memakai bahan berlabel halal, dan ada yang sekadar menulis "no pork no lard". Panduan ini membantu bagian HR, GA, dan panitia acara memeriksa klaim halal sebuah katering dengan langkah yang jelas, sebelum memesan untuk [acara kantor](/layanan/katering-korporat) maupun acara keluarga.
 

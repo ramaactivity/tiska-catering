@@ -9,7 +9,7 @@ const artikel: Panduan = {
     "Menu catering harian kantor yang baik terdiri dari nasi, satu lauk utama berprotein, satu lauk pendamping, sayur, dan sambal terpisah. Rotasikan jenis protein dan cara masaknya sepanjang minggu agar karyawan tidak bosan, hindari hidangan berkuah dalam kotak, dan jadwalkan pengiriman dekat jam makan karena makanan aman dikonsumsi hingga empat jam.",
   kategori: "Korporat",
   keyword: "menu catering harian kantor",
-  terbit: "2026-12-18",
+  terbit: "2026-12-04",
   sampul: "layanan.7",
   sampulAlt: "Nasi kotak lengkap untuk makan siang harian karyawan",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-timur"],

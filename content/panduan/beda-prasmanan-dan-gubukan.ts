@@ -9,9 +9,9 @@ const artikel: Panduan = {
     "Beda prasmanan dan gubukan ada pada cara tamu mengambil hidangan. Prasmanan menyajikan hidangan utama di satu meja panjang, sedangkan gubukan adalah stall terpisah yang masing-masing menyajikan satu jenis hidangan, sering dimasak di tempat. Set menu berbeda lagi: hidangan diantar ke meja oleh pramusaji. Banyak acara memadukan prasmanan dengan beberapa gubukan.",
   kategori: "Perencanaan",
   keyword: "beda prasmanan dan gubukan",
-  terbit: "2026-12-22",
-  sampul: "layanan.6",
-  sampulAlt: "Stall sate dipanggang di atas bara sebagai gubukan live cooking",
+  terbit: "2026-12-04",
+  sampul: "/panduan/beda-prasmanan-dan-gubukan.jpg",
+  sampulAlt: "Gubukan Mie Vietnam dengan mangkuk-mangkuk siap saji dan kartu nama hidangan",
   terkait: ["/layanan/katering-pernikahan", "/layanan/acara-privat"],
   isi: `Saat menyusun konsep jamuan, istilah prasmanan, gubukan, dan set menu sering dipakai bergantian, padahal ketiganya membentuk suasana acara yang sangat berbeda. Pilihan format menentukan berapa luas ruang yang dibutuhkan, berapa lama tamu mengantre, dan seberapa banyak tamu saling berbaur. Panduan ini membandingkan ketiganya, lalu membahas cara memadukannya untuk [pernikahan](/layanan/katering-pernikahan) maupun [acara privat](/layanan/acara-privat).
 

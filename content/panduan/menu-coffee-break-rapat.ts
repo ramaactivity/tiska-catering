@@ -9,7 +9,7 @@ const artikel: Panduan = {
     "Menu coffee break rapat yang pas terdiri dari dua atau tiga kudapan per orang, campuran manis dan gurih, ditambah kopi, teh, dan air mineral. Jadwalkan di tengah sesi pagi sekitar pukul 10.00 dan sesi siang sekitar pukul 15.00, masing-masing 15 sampai 30 menit. Untuk rapat panjang, kudapan ringan yang tidak berminyak membantu peserta tetap fokus.",
   kategori: "Korporat",
   keyword: "menu coffee break rapat",
-  terbit: "2026-12-08",
+  terbit: "2026-12-04",
   sampul: "layanan.3",
   sampulAlt: "Kotak kudapan rapat tertata rapi",
   terkait: ["/layanan/katering-korporat", "/area/jakarta"],

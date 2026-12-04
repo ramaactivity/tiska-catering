@@ -9,9 +9,9 @@ const artikel: Panduan = {
     "Test food catering pernikahan sebaiknya dilakukan setelah daftar menu awal tersusun dan sebelum pesanan dikunci, idealnya lebih dari satu bulan sebelum hari H. Ajak dua sampai empat orang yang benar-benar ikut memutuskan, nilai rasa, suhu, porsi, dan tampilan, lalu catat perubahan yang diminta agar tertulis di penawaran akhir.",
   kategori: "Pernikahan",
   keyword: "test food catering pernikahan",
-  terbit: "2026-12-11",
-  sampul: "layanan.0",
-  sampulAlt: "Meja resepsi pernikahan dengan tata hidangan elegan",
+  terbit: "2026-12-04",
+  sampul: "/panduan/test-food-catering-pernikahan.jpg",
+  sampulAlt: "Tamu mencicipi hidangan dari chafing dish dalam sesi food tasting Tiska",
   terkait: ["/layanan/katering-pernikahan", "/area/bogor"],
   isi: `Bagi banyak keluarga, test food catering pernikahan adalah pertama kalinya mereka merasakan langsung hidangan yang akan disajikan kepada ratusan tamu. Sesi ini sering berlangsung singkat dan penuh obrolan, sehingga hal penting justru lupa ditanyakan. Panduan ini membantu Anda datang dengan tujuan yang jelas, agar satu kali mencicipi menghasilkan keputusan, bukan daftar pertanyaan baru. Kami menyusunnya dari pengalaman Tiska melayani [katering pernikahan](/layanan/katering-pernikahan) di gedung-gedung Bogor dan Jakarta sejak 1990.
 
@@ -68,7 +68,7 @@ Tiska memiliki kategori menu vegetarian yang sepenuhnya nabati, dan seluruh hida
 
 ## Bolehkah meminta perubahan setelah test food?
 
-Boleh, dan memang itulah gunanya. Perubahan yang paling sering diminta adalah tingkat pedas, kematangan daging, ukuran potongan, atau mengganti satu hidangan dengan alternatif lain. Pastikan setiap perubahan dituliskan di penawaran akhir, bukan hanya disepakati secara lisan, agar dapur menyiapkan versi yang sudah Anda setujui.
+Boleh, dan memang itulah gunanya. Perubahan yang paling sering diminta adalah tingkat pedas, kematangan daging, ukuran potongan, atau mengganti satu hidangan dengan alternatif lain. Pastikan setiap perubahan dituliskan di penawaran akhir, bukan hanya disepakati secara lisan, agar dapur menyiapkan versi yang sudah Anda setujui. Bila test food membuat Anda ragu memilih antara prasmanan dan sajian per meja, perbandingannya ada di [beda prasmanan dan gubukan](/panduan/beda-prasmanan-dan-gubukan).
 
 Menu Tiska dapat disusun dari lebih dari 800 pilihan, mulai dari hidangan Nusantara, Peranakan, dan Asian hingga Western dan Mediterranean, atau dirancang khusus mengikuti tema dan tradisi keluarga. Bila pernikahan Anda berlangsung di Bogor, halaman [catering di Bogor](/area/bogor) merangkum cara kami melayani gedung dan rumah keluarga di sana.
 

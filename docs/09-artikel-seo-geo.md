@@ -41,29 +41,20 @@ umumnya DP 50% H-30, lunas H-14 · instansi pemerintah boleh bayar setelah acara
 
 | Terbit | Judul / kata kunci | Kategori | Status |
 |---|---|---|---|
-| Jum 4 Des 2026 | Syarat catering perusahaan (daftar periksa vendor HR & GA) | Korporat | ✅ tayang |
-| Sel 8 Des | Menu coffee break rapat (jam, porsi, susunan) | Korporat | ✅ terjadwal |
-| Jum 11 Des | Test food catering pernikahan | Pernikahan | ✅ terjadwal |
-| Sel 15 Des | Cara menghitung porsi prasmanan 100–1.000 tamu | Perencanaan | ✅ terjadwal |
-| Jum 18 Des | Menu catering harian kantor (susunan, rotasi, pengiriman) | Korporat | ✅ terjadwal |
-| Sel 22 Des | Beda prasmanan dan gubukan, dan kapan memilih set menu | Perencanaan | ✅ terjadwal |
-| Jum 25 Des | Menu catering lamaran (jamuan dua keluarga) | Pernikahan | ✅ terjadwal |
-| Sel 29 Des | Cara cek catering halal (sertifikat, bahan rawan, halal vs HACCP) | Korporat | ✅ terjadwal |
-| Sel 5 Jan 2027 | Hampers Lebaran untuk relasi bisnis (tenggat, etika, kirim banyak alamat) | Tumpeng & Hampers | ⏳ butuh detail hampers Ramadan dari Rama |
-| Jum 8 Jan | Buka puasa bersama kantor: rundown & menu | Korporat | ⏳ |
-| Sel 12 Jan | Tumpeng syukuran kantor: makna, ukuran, susunan lauk | Tumpeng & Hampers | ⏳ |
-| Jum 15 Jan | Catering family gathering perusahaan | Korporat | ⏳ |
-| Sel 19 Jan | Nasi box rapat: aturan praktis agar tetap enak saat dibuka | Korporat | ⏳ |
-| Jum 22 Jan | Konsumsi seminar & pelatihan sehari penuh | Korporat | ⏳ |
-| Sel 26 Jan | Menu pernikahan adat Sunda per prosesi | Pernikahan | ⏳ butuh konfirmasi Rama |
-| Jum 29 Jan | Intimate wedding 50–100 tamu: format & menu | Pernikahan | ⏳ |
-| Feb 2027 | Live cooking station · koordinasi katering dengan pengelola gedung · daftar periksa H-7 acara · menu syukuran rumah baru | campuran | ⏳ |
+| Jum 4 Des 2026 | **Peluncuran 10 artikel sekaligus** (permintaan Rama "Desember posting banyak dulu, minimal 10"): syarat catering perusahaan · menu coffee break rapat · test food catering pernikahan · menghitung porsi prasmanan · menu catering harian kantor · beda prasmanan dan gubukan · menu catering lamaran · cara cek catering halal · nasi box rapat · tumpeng syukuran kantor | campuran | ✅ tayang |
+| Sel 8 Des | Konsumsi seminar & pelatihan sehari penuh | Korporat | ✅ terjadwal |
+| Sel 15 Des | Catering family gathering perusahaan | Korporat | ✅ terjadwal |
+| Sel 22 Des | Catering intimate wedding 50–100 tamu | Pernikahan | ✅ terjadwal |
+| Sel 29 Des | Buka puasa bersama kantor (rundown, takjil, menu) | Korporat | ✅ terjadwal |
+| Jan 2027 | Batch korporat Jakarta & Jabodetabek (POV procurement/HR/GA) — lihat bagian "Batch korporat" | Korporat | ⏳ riset |
+| Jan 2027 | Hampers Lebaran untuk relasi bisnis | Tumpeng & Hampers | ⏳ butuh detail hampers Ramadan dari Rama |
+| Jan 2027 | Menu pernikahan adat Sunda per prosesi | Pernikahan | ⏳ butuh konfirmasi Rama |
 
 Kalender musim: Imlek 6 Feb 2027, Ramadan mulai ±8 Feb 2027, Idulfitri ±10–11 Mar 2027 → artikel hampers & bukber harus tayang awal Januari.
 
 Kata kunci komersial lokal ("catering kantor jakarta selatan", "catering pernikahan bogor") **bukan** untuk artikel — itu tugas halaman `/layanan/*`, `/area/*`, dan Google Business Profile.
 
-Catatan jadwal: Jumat 1 Jan 2027 libur Tahun Baru — slot dilewati, lanjut Selasa 5 Jan.
+Catatan jadwal: Jumat 1 Jan 2027 libur Tahun Baru — slot dilewati.
 
 ## Halaman wilayah Jakarta (4 Des 2026)
 
@@ -92,3 +83,10 @@ venue/klien spesifik per wilayah tanpa data dari Rama. Kandidat berikutnya bila 
 4. `/kabar/<slug>` & `/en/news/<slug>` kini di-cache (ISR) — sebelumnya selalu dirender ulang (no-store), temuan audit teknis.
 5. Footer menambah tautan Kabar & Panduan Acara (artikel sebelumnya tidak punya tautan internal dari seluruh situs).
 6. `public/llms.txt` diganti route dinamis `app/llms.txt/route.ts` supaya daftar panduan ikut bertambah sendiri.
+
+## Sampul artikel (4 Des 2026)
+
+`sampul` boleh berupa file `public/panduan/<slug>.jpg` (1600×900) — dipakai untuk foto yang tidak boleh ikut berubah saat
+slot /admin/foto diganti (sebelumnya artikel gubukan memakai slot yang ternyata berisi foto waffle, dan dua artikel masih foto stok).
+Sumber foto asli: Studio Konten `brands/tiska/aset/foto/` (resolusi tinggi, makanan) dan pustaka SinaraCast (foto acara,
+diambil satu panel dari kolase story 828 px lalu dipertajam: Lanczos + unsharp). Hindari foto story yang ada teks, harga, atau hasil AI.

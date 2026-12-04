@@ -92,8 +92,9 @@ export function menitBaca(md: string): number {
 
 type SiteImages = Awaited<ReturnType<typeof getSiteImages>>;
 
-/** `sampul` = jalur ke foto situs (mis. "layanan.2"), jadi foto yang diganti di /admin/foto ikut terpakai. */
+/** `sampul` = file di public (mis. "/panduan/x.jpg") atau jalur ke foto situs (mis. "layanan.2"), jadi foto yang diganti di /admin/foto ikut terpakai. */
 export function fotoSampul(p: Panduan, si: SiteImages): string {
+  if (p.sampul.startsWith("/")) return p.sampul;
   const v = p.sampul
     .split(".")
     .reduce<unknown>((o, k) => (o as Record<string, unknown> | undefined)?.[k], si);

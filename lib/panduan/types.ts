@@ -29,7 +29,7 @@ export type Panduan = {
   terbit: string;
   /** Diisi saat isi diperbarui setelah terbit. */
   diperbarui?: string;
-  /** Kunci foto di lib/images.ts (lihat SAMPUL di lib/panduan/index.ts). */
+  /** File di public ("/panduan/<slug>.jpg") atau kunci foto situs ("layanan.2"); lihat fotoSampul di lib/panduan/index.ts. */
   sampul: string;
   sampulAlt: string;
   /** Isi dalam Markdown. Subjudul H2 berbentuk pertanyaan. */
