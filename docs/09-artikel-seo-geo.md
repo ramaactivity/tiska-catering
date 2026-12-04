@@ -77,7 +77,9 @@ Artikel pajak wajib tetap menyuruh pembaca konfirmasi ke tim pajaknya; jangan tu
 
 Kandidat berikutnya: konsumsi rapat kerja (raker) di luar kota · catering untuk 100 orang (hitungan) · snack box rapat ·
 catering acara di gedung pertemuan Jabodetabek (tanpa mengklaim venue tertentu). Nama klien (Telkom, Indosat, BMW, Bank DBS, dll.
-dari dokumentasi Drive) **belum boleh** ditulis sampai Rama setuju.
+dari dokumentasi Drive) **boleh** disebut (izin Rama 4 Des 2026). Aturan: sebut hanya klien + jenis acara yang ada folder
+dokumentasinya di Drive (mis. bukber Telkomsat/Indosat/BMW/WCS, halal bihalal Telkomsat/Indosat/Bank DBS, HUT Telkom GBK,
+konferensi pers BMW, peresmian kantor Zeelandia, rapat internal AQUA, CIFOR); jangan mengarang testimoni atau klaim "langganan".
 
 ## Halaman wilayah Jakarta (4 Des 2026)
 

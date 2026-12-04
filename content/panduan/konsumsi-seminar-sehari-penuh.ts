@@ -13,7 +13,7 @@ const artikel: Panduan = {
   sampul: "/panduan/konsumsi-seminar-sehari-penuh.jpg",
   sampulAlt: "Peserta acara kantor mengantre mengambil makan siang dari meja prasmanan",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-pusat"],
-  isi: `Seminar, pelatihan, dan workshop sehari penuh menuntut peserta duduk dan berpikir selama tujuh sampai delapan jam. Konsumsi menjadi bagian dari ritme acara: kudapan pagi membangunkan, makan siang mengisi tenaga, dan kopi sore menahan kantuk menjelang sesi terakhir. Bila salah satunya terlambat atau terlalu berat, materi yang sudah disiapkan pembicara ikut terdampak. Panduan ini membantu panitia menyusun konsumsi seminar sehari penuh, dari jadwal sampai koordinasi dengan venue, berdasarkan pengalaman Tiska melayani [acara korporat dan instansi](/layanan/katering-korporat).
+  isi: `Seminar, pelatihan, dan workshop sehari penuh menuntut peserta duduk dan berpikir selama tujuh sampai delapan jam. Konsumsi menjadi bagian dari ritme acara: kudapan pagi membangunkan, makan siang mengisi tenaga, dan kopi sore menahan kantuk menjelang sesi terakhir. Bila salah satunya terlambat atau terlalu berat, materi yang sudah disiapkan pembicara ikut terdampak. Panduan ini membantu panitia menyusun konsumsi seminar sehari penuh, dari jadwal sampai koordinasi dengan venue, berdasarkan pengalaman Tiska melayani [acara korporat dan instansi](/layanan/katering-korporat), seperti rapat internal AQUA dan acara lembaga riset CIFOR di Bogor.
 
 ## Seperti apa jadwal konsumsi seminar sehari penuh?
 

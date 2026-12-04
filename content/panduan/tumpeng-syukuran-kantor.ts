@@ -53,7 +53,7 @@ Acara syukuran kantor umumnya singkat, sekitar satu jam, dengan urutan seperti i
 3. **Pemotongan tumpeng.** Di banyak kantor, pimpinan memotong puncak tumpeng lalu menyerahkannya kepada karyawan dengan masa kerja terlama, tim yang berjasa, atau tamu yang dihormati.
 4. **Makan bersama** dari prasmanan atau nasi box yang sudah disiapkan.
 
-Momen penyerahan potongan pertama sering menjadi bagian yang paling diingat karyawan. Siapkan juru foto dan pastikan tumpeng ditata di tempat yang terang agar momen itu terdokumentasi dengan baik.
+Untuk acara yang lebih besar, seperti peresmian kantor baru Zeelandia yang hidangannya kami siapkan, syukuran sering dilanjutkan dengan ramah tamah bersama tamu undangan. Momen penyerahan potongan pertama sering menjadi bagian yang paling diingat karyawan. Siapkan juru foto dan pastikan tumpeng ditata di tempat yang terang agar momen itu terdokumentasi dengan baik.
 
 ## Bagaimana menata tumpeng di ruang kantor?
 

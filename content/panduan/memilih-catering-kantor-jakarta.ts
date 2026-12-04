@@ -37,7 +37,7 @@ Sebagian besar perusahaan meminta setidaknya tiga penawaran sebagai pembanding s
 3. **Apakah vendor merespons dengan rapi?** Kecepatan dan ketelitian membalas pesan di tahap awal biasanya mencerminkan cara mereka bekerja di hari acara.
 4. **Apakah status halal dan keamanan pangannya bisa dibuktikan?** Langkah memeriksanya ada di [cara cek catering halal](/panduan/cara-cek-catering-halal).
 
-Company profile Tiska dapat diunduh di halaman [tentang kami](/tentang).
+Sebagai gambaran, dalam beberapa tahun terakhir Tiska menyiapkan hidangan untuk acara Telkom, Telkomsat, Indosat, BMW, Bank DBS, OCBC NISP, BSI, Mitratel, GoTo, dan AQUA, mulai dari rapat internal sampai perayaan ulang tahun perusahaan. Company profile Tiska dapat diunduh di halaman [tentang kami](/tentang).
 
 ## Kriteria apa yang dipakai untuk menilai vendor?
 

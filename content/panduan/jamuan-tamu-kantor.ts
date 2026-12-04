@@ -13,7 +13,7 @@ const artikel: Panduan = {
   sampul: "/panduan/jamuan-tamu-kantor.jpg",
   sampulAlt: "Meja rapat panjang dengan rangkaian bunga di tengah, siap untuk jamuan tamu",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-selatan"],
-  isi: `Kunjungan direksi dari kantor pusat, pertemuan dengan calon mitra, atau delegasi dari luar negeri sering diakhiri atau diselingi dengan jamuan. Di momen seperti ini, hidangan ikut menyampaikan pesan tentang cara perusahaan Anda menghargai tamunya. Bagi sekretaris direksi, tim GA, atau corporate affairs yang menyiapkannya, jamuan tamu kantor menuntut perhatian lebih dibanding makan siang rapat biasa. Panduan ini merangkum hal yang perlu disiapkan, dari format sampai detail di meja, berdasarkan pengalaman Tiska melayani [acara perusahaan dan instansi](/layanan/katering-korporat).
+  isi: `Kunjungan direksi dari kantor pusat, pertemuan dengan calon mitra, atau delegasi dari luar negeri sering diakhiri atau diselingi dengan jamuan. Di momen seperti ini, hidangan ikut menyampaikan pesan tentang cara perusahaan Anda menghargai tamunya. Bagi sekretaris direksi, tim GA, atau corporate affairs yang menyiapkannya, jamuan tamu kantor menuntut perhatian lebih dibanding makan siang rapat biasa. Panduan ini merangkum hal yang perlu disiapkan, dari format sampai detail di meja, berdasarkan pengalaman Tiska melayani [acara perusahaan dan instansi](/layanan/katering-korporat), dari konferensi pers BMW sampai acara di kantor hukum Yang & Co di kawasan Sudirman.
 
 ## Format hidangan apa yang cocok untuk jamuan tamu?
 

@@ -13,7 +13,7 @@ const artikel: Panduan = {
   sampul: "/panduan/catering-gala-dinner-perusahaan.jpg",
   sampulAlt: "Meja bundar bertaplak biru tertata rapi di ruang gala dinner",
   terkait: ["/layanan/katering-korporat", "/area/jakarta"],
-  isi: `Gala dinner adalah malam puncak bagi banyak perusahaan: perayaan akhir tahun, ulang tahun perusahaan, malam penghargaan karyawan, atau jamuan untuk mitra dan pelanggan. Panggung, tata cahaya, dan pertunjukan memang mencuri perhatian, tetapi hidangan tetap menjadi bagian yang paling lama dinikmati tamu sepanjang malam. Bagi panitia dari HR, corporate communication, atau EO yang ditunjuk, catering gala dinner perusahaan perlu direncanakan bersama rundown, bukan terpisah darinya. Panduan ini merangkum hal yang perlu diputuskan, berdasarkan pengalaman Tiska melayani [acara perusahaan dan instansi](/layanan/katering-korporat).
+  isi: `Gala dinner adalah malam puncak bagi banyak perusahaan: perayaan akhir tahun, ulang tahun perusahaan, malam penghargaan karyawan, atau jamuan untuk mitra dan pelanggan. Panggung, tata cahaya, dan pertunjukan memang mencuri perhatian, tetapi hidangan tetap menjadi bagian yang paling lama dinikmati tamu sepanjang malam. Bagi panitia dari HR, corporate communication, atau EO yang ditunjuk, catering gala dinner perusahaan perlu direncanakan bersama rundown, bukan terpisah darinya. Panduan ini merangkum hal yang perlu diputuskan, berdasarkan pengalaman Tiska melayani [acara perusahaan dan instansi](/layanan/katering-korporat), termasuk perayaan ulang tahun Telkom di kawasan GBK.
 
 ## Set menu atau prasmanan untuk gala dinner?
 
