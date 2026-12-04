@@ -1,6 +1,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Nav from "@/components/layout/Nav";
 import Footer from "@/components/layout/Footer";
@@ -186,6 +187,19 @@ export default function LandingPage({ l, lang }: { l: Landing; lang: Lang }) {
       <Nav lang={lang} />
       <main>
         <PageHero eyebrow={c.eyebrow} judul={c.h1} intro={c.intro} />
+
+        <section className="bg-ink px-6 pb-16 md:px-10 md:pb-[12vh]">
+          <div className="relative mx-auto aspect-[4/3] max-w-[1200px] overflow-hidden rounded-lg md:aspect-[2/1]">
+            <Image
+              src={l.foto.src}
+              alt={l.foto.alt[lang]}
+              fill
+              priority
+              sizes="(min-width: 1280px) 1200px, 100vw"
+              className="object-cover brightness-[0.9] saturate-[0.95]"
+            />
+          </div>
+        </section>
 
         <section className="bg-paper-bg px-6 py-20 md:px-10 md:py-[14vh]">
           <div className="mx-auto max-w-[1200px] space-y-24 md:space-y-32">

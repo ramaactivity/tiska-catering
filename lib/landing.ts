@@ -31,6 +31,8 @@ export type Landing = {
   slug: Record<Lang, string>;
   /** Label pendek untuk tautan internal & breadcrumb */
   label: Record<Lang, string>;
+  /** Foto lebar di bawah judul. Wajib foto asli acara/produk Tiska (bukan stok atau Wikimedia). */
+  foto: { src: string; alt: Record<Lang, string> };
   showKlien?: boolean;
   showSertifikasi?: boolean;
   showCompanyProfile?: boolean;
@@ -139,6 +141,10 @@ export const services: Landing[] = [
   {
     kind: "service",
     slug: { id: "katering-korporat", en: "corporate-catering" },
+    foto: {
+      src: "/galeri/korporat-lapangan.jpg",
+      alt: { id: "Ratusan meja bundar berkursi hitam di lapangan terbuka menghadap panggung", en: "Hundreds of round tables with black chairs on an open field facing the stage" },
+    },
     label: { id: "Katering Korporat", en: "Corporate Catering" },
     showKlien: true,
     showSertifikasi: true,
@@ -296,6 +302,10 @@ export const services: Landing[] = [
   {
     kind: "service",
     slug: { id: "katering-pernikahan", en: "wedding-catering" },
+    foto: {
+      src: "/galeri/pernikahan-ballroom.jpg",
+      alt: { id: "Meja bundar bertaplak krem dan rangkaian bunga putih di ballroom, meja prasmanan di sisi ruangan", en: "Cream-dressed round tables and white floral arrangements in a ballroom, with the buffet along the side" },
+    },
     label: { id: "Katering Pernikahan", en: "Wedding Catering" },
     showSertifikasi: true,
     quote: "event",
@@ -467,6 +477,10 @@ export const services: Landing[] = [
   {
     kind: "service",
     slug: { id: "acara-privat", en: "private-events" },
+    foto: {
+      src: "/galeri/perayaan-tamu.jpg",
+      alt: { id: "Tamu mengambil hidangan dari meja prasmanan berhias bunga", en: "Guests serving themselves from a flower-decked buffet" },
+    },
     label: { id: "Acara Privat", en: "Private Events" },
     quote: "event",
     copy: {
@@ -597,6 +611,10 @@ export const services: Landing[] = [
   {
     kind: "service",
     slug: { id: "tumpeng-dan-hampers", en: "tumpeng-and-hampers" },
+    foto: {
+      src: "/images/foto/hampers-tiska.jpg",
+      alt: { id: "Kotak hampers hijau berpita satin bertulisan TISKA berisi kue kering, dengan aksen buah beri dan pinus", en: "Green hamper boxes tied with TISKA satin ribbons, filled with cookies and set with berry and pine accents" },
+    },
     label: { id: "Tumpeng & Hampers", en: "Tumpeng & Hampers" },
     quote: "event",
     copy: {
@@ -728,6 +746,10 @@ export const areas: Landing[] = [
   {
     kind: "area",
     slug: { id: "jakarta", en: "jakarta" },
+    foto: {
+      src: "/galeri/prasmanan-deret.jpg",
+      alt: { id: "Deretan chafing dish, tumpukan piring, dan rangkaian bunga di meja prasmanan", en: "A row of chafing dishes, stacked plates and flowers along the buffet table" },
+    },
     label: { id: "Jakarta", en: "Jakarta" },
     showKlien: true,
     quote: "corporate",
@@ -853,6 +875,10 @@ export const areas: Landing[] = [
   {
     kind: "area",
     slug: { id: "bogor", en: "bogor" },
+    foto: {
+      src: "/galeri/pernikahan-taman.jpg",
+      alt: { id: "Meja bundar bertaplak putih dan kursi kayu di bawah tenda kain, pernikahan di taman", en: "Round tables with white linen and wooden chairs under fabric canopies at a garden wedding" },
+    },
     label: { id: "Bogor", en: "Bogor" },
     showSertifikasi: true,
     quote: "event",
@@ -992,6 +1018,10 @@ export const areas: Landing[] = [
   {
     kind: "area",
     slug: { id: "tangerang-selatan", en: "tangerang-selatan" },
+    foto: {
+      src: "/galeri/pernikahan-rumah-kaca.jpg",
+      alt: { id: "Lorong pelaminan berhias bunga di dalam venue beratap kaca", en: "A flower-lined aisle inside a glass-roofed wedding venue" },
+    },
     label: { id: "Bintaro, BSD & Tangsel", en: "Bintaro, BSD & South Tangerang" },
     quote: "event",
     copy: {
@@ -1106,6 +1136,10 @@ export const areas: Landing[] = [
   {
     kind: "area",
     slug: { id: "depok-bekasi", en: "depok-bekasi" },
+    foto: {
+      src: "/galeri/korporat-plating.jpg",
+      alt: { id: "Piring berisi nasi, sate, dan lauk di atas daun pisang, siap diantar ke meja tamu", en: "Plates of rice, satay and sides on banana leaf, ready to be served to guests" },
+    },
     label: { id: "Depok & Bekasi", en: "Depok & Bekasi" },
     quote: "corporate",
     copy: {
@@ -1216,6 +1250,10 @@ export const areas: Landing[] = [
   {
     kind: "area",
     slug: { id: "sentul-cibinong", en: "sentul-cibinong" },
+    foto: {
+      src: "/galeri/dapur-tenda.jpg",
+      alt: { id: "Kru Tiska menata ratusan piring di meja panjang dalam tenda saji", en: "The Tiska crew plating hundreds of dishes along a long table in the service tent" },
+    },
     label: { id: "Sentul & Cibinong", en: "Sentul & Cibinong" },
     quote: "event",
     copy: {
@@ -1329,6 +1367,10 @@ export const areas: Landing[] = [
     kind: "area",
     induk: "jakarta",
     slug: { id: "jakarta-selatan", en: "south-jakarta" },
+    foto: {
+      src: "/galeri/dapur-plating.jpg",
+      alt: { id: "Chef Tiska bertopi putih menata hidangan pembuka di deretan piring", en: "Tiska chefs in white toques plating starters along a row of plates" },
+    },
     label: { id: "Jakarta Selatan", en: "South Jakarta" },
     showKlien: true,
     quote: "corporate",
@@ -1489,6 +1531,10 @@ export const areas: Landing[] = [
     kind: "area",
     induk: "jakarta",
     slug: { id: "jakarta-pusat", en: "central-jakarta" },
+    foto: {
+      src: "/galeri/prasmanan-sate.jpg",
+      alt: { id: "Sate dan sate telur puyuh di dalam chafing dish", en: "Satay and quail-egg skewers inside a chafing dish" },
+    },
     label: { id: "Jakarta Pusat", en: "Central Jakarta" },
     showKlien: true,
     quote: "corporate",
@@ -1649,6 +1695,10 @@ export const areas: Landing[] = [
     kind: "area",
     induk: "jakarta",
     slug: { id: "jakarta-timur", en: "east-jakarta" },
+    foto: {
+      src: "/galeri/korporat-bukber.jpg",
+      alt: { id: "Tamu mengambil sup hangat dari tim Tiska saat buka puasa bersama di kantor", en: "Guests receiving warm soup from the Tiska team at an office iftar" },
+    },
     label: { id: "Jakarta Timur", en: "East Jakarta" },
     quote: "corporate",
     copy: {
@@ -1812,6 +1862,10 @@ export const areas: Landing[] = [
     kind: "area",
     induk: "jakarta",
     slug: { id: "jakarta-utara", en: "north-jakarta" },
+    foto: {
+      src: "/galeri/pernikahan-adat.jpg",
+      alt: { id: "Pengantin berbusana adat Jawa berjalan di tengah tamu di ballroom", en: "A bride and groom in Javanese attire walking among guests in a ballroom" },
+    },
     label: { id: "Jakarta Utara", en: "North Jakarta" },
     quote: "corporate",
     copy: {
@@ -1969,6 +2023,10 @@ export const areas: Landing[] = [
     kind: "area",
     induk: "jakarta",
     slug: { id: "jakarta-barat", en: "west-jakarta" },
+    foto: {
+      src: "/galeri/prasmanan-gubukan.jpg",
+      alt: { id: "Jagung dan kacang rebus di tampah beralas daun pisang", en: "Boiled corn and peanuts on banana-leaf-lined trays" },
+    },
     label: { id: "Jakarta Barat", en: "West Jakarta" },
     quote: "event",
     copy: {
