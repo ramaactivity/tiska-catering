@@ -310,7 +310,7 @@ export const galeriPage = {
   ] satisfies RichText,
   // intro memakai prinsip brand docs/01-03
   intro:
-    "Momen-momen yang kami rayakan bersama pelanggan — pernikahan, acara korporat, hingga bingkisan istimewa.",
+    "Momen-momen yang kami rayakan bersama pelanggan — pernikahan, acara korporat, hingga syukuran keluarga.",
 };
 
 // ─── Halaman /kabar (postingan dari backoffice) ─────────────────────────────

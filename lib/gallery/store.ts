@@ -56,8 +56,8 @@ export async function getAllGallery(): Promise<GalleryItem[]> {
   return (await readRaw()).sort(byUrutan);
 }
 
-/** Untuk publik: item tersimpan, atau foto bawaan bila kosong. */
-export async function getPublicGallery(): Promise<
+/** Untuk publik: item tersimpan, atau foto bawaan bila kosong (bawaan punya teks Inggris untuk /en). */
+export async function getPublicGallery(lang: "id" | "en" = "id"): Promise<
   { src: string; alt: string; kategori: string; judul?: string }[]
 > {
   const items = (await readRaw()).sort(byUrutan);
@@ -70,6 +70,8 @@ export async function getPublicGallery(): Promise<
       // ada) dengan mencocokkan src ke lib/images. Foto asli pakai judul tersimpan.
       judul: i.judul ?? images.galeri.find((g) => g.src === i.imageUrl)?.judul,
     }));
+  if (lang === "en")
+    return images.galeri.map((g) => ({ src: g.src, alt: g.altEn, kategori: g.kategoriEn, judul: g.judulEn }));
   return images.galeri;
 }
 

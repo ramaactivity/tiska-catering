@@ -52,7 +52,7 @@ export async function HomePage({ lang }: { lang: Lang }) {
   const [banners, si, galeri] = await Promise.all([
     getActiveBanners(),
     getSiteImages(),
-    getPublicGallery(),
+    getPublicGallery(lang),
   ]);
 
   // Di /en, banner yang belum diterjemahkan tidak ditampilkan — mengikuti
@@ -133,7 +133,7 @@ export async function MenuPage({ lang }: { lang: Lang }) {
 
 export async function GaleriPage({ lang }: { lang: Lang }) {
   const { galeriPage } = t(lang);
-  const [si, galeri] = await Promise.all([getSiteImages(), getPublicGallery()]);
+  const [si, galeri] = await Promise.all([getSiteImages(), getPublicGallery(lang)]);
   return (
     <>
       <Nav lang={lang} />

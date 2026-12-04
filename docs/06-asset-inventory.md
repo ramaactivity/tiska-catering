@@ -9,7 +9,7 @@ Daftar aset visual: yang sudah ada, dan yang masih perlu dikumpulkan Muhamad. **
 | Aset | Status | Aksi |
 |---|---|---|
 | Logo Tiska (horizontal & vertikal) | ✅ Ada (PNG, perlu versi transparan/SVG) | Minta versi SVG/transparan resolusi tinggi |
-| Foto asli Tiska | ⚠️ Di Google Drive ("04. APRIL") — perlu dikurasi | Pilih & ekspor 12–20 foto terbaik |
+| Foto asli Tiska | ⚠️ Galeri ✅ 16 foto asli (4 Des 2026, `public/galeri`, dari Drive "001. TISKA EVENTS": pernikahan, korporat, prasmanan, perayaan, di balik layar). Section lain (hero, profil, CTA, menu) masih stok kecuali sudah diganti di /admin/foto | Lanjut kurasi untuk section lain; hampers belum punya foto asli |
 | Logo klien (BCA, BMW, dll) | ❌ Belum ada file resmi | Kumpulkan file logo resmi |
 | Foto figur publik (testimoni) | ⚠️ Hak pakai perlu dipastikan | Konfirmasi izin/sumber |
 

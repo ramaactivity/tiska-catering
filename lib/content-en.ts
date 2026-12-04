@@ -260,7 +260,7 @@ export const galeriPage: typeof id.galeriPage = {
   eyebrow: "Portfolio",
   judul: [{ text: "A gallery of " }, { text: "celebrations", italic: true }],
   intro:
-    "Moments we have celebrated with our clients — weddings, corporate events and special gifts.",
+    "Moments we have celebrated with our clients — weddings, corporate events and family celebrations.",
 };
 
 // ─── /news page ─────────────────────────────────────────────────────────────
