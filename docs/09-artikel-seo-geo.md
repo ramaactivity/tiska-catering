@@ -28,6 +28,8 @@ Riset pendukung: `docs/riset/2026-12-serp-kompetitor.md`, `docs/riset/2026-12-au
 
 ### Fakta yang boleh dipakai (sumber: lib/content.ts + S&K Tiska Ops)
 
+Rama (4 Des 2026): minimal pesanan, ketentuan, dan detail produk dibaca sendiri dari Tiska Ops — `data/syarat.json` (S&K) dan `data/pricelist-teks/*.txt` (pricelist 2026) di repo tiska-ops — jangan ditanyakan ke Rama. Harga tetap tidak ditulis di artikel.
+
 Berdiri 1980 · tiga generasi · dapur pusat Jl. Julang 1 No. 3 Tanah Sereal Bogor ±1.000 m² · Halal Indonesia + HACCP ·
 800+ menu · 2.500+ tamu/hari · 50+ personel/hari · kirim 1–2 jam ke Jakarta · minimum 25 pax (20 untuk acara intim) ·
 konfirmasi H-30 / H-14 / H-3 · test food bisa diantar ke rumah/kantor · perubahan porsi/menu prasmanan H-5 jam kantor ·
@@ -48,8 +50,8 @@ umumnya DP 50% H-30, lunas H-14 · instansi pemerintah boleh bayar setelah acara
 | Sel 29 Des | Buka puasa bersama kantor (rundown, takjil, menu) | Korporat | ✅ terjadwal |
 | Jum 4 Des 2026 | **Batch korporat, 6 artikel tayang** (Rama: "posting minimal 5 artikel lagi"): memilih catering kantor jakarta · membandingkan penawaran catering · pajak catering perusahaan · kontrak catering perusahaan · jamuan tamu kantor · catering gala dinner perusahaan | Korporat | ✅ tayang |
 | Sel 19 Jan 2027 | Menu catering halal bihalal kantor | Korporat | ✅ terjadwal |
-| Jan 2027 | Hampers Lebaran untuk relasi bisnis | Tumpeng & Hampers | ⏳ butuh detail hampers Ramadan dari Rama |
-| Jan 2027 | Menu pernikahan adat Sunda per prosesi | Pernikahan | ⏳ butuh konfirmasi Rama |
+| Sel 5 Jan 2027 | Hampers Lebaran perusahaan (fakta dari pricelist Tiska Ops no. 10 & 11: katalog Ramadan + Sedandang) | Tumpeng & Hampers | ✅ terjadwal |
+| — | ~~Menu pernikahan adat Sunda per prosesi~~ — dibatalkan: pricelist/S&K Tiska Ops tidak memuat menu per prosesi adat Sunda. Pengganti yang datanya ada: hantaran lamaran (pricelist no. 05) | Pernikahan | ⏳ kandidat |
 
 Kalender musim: Imlek 6 Feb 2027, Ramadan mulai ±8 Feb 2027, Idulfitri ±10–11 Mar 2027 → artikel hampers & bukber harus tayang awal Januari.
 

@@ -20,6 +20,7 @@ import kontrakCateringPerusahaan from "./kontrak-catering-perusahaan.ts";
 import jamuanTamuKantor from "./jamuan-tamu-kantor.ts";
 import cateringGalaDinnerPerusahaan from "./catering-gala-dinner-perusahaan.ts";
 import halalBihalalKantor from "./halal-bihalal-kantor.ts";
+import hampersLebaranPerusahaan from "./hampers-lebaran-perusahaan.ts";
 
 // Registri panduan. Tambah artikel baru di sini; tayang otomatis saat tanggal `terbit` (WIB) tiba.
 // Jadwal & rencana topik: docs/09-artikel-seo-geo.md.
@@ -45,4 +46,5 @@ export const semuaPanduan: Panduan[] = [
   jamuanTamuKantor,
   cateringGalaDinnerPerusahaan,
   halalBihalalKantor,
+  hampersLebaranPerusahaan,
 ];

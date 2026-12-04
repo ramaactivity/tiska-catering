@@ -76,7 +76,7 @@ Halal bihalal sering dihadiri lebih banyak orang daripada perkiraan awal, karena
 
 ## Kapan sebaiknya memesan catering halal bihalal?
 
-Banyak perusahaan menggelar halal bihalal pada minggu-minggu yang sama setelah Lebaran, sehingga jadwal vendor cepat terisi. Untuk acara besar, konfirmasi paling lambat H-30, artinya pemesanan idealnya sudah dilakukan sebelum Ramadan berakhir. Bila perusahaan Anda juga menggelar buka puasa bersama, kedua acara bisa dibicarakan sekaligus dengan vendor yang sama. Persiapan bukber kami bahas di [buka puasa bersama kantor](/panduan/buka-puasa-bersama-kantor).
+Banyak perusahaan menggelar halal bihalal pada minggu-minggu yang sama setelah Lebaran, sehingga jadwal vendor cepat terisi. Untuk acara besar, konfirmasi paling lambat H-30, artinya pemesanan idealnya sudah dilakukan sebelum Ramadan berakhir. Bila perusahaan Anda juga menggelar buka puasa bersama, kedua acara bisa dibicarakan sekaligus dengan vendor yang sama. Persiapan bukber kami bahas di [buka puasa bersama kantor](/panduan/buka-puasa-bersama-kantor). Bingkisan untuk klien dan mitra menjelang Lebaran kami bahas di [hampers Lebaran perusahaan](/panduan/hampers-lebaran-perusahaan).
 
 Untuk kantor di kawasan seperti Pulogadung atau Cawang di [Jakarta Timur](/area/jakarta-timur), sampaikan juga akses gedung dan jam bongkar muat kepada vendor sejak awal.`,
   faq: [
