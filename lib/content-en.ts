@@ -699,6 +699,7 @@ export const footer: typeof id.footer = {
       { label: "Services", href: "/en/services" },
       { label: "Menu", href: "/en/menu" },
       { label: "Gallery", href: "/en/gallery" },
+      { label: "News", href: "/en/news" },
       { label: "Clients", href: "/en#klien" },
       { label: "FAQ", href: "/en#faq" },
     ],

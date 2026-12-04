@@ -5,6 +5,12 @@ import KabarDetail, { kabarDetailMetadata } from "@/components/pages/KabarDetail
 // revalidatePath, jadi perubahan tetap tampil seketika. Sebelumnya
 // force-dynamic, yang mengirim no-store dan membuat TTFB ~1,1 detik.
 export const revalidate = 60;
+// Tanpa generateStaticParams, rute dinamis dirender ulang tiap request
+// (cache-control no-store, audit 4 Des 2026). Array kosong = dibuat saat
+// pertama dibuka lalu di-cache.
+export function generateStaticParams() {
+  return [];
+}
 
 type Props = { params: Promise<{ slug: string }> };
 

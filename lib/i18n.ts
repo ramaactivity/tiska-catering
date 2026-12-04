@@ -30,6 +30,8 @@ export function switchPath(path: string, to: Lang): string {
   if ((to === "en") === fromEn) return path;
 
   const [seg, slug, ...rest] = parts;
+  // Panduan baru tersedia dalam Bahasa Indonesia.
+  if (seg === "panduan") return to === "en" ? "/en" : path;
   const map = to === "en" ? SEGMENT : SEGMENT_ID;
   const out = seg ? [map[seg] ?? seg] : [];
   if (slug) {

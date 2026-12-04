@@ -968,6 +968,8 @@ export const footer = {
       { label: "Layanan", href: "/layanan" },
       { label: "Menu", href: "/menu" },
       { label: "Galeri", href: "/galeri" },
+      { label: "Kabar", href: "/kabar" },
+      { label: "Panduan Acara", href: "/panduan" },
       { label: "Klien", href: "/#klien" },
       { label: "FAQ", href: "/#faq" },
     ],
@@ -980,7 +982,7 @@ export const footer = {
       // Keputusan Rama (11 Jun 2026): kedua email aktif, tampilkan keduanya
       { label: company.email, href: `mailto:${company.email}` },
       { label: company.emailAlt, href: `mailto:${company.emailAlt}` },
-      { label: company.website, href: "https://www.tiskacatering.com" },
+      { label: company.website, href: "https://tiskacatering.com" },
       { label: company.alamat },
     ],
     ikuti: [

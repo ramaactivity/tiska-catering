@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getPublishedPosts } from "@/lib/posts/store";
 import { areas, landingPath, services } from "@/lib/landing";
 import { switchPath } from "@/lib/i18n";
+import { panduanTayang, pathPanduan } from "@/lib/panduan";
 
 const SITE_URL = "https://tiskacatering.com";
 
@@ -20,6 +21,7 @@ function pair(idPath: string, priority: number, enPath = switchPath(idPath, "en"
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Storage sedang gangguan → sitemap tetap tayang tanpa daftar artikel.
   const posts = await getPublishedPosts().catch(() => []);
+  const panduan = await panduanTayang().catch(() => []);
   // lastModified hanya dipasang di tempat yang tanggalnya benar-benar diketahui.
   // Mengarang tanggal untuk halaman statis lebih buruk daripada tidak
   // mencantumkannya — Google mengabaikan lastmod yang terbukti tidak akurat.
@@ -43,6 +45,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...pair("/kabar", 0.6).map((e) =>
       kabarTerbaru ? { ...e, lastModified: kabarTerbaru } : e,
     ),
+    // Panduan baru ada dalam Bahasa Indonesia — tanpa pasangan hreflang.
+    { url: `${SITE_URL}/panduan`, priority: 0.7, ...(panduan[0] && { lastModified: panduan[0].terbit }) },
+    ...panduan.map((p) => ({
+      url: SITE_URL + pathPanduan(p.slug),
+      lastModified: p.diperbarui ?? p.terbit,
+      priority: 0.6,
+    })),
     ...posts.flatMap((p) =>
       p.en?.judul
         ? pair(`/kabar/${p.slug}`, 0.5).map((e) => ({ ...e, lastModified: p.updatedAt }))

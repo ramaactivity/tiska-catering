@@ -123,5 +123,7 @@ function refreshPublic() {
   revalidatePath("/kabar");
   revalidatePath("/en");
   revalidatePath("/en/news");
+  revalidatePath("/kabar/[slug]", "page");
+  revalidatePath("/en/news/[slug]", "page");
   revalidatePath("/admin");
 }
