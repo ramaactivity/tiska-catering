@@ -37,7 +37,7 @@ nasi box H-2 · waktu/agenda H-3 · tambahan porsi min 10% · makanan aman 4 jam
 layanan standar 6 jam (1 persiapan + 4 penyajian + 1 penutupan) · prasmanan < 500 porsi = satu titik ·
 umumnya DP 50% H-30, lunas H-14 · instansi pemerintah boleh bayar setelah acara (invoice/faktur + kwitansi bermaterai) · rekanan Puri Begawan.
 
-**Belum boleh ditulis sampai Rama konfirmasi:** menu adat Sunda spesifik (kata "Sunda" belum ada di situs), hampers Imlek/Natal, klaim gluten-free/alergen, nomor sertifikat halal/HACCP, biaya test food.
+**Belum boleh ditulis sampai Rama konfirmasi:** menu adat Sunda spesifik (kata "Sunda" belum ada di situs), hampers Imlek, klaim gluten-free/alergen, nomor sertifikat halal/HACCP, biaya test food. (Hampers Natal/akhir tahun boleh sejak 4 Des 2026 — Rama minta artikel Natal; fakta dari pricelist Tiska Ops no. 08 Artisan Holiday Hampers 2025.)
 
 ## Jadwal (Selasa & Jumat)
 
@@ -51,6 +51,9 @@ umumnya DP 50% H-30, lunas H-14 · instansi pemerintah boleh bayar setelah acara
 | Jum 4 Des 2026 | **Batch korporat, 6 artikel tayang** (Rama: "posting minimal 5 artikel lagi"): memilih catering kantor jakarta · membandingkan penawaran catering · pajak catering perusahaan · kontrak catering perusahaan · jamuan tamu kantor · catering gala dinner perusahaan | Korporat | ✅ tayang |
 | Sel 19 Jan 2027 | Menu catering halal bihalal kantor | Korporat | ✅ terjadwal |
 | Sel 5 Jan 2027 | Hampers Lebaran perusahaan (fakta dari pricelist Tiska Ops no. 10 & 11: katalog Ramadan + Sedandang) | Tumpeng & Hampers | ✅ terjadwal |
+| Jum 4 Des 2026 | **Batch korporat ke-2, 6 artikel tayang** (Rama: "posting artikel lagi yang korporat"): konsumsi rapat kerja (paket meeting full/half day, pricelist no. 12) · snack box rapat · catering peresmian kantor (Zeelandia, BMW) · catering acara instansi pemerintah (SBM Kemenkeu, tanpa angka) · pencatatan biaya konsumsi rapat (PMK 66/2023 via DDTC, SE-27/1986 via Ortax) · catering event outdoor skala besar (studi kasus SRC Lido) | Korporat | ✅ tayang |
+| Jum 4 Des 2026 | **Natal** (Rama: "sebentar lagi natal dan ramadan"): hampers Natal perusahaan (Tumpeng & Hampers) · catering perayaan Natal kantor (Korporat) — tayang langsung karena Natal tinggal 3 minggu | campuran | ✅ tayang |
+| Jum 8 Jan 2027 | Buka puasa bersama anak yatim (program CSR Ramadan) — menu iftar & stall dari pricelist no. 09, Sedandang no. 11 | Korporat | ✅ terjadwal |
 | — | ~~Menu pernikahan adat Sunda per prosesi~~ — dibatalkan: pricelist/S&K Tiska Ops tidak memuat menu per prosesi adat Sunda. Pengganti yang datanya ada: hantaran lamaran (pricelist no. 05) | Pernikahan | ⏳ kandidat |
 
 Kalender musim: Imlek 6 Feb 2027, Ramadan mulai ±8 Feb 2027, Idulfitri ±10–11 Mar 2027 → artikel hampers & bukber harus tayang awal Januari.
@@ -77,7 +80,7 @@ Fakta pajak (dicek ke DDTC & Ortax, dikutip sebagai tautan di artikel pajak): ka
 objek PBJT makanan/minuman UU HKPD (tarif maks 10%, per perda), PPh 23 2% dari bruto (PMK 141/2015), tanpa NPWP +100%.
 Artikel pajak wajib tetap menyuruh pembaca konfirmasi ke tim pajaknya; jangan tulis tarif perda daerah tertentu.
 
-Kandidat berikutnya: konsumsi rapat kerja (raker) di luar kota · catering untuk 100 orang (hitungan) · snack box rapat ·
+Kandidat berikutnya (raker & snack box sudah tayang 4 Des): catering untuk 100 orang (hitungan) · hampers Imlek (Imlek 6 Feb 2027, pricelist no. 17 — tanya Rama dulu) ·
 catering acara di gedung pertemuan Jabodetabek (tanpa mengklaim venue tertentu). Nama klien (Telkom, Indosat, BMW, Bank DBS, dll.
 dari dokumentasi Drive) **boleh** disebut (izin Rama 4 Des 2026). Aturan: sebut hanya klien + jenis acara yang ada folder
 dokumentasinya di Drive (mis. bukber Telkomsat/Indosat/BMW/WCS, halal bihalal Telkomsat/Indosat/Bank DBS, HUT Telkom GBK,
@@ -125,3 +128,12 @@ Sumber ketiga (paling kaya): Google Drive Tiska "003.FOLDER TISKA → 001. TISKA
 `https://drive.google.com/thumbnail?id=<fileId>&sz=w2400`, daftar isi folder lewat `embeddedfolderview?id=<folderId>`.
 Sampul batch korporat (bukber lesehan, halal bihalal, prasmanan kantor, meja rapat, gala dinner) diambil dari sini.
 Jangan pakai foto yang memperlihatkan logo/nama klien di sampul tanpa izin Rama.
+
+## Studi kasus SRC Lido (4 Des 2026)
+
+Rama: event SRC adalah acara yang paling dibanggakan. Fakta diambil dari naskah voice-over reels yang dikirim Rama + foto Drive
+`2026/001. JANUARI/01. EVENT SRC LIDO`: Pesta Retail 2026 (apresiasi SRC Sampoerna untuk mitra retail), Januari 2026, lapangan
+±1 ha kawasan Lido, ±4.000 tamu dengan sistem plating, ratusan kru, roti & es krim dari vendor sponsor disajikan bersamaan,
+hujan H-3 → sepatu kru dibungkus plastik, jalur mendadak ditutup untuk VIP → rute alternatif. Jangan menambah angka/detail
+di luar sumber itu. Catatan nama folder Drive: "GATHERING KEMENHAM (IBUIBU)" ternyata spanduknya acara paguyuban pensiunan
+Kementerian ESDM di Cisarua — di artikel ditulis tanpa nama instansi.
