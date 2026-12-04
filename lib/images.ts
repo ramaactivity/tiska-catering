@@ -103,12 +103,12 @@ export const images = {
       alt: "Steak panggang premium dengan asparagus",
     },
     mediterranean: {
-      src: "https://images.unsplash.com/photo-1540914124281-342587941389?auto=format&fit=crop&w=900&q=85",
-      alt: "Mezze segar khas Mediterania dengan hummus",
+      src: "/images/foto/menu-mediterranean.jpg",
+      alt: "Sate ayam panggang di atas nasi pilaf dengan roti pita, hummus, dan saus bawang putih",
     },
     peranakan: {
-      src: "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=900&q=85",
-      alt: "Hidangan berempah tersaji di atas daun pisang",
+      src: "/images/foto/menu-peranakan.jpg",
+      alt: "Mie kari ayam Nyonya di mangkuk porselen Peranakan dengan sambal dan jeruk limau",
     },
     vegetarian: {
       src: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85",
@@ -138,12 +138,12 @@ export const images = {
       alt: "Pasta segar diolah langsung",
     },
     mediterranean: {
-      src: "https://images.unsplash.com/photo-1540914124281-342587941389?auto=format&fit=crop&w=1600&q=88",
-      alt: "Mezze segar khas Mediterania",
+      src: "/images/foto/menu-mediterranean.jpg",
+      alt: "Sate ayam panggang di atas nasi pilaf dengan roti pita, hummus, dan saus bawang putih",
     },
     peranakan: {
-      src: "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=1600&q=88",
-      alt: "Hidangan Peranakan berempah",
+      src: "/images/foto/menu-peranakan.jpg",
+      alt: "Mie kari ayam Nyonya di mangkuk porselen Peranakan dengan sambal dan jeruk limau",
     },
     vegetarian: {
       src: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1600&q=88",

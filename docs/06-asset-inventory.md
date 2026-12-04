@@ -83,3 +83,8 @@ generate 3:2 ≥2400×1600, hidangan di tengah dengan ruang kosong di semua sisi
 Negative: text, letters, logo, watermark, brand labels, hands, people, floating cutlery, plastic-looking food, oversaturated,
 cartoon, CGI look, stock photo look, cluttered background, fake steam, merged skewers, deformed bread, cut-off bowls.
 Setelah generate: cek tekstur dari dekat (crop 100%), tolak yang terlihat AI/plastik, ulang maks 2 kali per slot.
+
+**Status: SELESAI 4 Des 2026.** Kedua gambar sudah terpasang di `lib/images.ts`. 4 gambar dibuat (2 varian per slot, 135 kredit/gambar),
+yang dipakai varian B untuk keduanya. Kredit: 21.975 → 21.435 (terpakai 540).
+Mediterranean: https://www.magnific.com/app/creation/gOCoyMiSXO · Peranakan: https://www.magnific.com/app/creation/rgtDScAxtc
+(varian yang tidak dipakai: bxXcjZ85Y2, cpOLeKP0eP). Kalau nanti ada foto asli hidangan ini dari acara Tiska, ganti lewat /admin/foto.
