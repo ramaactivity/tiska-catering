@@ -67,6 +67,7 @@ export const nav = {
     { label: "Layanan", href: "/layanan" },
     { label: "Menu", href: "/menu" },
     { label: "Kabar", href: "/kabar" },
+    { label: "Panduan", href: "/panduan" },
     { label: "Tentang", href: "/tentang" },
     { label: "FAQ", href: "/#faq" },
   ],
