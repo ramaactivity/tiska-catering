@@ -14,7 +14,7 @@ const BAWAH = "## English\n\nVersi bahasa Inggris tersedia di [/en](https://tisk
 export async function GET() {
   const panduan = await panduanTayang().catch(() => []);
   const daftar = panduan.length
-    ? `## Panduan acara\n\n${panduan
+    ? `## Artikel\n\n${panduan
         .map((p) => `- [${p.judul}](${SITE_URL}${pathPanduan(p.slug)}): ${p.ringkasan}`)
         .join("\n")}\n\n`
     : "";

@@ -49,11 +49,11 @@ function labelLanding(path: string): string | null {
 // ─── Daftar /panduan ─────────────────────────────────────────────────────────
 
 export const panduanIndexMetadata: Metadata = {
-  title: "Panduan Acara | Merencanakan Katering Kantor, Pernikahan & Syukuran",
+  title: "Artikel | Merencanakan Katering Kantor, Pernikahan & Syukuran",
   description:
-    "Panduan dari dapur Tiska Catering sejak 1980: menghitung porsi, menyusun menu, jadwal pemesanan, dan dokumen vendor untuk acara di Jakarta & Bogor.",
+    "Artikel dari dapur Tiska Catering sejak 1980: menghitung porsi, menyusun menu, jadwal pemesanan, dan dokumen vendor untuk acara di Jakarta & Bogor.",
   alternates: { canonical: "/panduan" },
-  openGraph: { url: "/panduan", type: "website", title: "Panduan Acara — Tiska Catering" },
+  openGraph: { url: "/panduan", type: "website", title: "Artikel — Tiska Catering" },
 };
 
 export async function PanduanIndex() {
@@ -68,7 +68,7 @@ export async function PanduanIndex() {
       {jsonLd({
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        name: "Panduan Acara — Tiska Catering",
+        name: "Artikel — Tiska Catering",
         url: `${SITE_URL}/panduan`,
         publisher: ORG,
         hasPart: semua.map((p) => ({
@@ -80,7 +80,7 @@ export async function PanduanIndex() {
       <Nav lang="id" />
       <main>
         <PageHero
-          eyebrow="Panduan Acara"
+          eyebrow="Artikel"
           judul={[{ text: "Dari dapur, " }, { text: "untuk perencana acara", italic: true }]}
           intro="Catatan praktis dari 45 tahun menyiapkan hidangan untuk rapat, pernikahan, dan syukuran — supaya Anda bisa merencanakan dengan tenang."
         />
@@ -100,7 +100,7 @@ export async function PanduanIndex() {
               </nav>
             )}
             {kelompok.length === 0 && (
-              <p className="text-[16px] text-paper-ink/70">Panduan pertama sedang disiapkan.</p>
+              <p className="text-[16px] text-paper-ink/70">Artikel pertama sedang disiapkan.</p>
             )}
             {kelompok.map((g) => (
               <section
@@ -161,7 +161,7 @@ function DaftarPanduan({ daftar, si }: { daftar: Panduan[]; si: SiteImages }) {
   );
 }
 
-/** Bagian "Panduan Acara" di halaman Kabar: kabar diisi dari admin, panduan dari repo — supaya artikel tidak hanya ditautkan dari footer. */
+/** Bagian "Artikel" di halaman Kabar: kabar diisi dari admin, panduan dari repo — supaya artikel tidak hanya ditautkan dari footer. */
 export async function PanduanDiKabar() {
   const [semua, si] = await Promise.all([panduanTayang(), getSiteImages()]);
   if (!semua.length) return null;
@@ -170,7 +170,7 @@ export async function PanduanDiKabar() {
       <div className="mx-auto max-w-[1280px]">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-x-8 gap-y-4 border-b border-line-d pb-5">
           <div>
-            <p className="mb-3 text-[11px] uppercase tracking-[0.22em] text-gold-deep">Panduan Acara</p>
+            <p className="mb-3 text-[11px] uppercase tracking-[0.22em] text-gold-deep">Artikel</p>
             <h2 className="font-display text-[clamp(28px,3.4vw,42px)] font-light leading-[1.15]">
               Catatan praktis untuk perencana acara
             </h2>
@@ -179,7 +179,7 @@ export async function PanduanDiKabar() {
             href="/panduan"
             className="rounded-full border border-line-d px-5 py-2.5 text-[12px] uppercase tracking-[0.16em] text-paper-ink/80 transition-colors hover:border-gold-deep hover:text-gold-deep"
           >
-            Semua panduan · {semua.length}
+            Semua artikel · {semua.length}
           </Link>
         </div>
         <DaftarPanduan daftar={semua.slice(0, 6)} si={si} />
@@ -190,7 +190,7 @@ export async function PanduanDiKabar() {
 
 export async function panduanMetadata(slug: string): Promise<Metadata> {
   const p = await panduanBySlug(slug);
-  if (!p) return { title: "Panduan tidak ditemukan" };
+  if (!p) return { title: "Artikel tidak ditemukan" };
   const si = await getSiteImages();
   const url = pathPanduan(p.slug);
   return {
@@ -247,7 +247,7 @@ export async function PanduanDetail({ slug }: { slug: string }) {
             "@type": "BreadcrumbList",
             itemListElement: [
               { "@type": "ListItem", position: 1, name: "Beranda", item: SITE_URL },
-              { "@type": "ListItem", position: 2, name: "Panduan", item: `${SITE_URL}/panduan` },
+              { "@type": "ListItem", position: 2, name: "Artikel", item: `${SITE_URL}/panduan` },
               { "@type": "ListItem", position: 3, name: p.judul, item: url },
             ],
           },
@@ -269,7 +269,7 @@ export async function PanduanDetail({ slug }: { slug: string }) {
               <nav aria-label="Remah roti" className="mb-8 text-[12px] text-paper/50">
                 <Link href="/" className="hover:text-gold-soft">Beranda</Link>
                 <span className="mx-2">›</span>
-                <Link href="/panduan" className="hover:text-gold-soft">Panduan</Link>
+                <Link href="/panduan" className="hover:text-gold-soft">Artikel</Link>
                 <span className="mx-2">›</span>
                 <span className="text-paper/70">{p.kategori}</span>
               </nav>
@@ -366,7 +366,7 @@ export async function PanduanDetail({ slug }: { slug: string }) {
         {lainnya.length > 0 && (
           <section className="bg-paper-bg px-6 pb-[12vh] text-paper-ink md:px-10">
             <div className="mx-auto max-w-[1080px] border-t border-line-d pt-12">
-              <p className="mb-6 text-[11px] uppercase tracking-[0.24em] text-gold-deep">Panduan lainnya</p>
+              <p className="mb-6 text-[11px] uppercase tracking-[0.24em] text-gold-deep">Artikel lainnya</p>
               <ul className="grid gap-6 md:grid-cols-3">
                 {lainnya.map((x) => (
                   <li key={x.slug}>
