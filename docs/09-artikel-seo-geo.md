@@ -46,7 +46,8 @@ umumnya DP 50% H-30, lunas H-14 · instansi pemerintah boleh bayar setelah acara
 | Sel 15 Des | Catering family gathering perusahaan | Korporat | ✅ terjadwal |
 | Sel 22 Des | Catering intimate wedding 50–100 tamu | Pernikahan | ✅ terjadwal |
 | Sel 29 Des | Buka puasa bersama kantor (rundown, takjil, menu) | Korporat | ✅ terjadwal |
-| Jan 2027 | Batch korporat Jakarta & Jabodetabek (POV procurement/HR/GA) — lihat bagian "Batch korporat" | Korporat | ⏳ riset |
+| Jum 4 Des 2026 | **Batch korporat, 6 artikel tayang** (Rama: "posting minimal 5 artikel lagi"): memilih catering kantor jakarta · membandingkan penawaran catering · pajak catering perusahaan · kontrak catering perusahaan · jamuan tamu kantor · catering gala dinner perusahaan | Korporat | ✅ tayang |
+| Sel 19 Jan 2027 | Menu catering halal bihalal kantor | Korporat | ✅ terjadwal |
 | Jan 2027 | Hampers Lebaran untuk relasi bisnis | Tumpeng & Hampers | ⏳ butuh detail hampers Ramadan dari Rama |
 | Jan 2027 | Menu pernikahan adat Sunda per prosesi | Pernikahan | ⏳ butuh konfirmasi Rama |
 
@@ -55,6 +56,28 @@ Kalender musim: Imlek 6 Feb 2027, Ramadan mulai ±8 Feb 2027, Idulfitri ±10–1
 Kata kunci komersial lokal ("catering kantor jakarta selatan", "catering pernikahan bogor") **bukan** untuk artikel — itu tugas halaman `/layanan/*`, `/area/*`, dan Google Business Profile.
 
 Catatan jadwal: Jumat 1 Jan 2027 libur Tahun Baru — slot dilewati.
+
+## Batch korporat (4 Des 2026)
+
+Rama: klien Tiska mayoritas korporat → artikel ditulis dari POV orang yang mencari katering di perusahaan
+(HR, GA, sekretaris direksi, procurement, finance, panitia/EO internal). Riset kata kunci pakai Google autocomplete
+(`suggestqueries.google.com`, hl=id gl=id). Sinyal yang muncul:
+
+- Mencari vendor: catering kantor jakarta (+selatan/barat/pusat), catering corporate jakarta, vendor catering perusahaan,
+  catering acara kantor, catering karyawan jakarta, catering prasmanan jakarta, catering premium jakarta.
+- Finance/procurement: pph 23 catering (berapa persen, kode objek), pajak catering berapa persen, faktur pajak catering,
+  konsumsi rapat kena pajak apa / masuk akun apa, kontrak / perjanjian kontrak catering.
+- Jenis acara: jamuan tamu kantor, menu/set menu gala dinner, menu catering halal bihalal, menu rapat kerja, snack rapat.
+- Ukuran: catering untuk 100 orang, 500 pax untuk berapa orang.
+- Lokasi Jabodetabek: catering tangerang/bsd/serpong/bekasi/cikarang/depok/cibubur/sentul, catering ICE BSD, catering JCC.
+
+Fakta pajak (dicek ke DDTC & Ortax, dikutip sebagai tautan di artikel pajak): katering bukan objek PPN (Pasal 4A UU PPN),
+objek PBJT makanan/minuman UU HKPD (tarif maks 10%, per perda), PPh 23 2% dari bruto (PMK 141/2015), tanpa NPWP +100%.
+Artikel pajak wajib tetap menyuruh pembaca konfirmasi ke tim pajaknya; jangan tulis tarif perda daerah tertentu.
+
+Kandidat berikutnya: konsumsi rapat kerja (raker) di luar kota · catering untuk 100 orang (hitungan) · snack box rapat ·
+catering acara di gedung pertemuan Jabodetabek (tanpa mengklaim venue tertentu). Nama klien (Telkom, Indosat, BMW, Bank DBS, dll.
+dari dokumentasi Drive) **belum boleh** ditulis sampai Rama setuju.
 
 ## Halaman wilayah Jakarta (4 Des 2026)
 
@@ -90,3 +113,9 @@ venue/klien spesifik per wilayah tanpa data dari Rama. Kandidat berikutnya bila 
 slot /admin/foto diganti (sebelumnya artikel gubukan memakai slot yang ternyata berisi foto waffle, dan dua artikel masih foto stok).
 Sumber foto asli: Studio Konten `brands/tiska/aset/foto/` (resolusi tinggi, makanan) dan pustaka SinaraCast (foto acara,
 diambil satu panel dari kolase story 828 px lalu dipertajam: Lanczos + unsharp). Hindari foto story yang ada teks, harga, atau hasil AI.
+
+Sumber ketiga (paling kaya): Google Drive Tiska "003.FOLDER TISKA → 001. TISKA EVENTS" (dibagikan publik oleh Rama, 2023–2026,
+±176 acara / ±36 ribu file, per bulan → per acara → FOTO/VIDEO/IPHONE). Unduh resolusi tinggi tanpa login lewat
+`https://drive.google.com/thumbnail?id=<fileId>&sz=w2400`, daftar isi folder lewat `embeddedfolderview?id=<folderId>`.
+Sampul batch korporat (bukber lesehan, halal bihalal, prasmanan kantor, meja rapat, gala dinner) diambil dari sini.
+Jangan pakai foto yang memperlihatkan logo/nama klien di sampul tanpa izin Rama.

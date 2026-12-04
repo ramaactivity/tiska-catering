@@ -13,6 +13,13 @@ import konsumsiSeminarSehariPenuh from "./konsumsi-seminar-sehari-penuh.ts";
 import cateringFamilyGathering from "./catering-family-gathering.ts";
 import cateringIntimateWedding from "./catering-intimate-wedding.ts";
 import bukaPuasaBersamaKantor from "./buka-puasa-bersama-kantor.ts";
+import memilihCateringKantorJakarta from "./memilih-catering-kantor-jakarta.ts";
+import membandingkanPenawaranCatering from "./membandingkan-penawaran-catering.ts";
+import pajakCateringPerusahaan from "./pajak-catering-perusahaan.ts";
+import kontrakCateringPerusahaan from "./kontrak-catering-perusahaan.ts";
+import jamuanTamuKantor from "./jamuan-tamu-kantor.ts";
+import cateringGalaDinnerPerusahaan from "./catering-gala-dinner-perusahaan.ts";
+import halalBihalalKantor from "./halal-bihalal-kantor.ts";
 
 // Registri panduan. Tambah artikel baru di sini; tayang otomatis saat tanggal `terbit` (WIB) tiba.
 // Jadwal & rencana topik: docs/09-artikel-seo-geo.md.
@@ -31,4 +38,11 @@ export const semuaPanduan: Panduan[] = [
   cateringFamilyGathering,
   cateringIntimateWedding,
   bukaPuasaBersamaKantor,
+  memilihCateringKantorJakarta,
+  membandingkanPenawaranCatering,
+  pajakCateringPerusahaan,
+  kontrakCateringPerusahaan,
+  jamuanTamuKantor,
+  cateringGalaDinnerPerusahaan,
+  halalBihalalKantor,
 ];
