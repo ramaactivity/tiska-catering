@@ -325,11 +325,11 @@ export const services: Landing[] = [
           {
             type: "prose",
             heading: [
-              { text: "Sejak 1990 di " },
-              { text: "gedung-gedung Bogor & Jakarta", italic: true },
+              { text: "Pernikahan gedung di Bogor & Jakarta " },
+              { text: "sejak 1990", italic: true },
             ],
             paragraphs: [
-              "Tiska mulai melayani pernikahan besar di gedung-gedung Bogor dan Jakarta sejak 1990, setelah satu dekade merintis dari dapur rumahan. Tiga generasi kemudian, prinsipnya tetap sama: hidangan yang membuat tamu merasa diistimewakan, sementara sorotan tetap milik kedua mempelai.",
+              "Berdiri pada 1980 dari dapur rumahan, Tiska mulai melayani pernikahan besar di gedung-gedung Bogor dan Jakarta sejak 1990. Tiga generasi kemudian, prinsipnya tetap sama: hidangan yang membuat tamu merasa diistimewakan, sementara sorotan tetap milik kedua mempelai.",
               "Menu dapat disusun dari lebih dari 800 pilihan — hidangan Nusantara, Peranakan, Asian, Western, hingga Mediterranean — atau dirancang khusus mengikuti tema dan tradisi keluarga Anda. Semua dimulai dengan percakapan, lalu test food yang bisa kami antar ke rumah.",
             ],
           },
@@ -406,11 +406,11 @@ export const services: Landing[] = [
           {
             type: "prose",
             heading: [
-              { text: "Since 1990 in the " },
-              { text: "halls of Bogor & Jakarta", italic: true },
+              { text: "Weddings in the halls of Bogor & Jakarta " },
+              { text: "since 1990", italic: true },
             ],
             paragraphs: [
-              "Tiska began catering large weddings in the reception halls of Bogor and Jakarta in 1990, after a decade growing from a home kitchen. Three generations on, the principle has not changed: food that makes every guest feel honoured, while the spotlight stays on the couple.",
+              "Founded in 1980 as a home kitchen, Tiska began catering large weddings in the reception halls of Bogor and Jakarta in 1990. Three generations on, the principle has not changed: food that makes every guest feel honoured, while the spotlight stays on the couple.",
               "Menus can be drawn from more than 800 dishes — Indonesian, Peranakan, Asian, Western, and Mediterranean — or designed around your theme and family traditions. It all begins with a conversation, followed by a food tasting we can deliver to your home.",
             ],
           },
@@ -767,7 +767,7 @@ export const areas: Landing[] = [
             type: "prose",
             heading: [{ text: "Dekat dengan " }, { text: "klien Jakarta", italic: true }],
             paragraphs: [
-              "Sejak 1990 Tiska melayani pernikahan dan acara di gedung-gedung Jakarta. Semua hidangan disiapkan di dapur kami di Bogor, lalu dikirim dengan pengemasan dan logistik yang menjaga kesegarannya sampai di lokasi acara.",
+              "Berdiri di Bogor pada 1980, Tiska melayani pernikahan dan acara di gedung-gedung Jakarta sejak 1990. Semua hidangan disiapkan di dapur kami di Bogor, lalu dikirim dengan pengemasan dan logistik yang menjaga kesegarannya sampai di lokasi acara.",
               "Kami melayani seluruh wilayah Jakarta — dari kawasan perkantoran Sudirman, Kuningan, dan TB Simatupang hingga hunian di Jakarta Selatan, Pusat, Barat, Timur, dan Utara.",
             ],
           },
@@ -829,7 +829,7 @@ export const areas: Landing[] = [
             type: "prose",
             heading: [{ text: "Close to our " }, { text: "Jakarta clients", italic: true }],
             paragraphs: [
-              "Tiska has catered weddings and events in Jakarta's reception halls since 1990. Every dish is prepared in our kitchen in Bogor, then delivered with packaging and logistics that keep it fresh all the way to the venue.",
+              "Founded in Bogor in 1980, Tiska has catered weddings and events in Jakarta's reception halls since 1990. Every dish is prepared in our kitchen in Bogor, then delivered with packaging and logistics that keep it fresh all the way to the venue.",
               "We serve all of Jakarta — from the business districts of Sudirman, Kuningan, and TB Simatupang to homes across South, Central, West, East, and North Jakarta.",
             ],
           },

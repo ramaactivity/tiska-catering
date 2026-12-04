@@ -486,6 +486,32 @@ export const faqCategories: typeof id.faqCategories = [
           },
         ],
       },
+      {
+        q: "Can the number of portions, the menu or the event schedule be changed after ordering?",
+        a: [
+          {
+            p: "Yes, within these deadlines. Please notify us during office hours, 09.00–17.00 WIB.",
+          },
+          {
+            list: [
+              { term: "Buffet & stalls", text: "changes to portions or menu items no later than 5 days before the event." },
+              { term: "Rice boxes & snack boxes", text: "no later than 2 days before delivery." },
+              { term: "Timing & rundown", text: "no later than 3 days before, as it sets our food preparation schedule." },
+            ],
+          },
+          {
+            p: "Additional portions start at 10% of the ordered quantity.",
+          },
+        ],
+      },
+      {
+        q: "What needs to be prepared at the venue?",
+        a: [
+          {
+            p: "One pantry area for our preparation team, with electricity, water and lighting. An outdoor pantry needs to be covered by a tent, kept apart from the event activities and easy to reach from the serving area. If these facilities are not available, we include what is needed in the quotation. For plated set menus, pantry needs are discussed separately according to the event flow.",
+          },
+        ],
+      },
     ],
   },
   {
@@ -545,7 +571,7 @@ export const faqCategories: typeof id.faqCategories = [
   {
     id: "biaya",
     label: "Costs & Terms",
-    ringkas: "Service charge, boxes & delivery",
+    ringkas: "Service charge, payment & inclusions",
     items: [
       {
         q: "What is the Minimum Service Charge, and how much is it?",
@@ -596,6 +622,37 @@ export const faqCategories: typeof id.faqCategories = [
         a: [
           {
             p: "Yes, a delivery fee applies to all areas, both Bogor and Jakarta. It is set fairly according to the distance to your event and the size of your order.",
+          },
+        ],
+      },
+      {
+        q: "What is included in the buffet service?",
+        a: [
+          {
+            list: [
+              { term: "Table setup", text: "linen-dressed serving tables, food warmers and a drinks display to suit the menu." },
+              { term: "Tableware", text: "standard plates, glasses, spoons and forks." },
+              { term: "Catering décor", text: "floral arrangements on the buffet, the dessert table and the stall area." },
+              { term: "Service team", text: "setup and service for the standard 6-hour window: 1 hour of preparation, 4 hours of service and 1 hour of closing." },
+            ],
+          },
+          {
+            p: "Anything beyond the standard, such as individual service, extra equipment or a second buffet point for orders under 500 portions, is quoted separately.",
+          },
+        ],
+      },
+      {
+        q: "How does payment work?",
+        a: [
+          {
+            list: [
+              { term: "Booking fee", text: "when the order is confirmed." },
+              { term: "Down payment", text: "50% no later than 30 days before the event." },
+              { term: "Settlement", text: "no later than 14 days before the event." },
+            ],
+          },
+          {
+            p: "Payment is made by bank transfer to an account in the name of PT Tiska Cipta Imaji. Please do not pay into an account under any other name. For government institutions, payment after the event against an invoice and receipt can be arranged. Full terms are set out in the quotation and contract.",
           },
         ],
       },

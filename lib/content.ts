@@ -682,6 +682,32 @@ export const faqCategories: FaqCategory[] = [
           },
         ],
       },
+      {
+        q: "Bisakah jumlah porsi, menu, atau susunan acara diubah setelah memesan?",
+        a: [
+          {
+            p: "Bisa, dengan batas waktu berikut. Pemberitahuan dilakukan pada jam kantor, 09.00–17.00 WIB.",
+          },
+          {
+            list: [
+              { term: "Prasmanan & stall", text: "perubahan jumlah porsi atau jenis menu paling lambat H-5." },
+              { term: "Nasi box & snack box", text: "paling lambat H-2 sebelum pengiriman." },
+              { term: "Waktu & susunan acara", text: "paling lambat H-3, karena menentukan jadwal persiapan hidangan." },
+            ],
+          },
+          {
+            p: "Penambahan porsi minimal 10% dari jumlah yang dipesan.",
+          },
+        ],
+      },
+      {
+        q: "Apa yang perlu disiapkan di lokasi acara?",
+        a: [
+          {
+            p: "Satu area pantry untuk tim persiapan kami, lengkap dengan listrik, air, dan penerangan. Pantry di luar ruangan perlu tertutup tenda, terpisah dari aktivitas acara, dan mudah dijangkau dari area saji. Bila fasilitas itu belum tersedia, kebutuhannya kami sertakan dalam penawaran. Untuk hidangan set menu (plating), kebutuhan pantry dibicarakan terpisah mengikuti alur acara.",
+          },
+        ],
+      },
     ],
   },
   {
@@ -741,7 +767,7 @@ export const faqCategories: FaqCategory[] = [
   {
     id: "biaya",
     label: "Biaya & Ketentuan",
-    ringkas: "Service charge, box, & pengiriman",
+    ringkas: "Service charge, pembayaran, & yang termasuk",
     items: [
       {
         q: "Apa itu Minimum Layanan Service (Service Charge), dan berapa besarnya?",
@@ -792,6 +818,37 @@ export const faqCategories: FaqCategory[] = [
         a: [
           {
             p: "Ya, biaya pengiriman berlaku untuk seluruh area, baik Bogor maupun Jakarta. Besarnya disesuaikan secara adil dengan jarak lokasi acara dan jumlah pesanan Anda.",
+          },
+        ],
+      },
+      {
+        q: "Apa saja yang sudah termasuk dalam layanan prasmanan?",
+        a: [
+          {
+            list: [
+              { term: "Tata meja", text: "meja saji bertaplak, alat penghangat makanan, dan display minuman sesuai menu." },
+              { term: "Alat makan", text: "piring, gelas, sendok, dan garpu standar." },
+              { term: "Dekorasi katering", text: "rangkaian bunga di meja prasmanan, meja dessert, dan area gubukan." },
+              { term: "Tim layanan", text: "penataan dan pelayanan selama durasi standar 6 jam: 1 jam persiapan, 4 jam penyajian, dan 1 jam penutupan." },
+            ],
+          },
+          {
+            p: "Kebutuhan di luar standar, misalnya pelayanan individual, peralatan tambahan, atau titik prasmanan kedua untuk pesanan di bawah 500 porsi, dihitung terpisah.",
+          },
+        ],
+      },
+      {
+        q: "Bagaimana tahapan pembayarannya?",
+        a: [
+          {
+            list: [
+              { term: "Tanda jadi", text: "booking fee saat pemesanan dikonfirmasi." },
+              { term: "Uang muka", text: "50% paling lambat H-30." },
+              { term: "Pelunasan", text: "paling lambat H-14." },
+            ],
+          },
+          {
+            p: "Pembayaran dilakukan lewat transfer ke rekening atas nama PT Tiska Cipta Imaji. Mohon tidak membayar ke rekening atas nama lain. Untuk instansi pemerintah, pembayaran setelah acara dengan invoice dan kwitansi dapat dibicarakan. Ketentuan lengkap tercantum di penawaran dan kontrak.",
           },
         ],
       },
