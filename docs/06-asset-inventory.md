@@ -63,3 +63,23 @@ Untuk section "Klien". Saat ini hanya nama teks (placeholder). Untuk versi final
 - [ ] Akun sosial media aktif? (Instagram handle, Facebook, dll)
 - [ ] Testimoni klien tambahan (Slank, Eagle disebut di situs lama)?
 - [ ] Apakah email @tiskacatering.com aktif? (penting untuk keputusan DNS — jangan rusak MX record)
+
+## Antrean gambar Magnific (izin Rama 4 Des 2026: Claude boleh generate sendiri)
+
+Jalur sama dengan Studio Konten & Atapura: konektor `magnific` di `.mcp.json` (https://mcp.magnific.com, login akun Magnific Rama).
+Konektor baru aktif di sesi Claude berikutnya (reload window → setujui server `magnific`). Catat saldo kredit sebelum & sesudah.
+
+Dua slot menu yang tidak punya foto asli di Drive. Hidangan diambil dari pricelist Tiska (Tiska Ops `data/pricelist-teks`).
+Satu gambar dipakai untuk tile tinggi beranda (`menuRingkas`, ±4:5) dan pita lebar `/menu` (`menuKategori`, ±3,7:1) →
+generate 3:2 ≥2400×1600, hidangan di tengah dengan ruang kosong di semua sisi. Pasang ke `lib/images.ts` (kedua map) sebagai
+`/images/foto/menu-mediterranean.jpg` & `/images/foto/menu-peranakan.jpg`.
+
+1. **Mediterranean** — chicken kabob di atas nasi pilaf, roti pita, saus cocol (prompt: kebab skewers on saffron rice pilaf,
+   torn pita, garlic dip, hummus with olive oil & paprika, parsley, lemon; centered, 45°, dark walnut table, cream linen #F6F1E7,
+   brass accent #C4A05A, soft window light from left into deep shadow #0E0D0A, 85mm f/4, warm slightly desaturated grade).
+2. **Peranakan (Nyonya)** — mie kari ayam di mangkuk porselen Peranakan pastel pink & hijau giok, telur rebus, tahu pong,
+   tauge, sambal & jeruk limau di samping; komposisi & cahaya sama.
+
+Negative: text, letters, logo, watermark, brand labels, hands, people, floating cutlery, plastic-looking food, oversaturated,
+cartoon, CGI look, stock photo look, cluttered background, fake steam, merged skewers, deformed bread, cut-off bowls.
+Setelah generate: cek tekstur dari dekat (crop 100%), tolak yang terlihat AI/plastik, ulang maks 2 kali per slot.
