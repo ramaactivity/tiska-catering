@@ -9,7 +9,7 @@ Daftar aset visual: yang sudah ada, dan yang masih perlu dikumpulkan Muhamad. **
 | Aset | Status | Aksi |
 |---|---|---|
 | Logo Tiska (horizontal & vertikal) | ✅ Ada (PNG, perlu versi transparan/SVG) | Minta versi SVG/transparan resolusi tinggi |
-| Foto asli Tiska | ⚠️ Galeri ✅ 16 foto asli (4 Des 2026, `public/galeri`, dari Drive "001. TISKA EVENTS": pernikahan, korporat, prasmanan, perayaan, di balik layar). Section lain (hero, profil, CTA, menu) masih stok kecuali sudah diganti di /admin/foto | Lanjut kurasi untuk section lain; hampers belum punya foto asli |
+| Foto asli Tiska | ✅ Hampir semua (4 Des 2026, dari Drive "001. TISKA EVENTS"): galeri 16 foto (`public/galeri`), hero, CTA, Sejarah 1990/2017/2019/2024, Layanan Wedding/Private/Corporate/Fine Dining, menu Indonesian, 2 banner carousel (`public/images/foto`); slot lain sudah diganti Rama via /admin/foto. ❌ Sisa stok: menu Mediterranean & Peranakan (tidak ada di Drive → generate Magnific) | Tunggu gambar Magnific Rama → simpan ke folder proyek → pasang |
 | Logo klien (BCA, BMW, dll) | ❌ Belum ada file resmi | Kumpulkan file logo resmi |
 | Foto figur publik (testimoni) | ⚠️ Hak pakai perlu dipastikan | Konfirmasi izin/sumber |
 

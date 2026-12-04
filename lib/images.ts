@@ -1,12 +1,12 @@
 /**
- * Pemetaan foto per section — sementara placeholder Unsplash (sesuai acuan visual).
- * Fase 4: ganti dengan foto asli Tiska di /public/images (lihat docs/06-asset-inventory.md).
+ * Pemetaan foto per section (bawaan; /admin/foto menimpa per slot). Foto asli di /public/images/foto & /public/galeri.
+ * Sisa Unsplash = slot yang belum punya foto asli (lihat docs/06-asset-inventory.md).
  */
 
 export const images = {
   hero: {
-    src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=2000&q=90",
-    alt: "Suasana perayaan pernikahan dengan tata meja elegan",
+    src: "/images/foto/hero-taman.jpg",
+    alt: "Meja bundar bertaplak putih dan kursi kayu di antara tirai kain dan tanaman, pernikahan di taman",
   },
   sejarah: {
     src: "https://images.unsplash.com/photo-1530062845289-9109b2c9c868?auto=format&fit=crop&w=1400&q=88",
@@ -22,38 +22,38 @@ export const images = {
       alt: "Aneka kue tampah tradisional — cikal bakal Tiska dari dapur rumahan",
     },
     {
-      src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=90",
-      alt: "Resepsi pernikahan besar dengan tata meja elegan",
+      src: "/images/foto/sejarah-akad.jpg",
+      alt: "Pasangan pengantin di meja akad berlatar dinding bunga dan lampu gantung",
     },
     {
-      src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=90",
-      alt: "Sajian fine dining tertata berkelas — sentuhan seni generasi baru",
+      src: "/images/foto/sejarah-plating.jpg",
+      alt: "Hidangan pembuka tertata di deretan piring putih",
     },
     {
-      src: "https://images.unsplash.com/photo-1530062845289-9109b2c9c868?auto=format&fit=crop&w=1400&q=90",
-      alt: "Dapur produksi Tiska Catering",
+      src: "/images/foto/sejarah-kru.jpg",
+      alt: "Kru Tiska berkaus Tiska Crew menyiapkan hidangan di area saji",
     },
     {
       src: "https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=1400&q=90",
       alt: "Bingkisan hampers istimewa berpita emas",
     },
     {
-      src: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1400&q=90",
-      alt: "Sajian prasmanan megah tertata indah",
+      src: "/images/foto/sejarah-gbk.jpg",
+      alt: "Sangkar kue berisi cheese cake dan kue cantik manis di meja saji acara malam",
     },
   ],
   layanan: [
     {
-      src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=88",
-      alt: "Resepsi pernikahan dengan tata meja elegan",
+      src: "/images/foto/layanan-pernikahan.jpg",
+      alt: "Pengantin berbusana adat di pelaminan berhias bunga di venue rumah kaca",
     },
     {
-      src: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=88",
-      alt: "Perayaan keluarga penuh kehangatan",
+      src: "/images/foto/layanan-privat.jpg",
+      alt: "Tamu menikmati hidangan di syukuran keluarga",
     },
     {
-      src: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=88",
-      alt: "Suasana acara korporat",
+      src: "/images/foto/layanan-korporat.jpg",
+      alt: "Tamu mengambil hidangan dari chafing dish tembaga saat brunch kantor",
     },
     {
       src: "https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=1200&q=88",
@@ -76,8 +76,8 @@ export const images = {
       alt: "Nasi kotak lengkap untuk makan harian rumahan dan kantoran",
     },
     {
-      src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=88",
-      alt: "Sajian fine dining tertata berkelas",
+      src: "/images/foto/layanan-fine-dining.jpg",
+      alt: "Meja bundar dengan rangkaian bunga putih, lilin, gelas kristal, dan alat makan tertata",
     },
     {
       src: "/images/layanan/tumpeng.jpg",
@@ -91,8 +91,8 @@ export const images = {
   /** Foto kategori menu beranda — key = id kategori (lib/content.ts) */
   menuRingkas: {
     indonesian: {
-      src: "https://images.unsplash.com/photo-1562607635-4608ff48a859?auto=format&fit=crop&w=900&q=85",
-      alt: "Sate dan aneka hidangan khas Indonesia",
+      src: "/images/foto/menu-indonesian.jpg",
+      alt: "Urap sayur di gerabah beralas daun pisang",
     },
     asian: {
       src: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=85",
@@ -122,8 +122,8 @@ export const images = {
   /** Banner per kategori menu — key = id kategori di lib/content.ts */
   menuKategori: {
     indonesian: {
-      src: "https://images.unsplash.com/photo-1562607635-4608ff48a859?auto=format&fit=crop&w=1600&q=88",
-      alt: "Hidangan khas Indonesia tersaji elegan",
+      src: "/images/foto/menu-indonesian.jpg",
+      alt: "Urap sayur di gerabah beralas daun pisang",
     },
     asian: {
       src: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1600&q=88",
@@ -310,8 +310,8 @@ export const images = {
     },
   ],
   cta: {
-    src: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=2000&q=90",
-    alt: "Perayaan penuh kehangatan bersama Tiska",
+    src: "/images/foto/cta-pelaminan.jpg",
+    alt: "Pengantin berbusana adat Jawa menghadap pelaminan berhias bunga",
   },
   profil: [
     {
