@@ -47,6 +47,7 @@ function jsonLd(l: Landing, lang: Lang) {
   const ui = landingUi[lang];
   const url = SITE_URL + landingPath(l, lang);
   const home = lang === "en" ? `${SITE_URL}/en` : SITE_URL;
+  const induk = l.induk ? areas.find((a) => a.slug.id === l.induk) : undefined;
   return [
     {
       "@context": "https://schema.org",
@@ -58,7 +59,11 @@ function jsonLd(l: Landing, lang: Lang) {
       provider: { "@id": `${SITE_URL}/#organization` },
       areaServed:
         l.kind === "area"
-          ? { "@type": "Place", name: l.label[lang] }
+          ? {
+              "@type": "Place",
+              name: l.label[lang],
+              ...(induk && { containedInPlace: { "@type": "City", name: induk.label[lang] } }),
+            }
           : ["Jakarta", "Bogor", "Depok", "Tangerang", "Bekasi"].map((name) => ({ "@type": "City", name })),
     },
     {
@@ -70,6 +75,7 @@ function jsonLd(l: Landing, lang: Lang) {
         ...(l.kind === "service"
           ? [{ "@type": "ListItem", name: ui.layanan, item: `${home}${lang === "en" ? "/services" : "/layanan"}` }]
           : []),
+        ...(induk ? [{ "@type": "ListItem", name: induk.label[lang], item: SITE_URL + landingPath(induk, lang) }] : []),
         { "@type": "ListItem", name: l.label[lang], item: url },
       ].map((crumb, i) => ({ ...crumb, position: i + 1 })),
     },

@@ -45,10 +45,10 @@ umumnya DP 50% H-30, lunas H-14 · instansi pemerintah boleh bayar setelah acara
 | Sel 8 Des | Menu coffee break rapat (jam, porsi, susunan) | Korporat | ✅ terjadwal |
 | Jum 11 Des | Test food catering pernikahan | Pernikahan | ✅ terjadwal |
 | Sel 15 Des | Cara menghitung porsi prasmanan 100–1.000 tamu | Perencanaan | ✅ terjadwal |
-| Jum 18 Des | Menu catering harian kantor (rotasi mingguan yang tahan perjalanan) | Korporat | ⏳ ditulis |
-| Sel 22 Des | Prasmanan vs gubukan vs set menu: kapan memilih yang mana | Perencanaan | ⏳ ditulis |
-| Jum 25 Des | Menu lamaran & pengajian (tampah, jajan pasar, jamuan dua keluarga) | Pernikahan | ⏳ ditulis |
-| Sel 29 Des | Catering halal untuk kantor: halal vs halal + HACCP, cara mengecek | Korporat | ⏳ ditulis |
+| Jum 18 Des | Menu catering harian kantor (susunan, rotasi, pengiriman) | Korporat | ✅ terjadwal |
+| Sel 22 Des | Beda prasmanan dan gubukan, dan kapan memilih set menu | Perencanaan | ✅ terjadwal |
+| Jum 25 Des | Menu catering lamaran (jamuan dua keluarga) | Pernikahan | ✅ terjadwal |
+| Sel 29 Des | Cara cek catering halal (sertifikat, bahan rawan, halal vs HACCP) | Korporat | ✅ terjadwal |
 | Sel 5 Jan 2027 | Hampers Lebaran untuk relasi bisnis (tenggat, etika, kirim banyak alamat) | Tumpeng & Hampers | ⏳ butuh detail hampers Ramadan dari Rama |
 | Jum 8 Jan | Buka puasa bersama kantor: rundown & menu | Korporat | ⏳ |
 | Sel 12 Jan | Tumpeng syukuran kantor: makna, ukuran, susunan lauk | Tumpeng & Hampers | ⏳ |
@@ -62,6 +62,20 @@ umumnya DP 50% H-30, lunas H-14 · instansi pemerintah boleh bayar setelah acara
 Kalender musim: Imlek 6 Feb 2027, Ramadan mulai ±8 Feb 2027, Idulfitri ±10–11 Mar 2027 → artikel hampers & bukber harus tayang awal Januari.
 
 Kata kunci komersial lokal ("catering kantor jakarta selatan", "catering pernikahan bogor") **bukan** untuk artikel — itu tugas halaman `/layanan/*`, `/area/*`, dan Google Business Profile.
+
+Catatan jadwal: Jumat 1 Jan 2027 libur Tahun Baru — slot dilewati, lanjut Selasa 5 Jan.
+
+## Halaman wilayah Jakarta (4 Des 2026)
+
+Permintaan Rama "halaman per area cakupan". Ditambahkan 5 halaman di `lib/landing.ts` (array `areas`, field `induk: "jakarta"`
+untuk breadcrumb Beranda › Jakarta › Jakarta Selatan): `/area/jakarta-selatan`, `/area/jakarta-pusat`, `/area/jakarta-timur`,
+`/area/jakarta-utara`, `/area/jakarta-barat` + versi EN (`/en/areas/south-jakarta`, dst.). Otomatis masuk sitemap, footer,
+tautan "Area layanan", llms.txt, dan daftar tautan sah `cek-panduan`. Kata kuncinya ikut dipantau di Tiska Ops.
+
+Aturan isi: tiap halaman wajib punya sudut khas wilayahnya (Jaksel = gedung kantor & rumah; Jakpus = instansi & protokol;
+Jaktim = paling dekat dari dapur, kawasan industri, katering harian; Jakut = lokasi jauh & venue terbuka; Jakbar = acara di rumah).
+Jangan menambah halaman wilayah yang isinya hanya nama kota diganti — Google menganggapnya doorway page. Belum boleh mengklaim
+venue/klien spesifik per wilayah tanpa data dari Rama. Kandidat berikutnya bila Rama mau: Cibubur, Bekasi & Depok dipecah, Tangerang Kota.
 
 ## Cara menambah artikel
 

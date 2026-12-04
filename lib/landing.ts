@@ -26,6 +26,8 @@ export type LandingCopy = {
 
 export type Landing = {
   kind: "service" | "area";
+  /** Area induk (slug id), mis. "jakarta" untuk Jakarta Selatan — dipakai breadcrumb. */
+  induk?: string;
   slug: Record<Lang, string>;
   /** Label pendek untuk tautan internal & breadcrumb */
   label: Record<Lang, string>;
@@ -1315,6 +1317,804 @@ export const areas: Landing[] = [
           },
           faqMinimum.en,
           faqTestFood.en,
+        ],
+      },
+    },
+  },
+  // ─── Wilayah Jakarta (4 Des 2026, permintaan Rama "halaman per area cakupan") ──
+  // Tiap halaman wajib punya isi khas wilayahnya (kawasan, jenis acara, logistik)
+  // — bukan salinan dengan nama kota diganti (doorway page = dihukum Google).
+  // Fakta jalur/kawasan = geografi umum; klaim Tiska hanya yang ada di lib/content.ts.
+  {
+    kind: "area",
+    induk: "jakarta",
+    slug: { id: "jakarta-selatan", en: "south-jakarta" },
+    label: { id: "Jakarta Selatan", en: "South Jakarta" },
+    showKlien: true,
+    quote: "corporate",
+    copy: {
+      id: {
+        metaTitle: "Catering Kantor & Acara di Jakarta Selatan | Tiska Catering",
+        metaDescription:
+          "Catering untuk kantor di SCBD, Kuningan, TB Simatupang, serta acara keluarga di Kebayoran, Pondok Indah & Kemang. Halal & HACCP, test food diantar.",
+        eyebrow: "Area Layanan · Jakarta Selatan",
+        h1: [{ text: "Catering di " }, { text: "Jakarta Selatan", italic: true }],
+        intro:
+          "Dari rapat di gedung perkantoran SCBD hingga syukuran di rumah keluarga di Kebayoran — hidangan yang tiba tepat waktu, tertata, dan tidak merepotkan tuan rumah.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Kantor, gedung tinggi, " }, { text: "dan rumah keluarga", italic: true }],
+            paragraphs: [
+              "Jakarta Selatan memadukan dua jenis acara yang sangat berbeda. Di kawasan perkantoran SCBD, Mega Kuningan, Gatot Subroto, dan TB Simatupang, acara berlangsung di gedung tinggi dengan aturan akses, jadwal bongkar muat, dan waktu rapat yang ketat. Di Kebayoran Baru, Pondok Indah, Kemang, dan Cilandak, acara lebih sering digelar di rumah, dengan ruang yang perlu ditata ulang menjadi area jamuan.",
+              "Hidangan disiapkan di dapur pusat kami di Bogor. Jakarta Selatan terhubung langsung lewat Tol Jagorawi dan Lingkar Luar (TB Simatupang), sehingga waktu keberangkatan bisa kami rencanakan mengikuti jam acara Anda.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Yang paling sering " }, { text: "diminta di Jakarta Selatan", italic: true }],
+            items: [
+              {
+                term: "Rapat & coffee break di gedung kantor",
+                text: "Snack box, coffee break, dan lunch box untuk rapat direksi, training, maupun town hall di lantai kantor.",
+              },
+              {
+                term: "Peluncuran & jamuan klien",
+                text: "Finger food, foodstall bertema, hingga fine dining plated untuk tamu VIP.",
+              },
+              {
+                term: "Acara keluarga di rumah",
+                text: "Syukuran, pengajian, arisan, dan ulang tahun dengan prasmanan, tumpeng, atau tampah jajan pasar.",
+              },
+              {
+                term: "Pernikahan & lamaran",
+                text: "Dari lamaran di rumah hingga resepsi buffet dan banquet di gedung atau hotel.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Supaya acara di gedung kantor " }, { text: "berjalan mulus", italic: true }],
+            intro: "Gedung perkantoran di Jakarta Selatan umumnya punya aturan sendiri untuk vendor. Hal-hal ini sebaiknya disiapkan sebelum hari acara.",
+            items: [
+              {
+                term: "Izin masuk vendor",
+                text: "Daftarkan nama tim dan kendaraan katering ke pengelola gedung, termasuk jam kedatangan.",
+              },
+              {
+                term: "Loading dock & lift barang",
+                text: "Pastikan jam bongkar muat dan lift barang yang boleh dipakai, agar hidangan tidak tertahan di lobi.",
+              },
+              {
+                term: "Ruang persiapan",
+                text: "Sediakan satu sudut atau pantry dekat ruang acara untuk menata hidangan sebelum disajikan.",
+              },
+            ],
+          },
+          langkah.id,
+        ],
+        faq: [
+          {
+            q: "Apakah Tiska bisa mengirim ke gedung perkantoran di SCBD atau Kuningan?",
+            a: "Bisa. Kirimkan nama gedung, lantai, jam acara, dan ketentuan vendor dari pengelola gedung. Tim kami menyesuaikan jam kedatangan dengan jadwal bongkar muat gedung.",
+          },
+          {
+            q: "Apakah melayani acara di rumah, misalnya di Pondok Indah atau Kemang?",
+            a: "Ya. Untuk acara di rumah, kami membantu memperkirakan ruang meja prasmanan dan alur tamu. Bila rumah berada di kawasan dengan penjagaan, kabari petugas agar kendaraan katering bisa masuk.",
+          },
+          {
+            q: "Apakah katering Tiska halal?",
+            a: "Ya. Seluruh hidangan diolah di dapur bersertifikat Halal Indonesia yang menerapkan sistem keamanan pangan HACCP.",
+          },
+          faqTestFood.id,
+          faqWaktu.id,
+        ],
+      },
+      en: {
+        metaTitle: "Office & Event Catering in South Jakarta | Tiska Catering",
+        metaDescription:
+          "Catering for offices in SCBD, Kuningan, TB Simatupang and family events in Kebayoran, Pondok Indah & Kemang. Halal & HACCP, tasting delivered.",
+        eyebrow: "Service Area · South Jakarta",
+        h1: [{ text: "Catering in " }, { text: "South Jakarta", italic: true }],
+        intro:
+          "From meetings in SCBD office towers to thanksgivings at family homes in Kebayoran — food that arrives on time, beautifully set, without burdening the host.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Offices, towers, " }, { text: "and family homes", italic: true }],
+            paragraphs: [
+              "South Jakarta combines two very different kinds of events. In the business districts of SCBD, Mega Kuningan, Gatot Subroto, and TB Simatupang, events take place in high-rise buildings with access rules, loading schedules, and tight meeting times. In Kebayoran Baru, Pondok Indah, Kemang, and Cilandak, events are more often held at home, where rooms need to be rearranged into a dining area.",
+              "Every dish is prepared in our central kitchen in Bogor. South Jakarta is directly connected via the Jagorawi toll road and the Outer Ring Road (TB Simatupang), so we can plan departure times around your event schedule.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Most requested " }, { text: "in South Jakarta", italic: true }],
+            items: [
+              {
+                term: "Meetings & coffee breaks in office towers",
+                text: "Snack boxes, coffee breaks, and lunch boxes for board meetings, trainings, and town halls.",
+              },
+              {
+                term: "Launches & client receptions",
+                text: "Finger food, themed food stalls, and plated fine dining for VIP guests.",
+              },
+              {
+                term: "Family events at home",
+                text: "Thanksgivings, pengajian, arisan, and birthdays with buffets, tumpeng, or tampah platters.",
+              },
+              {
+                term: "Weddings & engagements",
+                text: "From engagements at home to buffet and banquet receptions at halls or hotels.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "For events in office buildings " }, { text: "to run smoothly", italic: true }],
+            intro: "Office buildings in South Jakarta usually have their own rules for vendors. Prepare these before the event day.",
+            items: [
+              {
+                term: "Vendor access",
+                text: "Register the catering team and vehicle with building management, including arrival time.",
+              },
+              {
+                term: "Loading dock & service lift",
+                text: "Confirm loading hours and which service lift may be used, so the food is not held up in the lobby.",
+              },
+              {
+                term: "Preparation space",
+                text: "Set aside a corner or pantry near the event room to arrange dishes before serving.",
+              },
+            ],
+          },
+          langkah.en,
+        ],
+        faq: [
+          {
+            q: "Can Tiska deliver to office towers in SCBD or Kuningan?",
+            a: "Yes. Send us the building name, floor, event time, and the building's vendor requirements. Our team times its arrival with the building's loading schedule.",
+          },
+          {
+            q: "Do you cater events at home, for example in Pondok Indah or Kemang?",
+            a: "Yes. For home events we help estimate space for the buffet table and guest flow. If your home is in a gated area, let security know so the catering vehicle can enter.",
+          },
+          faqTestFood.en,
+          faqWaktu.en,
+        ],
+      },
+    },
+  },
+  {
+    kind: "area",
+    induk: "jakarta",
+    slug: { id: "jakarta-pusat", en: "central-jakarta" },
+    label: { id: "Jakarta Pusat", en: "Central Jakarta" },
+    showKlien: true,
+    quote: "corporate",
+    copy: {
+      id: {
+        metaTitle: "Catering Instansi & Kantor di Jakarta Pusat | Tiska Catering",
+        metaDescription:
+          "Catering untuk kementerian, instansi, dan kantor di Medan Merdeka, Thamrin, Senayan & Kemayoran. Jamuan resmi, banquet VIP, halal & HACCP.",
+        eyebrow: "Area Layanan · Jakarta Pusat",
+        h1: [{ text: "Catering di " }, { text: "Jakarta Pusat", italic: true }],
+        intro:
+          "Jakarta Pusat adalah pusat acara resmi: rapat kementerian, jamuan kenegaraan, konferensi di Senayan, hingga pameran di Kemayoran.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Acara resmi " }, { text: "dengan protokol", italic: true }],
+            paragraphs: [
+              "Di sekitar Medan Merdeka, Thamrin, dan Menteng berkumpul kementerian, lembaga negara, kantor pusat BUMN, dan kedutaan. Acara di sini sering berjalan dengan protokol: susunan acara yang presisi, tamu VIP dan VVIP, serta jamuan yang harus siap tepat ketika sambutan berakhir. Di Senayan dan Kemayoran, skala acaranya lain lagi — konferensi dan pameran dengan ratusan hingga ribuan peserta.",
+              "Kami terbiasa menangani fine dining dan banquet untuk tamu VIP maupun VVIP. Lembaga negara termasuk klien yang telah mempercayakan jamuan mereka kepada Tiska.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Yang paling sering " }, { text: "diminta di Jakarta Pusat", italic: true }],
+            items: [
+              {
+                term: "Rapat & rapat kerja instansi",
+                text: "Snack box, coffee break, dan makan siang untuk rapat dinas, rapat kerja, dan bimbingan teknis.",
+              },
+              {
+                term: "Jamuan resmi & VIP",
+                text: "Banquet service dan fine dining plated dengan penyajian serempak per meja.",
+              },
+              {
+                term: "Konferensi & seminar",
+                text: "Prasmanan untuk ratusan peserta dengan alur penyajian yang cepat dan tertib.",
+              },
+              {
+                term: "Halalbihalal & perayaan kantor",
+                text: "Jamuan hari besar, ulang tahun instansi, hingga tumpeng untuk peresmian.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Untuk instansi " }, { text: "pemerintah", italic: true }],
+            intro: "Alur administrasi instansi pemerintah berbeda dengan perusahaan swasta. Kami menyesuaikannya.",
+            items: [
+              {
+                term: "Pembayaran setelah acara",
+                text: "Instansi pemerintah dapat membayar setelah acara dengan invoice atau faktur disertai kwitansi bermaterai.",
+              },
+              {
+                term: "Dokumen sejak awal",
+                text: "Sampaikan format dokumen yang dibutuhkan bagian keuangan agar invoice dan kwitansi sesuai sejak pertama.",
+              },
+              {
+                term: "Ketentuan venue",
+                text: "Sebagian gedung dan convention center punya ketentuan untuk katering dari luar. Tanyakan ke pengelola sejak awal; kami menyesuaikan dengan kebijakan venue.",
+              },
+            ],
+          },
+          langkah.id,
+        ],
+        faq: [
+          {
+            q: "Apakah instansi pemerintah bisa membayar setelah acara?",
+            a: "Bisa. Instansi pemerintah dapat membayar setelah acara dengan invoice atau faktur disertai kwitansi bermaterai. Sampaikan format dokumen yang dibutuhkan sejak awal.",
+          },
+          {
+            q: "Apakah Tiska menangani jamuan untuk tamu VIP atau VVIP?",
+            a: "Ya. Kami berpengalaman menangani fine dining dan banquet dengan standar penyajian berkelas untuk tamu VIP maupun VVIP. Untuk set menu, satu pramusaji melayani satu meja berisi lima sampai enam tamu.",
+          },
+          {
+            q: "Apakah katering Tiska halal?",
+            a: "Ya. Seluruh hidangan diolah di dapur bersertifikat Halal Indonesia yang menerapkan sistem keamanan pangan HACCP.",
+          },
+          faqWaktu.id,
+          faqMinimum.id,
+        ],
+      },
+      en: {
+        metaTitle: "Government & Office Catering in Central Jakarta | Tiska Catering",
+        metaDescription:
+          "Catering for ministries, institutions, and offices around Medan Merdeka, Thamrin, Senayan & Kemayoran. Official receptions, VIP banquets, halal & HACCP.",
+        eyebrow: "Service Area · Central Jakarta",
+        h1: [{ text: "Catering in " }, { text: "Central Jakarta", italic: true }],
+        intro:
+          "Central Jakarta is where official events happen: ministry meetings, state receptions, conferences in Senayan, and exhibitions in Kemayoran.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Official events " }, { text: "with protocol", italic: true }],
+            paragraphs: [
+              "Around Medan Merdeka, Thamrin, and Menteng are ministries, state institutions, state-owned enterprise headquarters, and embassies. Events here often follow protocol: a precise rundown, VIP and VVIP guests, and a meal that must be ready the moment the speeches end. In Senayan and Kemayoran the scale is different again — conferences and exhibitions with hundreds to thousands of attendees.",
+              "We are experienced in fine dining and banquet service for VIP and VVIP guests. State institutions are among the clients who have entrusted their receptions to Tiska.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Most requested " }, { text: "in Central Jakarta", italic: true }],
+            items: [
+              {
+                term: "Institutional meetings & workshops",
+                text: "Snack boxes, coffee breaks, and lunches for official meetings, work meetings, and technical trainings.",
+              },
+              {
+                term: "Official & VIP receptions",
+                text: "Banquet service and plated fine dining served simultaneously at every table.",
+              },
+              {
+                term: "Conferences & seminars",
+                text: "Buffets for hundreds of attendees with fast, orderly service.",
+              },
+              {
+                term: "Halalbihalal & office celebrations",
+                text: "Holiday receptions, institutional anniversaries, and tumpeng for inaugurations.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "For government " }, { text: "institutions", italic: true }],
+            intro: "Government administration works differently from private companies. We adapt to it.",
+            items: [
+              {
+                term: "Payment after the event",
+                text: "Government institutions may pay after the event against an invoice with a duty-stamped receipt.",
+              },
+              {
+                term: "Documents from the start",
+                text: "Tell us the document format your finance team needs so invoices and receipts are right the first time.",
+              },
+              {
+                term: "Venue rules",
+                text: "Some buildings and convention centres have rules for outside caterers. Check with management early; we follow each venue's policy.",
+              },
+            ],
+          },
+          langkah.en,
+        ],
+        faq: [
+          {
+            q: "Can government institutions pay after the event?",
+            a: "Yes. Government institutions may pay after the event against an invoice with a duty-stamped receipt. Let us know the document format you need early on.",
+          },
+          {
+            q: "Does Tiska cater for VIP or VVIP guests?",
+            a: "Yes. We are experienced in fine dining and banquet service for VIP and VVIP guests. For set menus, one server attends each table of five to six guests.",
+          },
+          faqWaktu.en,
+          faqMinimum.en,
+        ],
+      },
+    },
+  },
+  {
+    kind: "area",
+    induk: "jakarta",
+    slug: { id: "jakarta-timur", en: "east-jakarta" },
+    label: { id: "Jakarta Timur", en: "East Jakarta" },
+    quote: "corporate",
+    copy: {
+      id: {
+        metaTitle: "Catering Jakarta Timur — Kantor, Industri & Keluarga | Tiska Catering",
+        metaDescription:
+          "Catering di Jakarta Timur: Cawang, Rawamangun, Pulogadung, Cibubur & sekitarnya. Rapat, family day, katering harian karyawan, syukuran. Halal & HACCP.",
+        eyebrow: "Area Layanan · Jakarta Timur",
+        h1: [{ text: "Catering di " }, { text: "Jakarta Timur", italic: true }],
+        intro:
+          "Jakarta Timur adalah pintu masuk dari dapur kami di Bogor — wilayah Jakarta pertama yang dilalui Tol Jagorawi.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Paling dekat " }, { text: "dari dapur Bogor", italic: true }],
+            paragraphs: [
+              "Dari dapur pusat kami di Tanah Sereal, Tol Jagorawi masuk ke Jakarta lewat Cibubur, Pasar Rebo, hingga Cawang — semuanya di Jakarta Timur. Kedekatan ini memudahkan acara yang dimulai pagi, seperti rapat pukul delapan atau sarapan bersama sebelum pelatihan.",
+              "Wilayahnya beragam: perkantoran dan instansi di Cawang dan sekitar Jalan MT Haryono, kawasan industri Pulogadung, kampus di Rawamangun, serta permukiman luas dari Jatinegara hingga Cibubur.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Yang paling sering " }, { text: "diminta di Jakarta Timur", italic: true }],
+            items: [
+              {
+                term: "Kawasan industri & pabrik",
+                text: "Katering harian karyawan, family day, dan perayaan perusahaan dengan nasi box atau prasmanan.",
+              },
+              {
+                term: "Kantor & instansi",
+                text: "Rapat, pelatihan, dan acara resmi dengan snack box, coffee break, dan makan siang.",
+              },
+              {
+                term: "Kampus",
+                text: "Seminar, wisuda, dan acara organisasi dengan jamuan buffet maupun box.",
+              },
+              {
+                term: "Acara keluarga",
+                text: "Syukuran, pengajian, dan arisan dengan tumpeng, tampah jajan pasar, atau prasmanan.",
+              },
+            ],
+          },
+          {
+            type: "steps",
+            heading: [{ text: "Katering harian " }, { text: "untuk karyawan", italic: true }],
+            items: [
+              {
+                term: "Jumlah & jadwal",
+                text: "Sampaikan perkiraan jumlah karyawan, hari kerja, dan jam makan tiap shift.",
+              },
+              {
+                term: "Menu bergilir",
+                text: "Kami menyusun menu bergilir dari masakan rumahan yang konsisten, agar karyawan tidak cepat bosan.",
+              },
+              {
+                term: "Perubahan jumlah",
+                text: "Perubahan jumlah nasi box dapat dilakukan paling lambat H-2 pada jam kantor.",
+              },
+              {
+                term: "Batas aman",
+                text: "Hidangan aman dikonsumsi hingga empat jam sejak diterima, jadi jadwal kirim kami sesuaikan dengan jam makan.",
+              },
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "Apakah Tiska melayani katering harian untuk karyawan pabrik atau kantor?",
+            a: "Ya. Kami melayani everyday meal catering dengan menu bergilir untuk karyawan. Minimum pesanan box 25 box, dan perubahan jumlah dapat dilakukan paling lambat H-2 pada jam kantor.",
+          },
+          {
+            q: "Apakah melayani Cibubur?",
+            a: "Ya. Cibubur termasuk wilayah yang dekat dengan dapur kami, baik bagian Jakarta Timur maupun yang masuk Depok dan Kabupaten Bogor.",
+          },
+          {
+            q: "Apakah katering Tiska halal?",
+            a: "Ya. Seluruh hidangan diolah di dapur bersertifikat Halal Indonesia yang menerapkan sistem keamanan pangan HACCP.",
+          },
+          faqTestFood.id,
+          faqMinimum.id,
+        ],
+      },
+      en: {
+        metaTitle: "East Jakarta Catering — Offices, Industry & Families | Tiska Catering",
+        metaDescription:
+          "Catering in East Jakarta: Cawang, Rawamangun, Pulogadung, Cibubur & beyond. Meetings, family days, daily staff meals, thanksgivings. Halal & HACCP.",
+        eyebrow: "Service Area · East Jakarta",
+        h1: [{ text: "Catering in " }, { text: "East Jakarta", italic: true }],
+        intro:
+          "East Jakarta is the gateway from our kitchen in Bogor — the first part of Jakarta on the Jagorawi toll road.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Closest " }, { text: "to our Bogor kitchen", italic: true }],
+            paragraphs: [
+              "From our central kitchen in Tanah Sereal, the Jagorawi toll road enters Jakarta through Cibubur, Pasar Rebo, and Cawang — all in East Jakarta. That makes early events easier, such as an 8 a.m. meeting or breakfast before a training.",
+              "The area is varied: offices and institutions around Cawang and Jalan MT Haryono, the Pulogadung industrial estate, campuses in Rawamangun, and wide residential areas from Jatinegara to Cibubur.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Most requested " }, { text: "in East Jakarta", italic: true }],
+            items: [
+              {
+                term: "Industrial estates & factories",
+                text: "Daily staff meals, family days, and company celebrations with meal boxes or buffets.",
+              },
+              {
+                term: "Offices & institutions",
+                text: "Meetings, trainings, and official events with snack boxes, coffee breaks, and lunches.",
+              },
+              {
+                term: "Campuses",
+                text: "Seminars, graduations, and student events with buffets or boxes.",
+              },
+              {
+                term: "Family events",
+                text: "Thanksgivings, pengajian, and arisan with tumpeng, tampah platters, or buffets.",
+              },
+            ],
+          },
+          {
+            type: "steps",
+            heading: [{ text: "Daily meals " }, { text: "for employees", italic: true }],
+            items: [
+              {
+                term: "Numbers & schedule",
+                text: "Tell us the approximate headcount, working days, and meal times for each shift.",
+              },
+              {
+                term: "Rotating menu",
+                text: "We plan a rotating menu of consistent home-style cooking so staff do not tire of it.",
+              },
+              {
+                term: "Changing numbers",
+                text: "Meal box quantities can be changed up to two days ahead, during office hours.",
+              },
+              {
+                term: "Safe window",
+                text: "Food is safe to eat for up to four hours after delivery, so we time deliveries to meal times.",
+              },
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "Does Tiska provide daily meals for factory or office staff?",
+            a: "Yes. We provide everyday meal catering with a rotating menu. The minimum box order is 25 boxes, and quantities can be changed up to two days ahead during office hours.",
+          },
+          {
+            q: "Do you serve Cibubur?",
+            a: "Yes. Cibubur is close to our kitchen, whether the part in East Jakarta or the parts in Depok and Bogor Regency.",
+          },
+          faqTestFood.en,
+          faqMinimum.en,
+        ],
+      },
+    },
+  },
+  {
+    kind: "area",
+    induk: "jakarta",
+    slug: { id: "jakarta-utara", en: "north-jakarta" },
+    label: { id: "Jakarta Utara", en: "North Jakarta" },
+    quote: "corporate",
+    copy: {
+      id: {
+        metaTitle: "Catering Jakarta Utara — Kelapa Gading, Sunter & PIK | Tiska Catering",
+        metaDescription:
+          "Catering di Jakarta Utara: Kelapa Gading, Sunter, Pluit, PIK, Ancol & Tanjung Priok. Acara kantor, pernikahan, acara keluarga. Halal & HACCP.",
+        eyebrow: "Area Layanan · Jakarta Utara",
+        h1: [{ text: "Catering di " }, { text: "Jakarta Utara", italic: true }],
+        intro:
+          "Kelapa Gading, Sunter, Pluit, Pantai Indah Kapuk, hingga kawasan pelabuhan Tanjung Priok — dilayani dengan perencanaan waktu yang matang.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Jarak jauh, " }, { text: "perencanaan lebih awal", italic: true }],
+            paragraphs: [
+              "Jakarta Utara termasuk wilayah terjauh dari dapur pusat kami di Bogor. Rute utamanya melalui Tol Jagorawi lalu Tol Wiyoto Wiyono (Cawang–Tanjung Priok) atau tol dalam kota. Karena itu, untuk acara di Jakarta Utara kami merencanakan keberangkatan lebih awal dan memperhitungkan jam padat di jalur menuju lokasi.",
+              "Ragam acaranya luas: kantor dan gudang di Sunter dan sekitar pelabuhan, pusat perbelanjaan dan gedung acara di Kelapa Gading, permukiman di Pluit dan PIK, serta venue terbuka di kawasan pantai Ancol.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Yang paling sering " }, { text: "diminta di Jakarta Utara", italic: true }],
+            items: [
+              {
+                term: "Kantor, gudang & logistik",
+                text: "Rapat, pelatihan, dan katering harian karyawan dengan nasi box atau prasmanan.",
+              },
+              {
+                term: "Pernikahan & resepsi",
+                text: "Resepsi buffet dan banquet di gedung serta hotel, dengan foodstall dan live cooking.",
+              },
+              {
+                term: "Acara di venue terbuka",
+                text: "Gathering dan family day di kawasan pantai dengan grill, BBQ, dan stall interaktif.",
+              },
+              {
+                term: "Acara keluarga",
+                text: "Ulang tahun, syukuran, dan arisan di rumah dengan menu dari 800+ pilihan — Nusantara, Asian, Peranakan, hingga Western.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Yang perlu diperhatikan " }, { text: "untuk lokasi jauh", italic: true }],
+            items: [
+              {
+                term: "Jam makan & batas aman",
+                text: "Hidangan aman dikonsumsi hingga empat jam sejak diterima. Untuk acara panjang, lebih aman dua kali penyajian daripada satu kali kirim besar.",
+              },
+              {
+                term: "Konfirmasi lebih awal",
+                text: "Kunci jam acara dan alamat lengkap — termasuk pintu masuk dan tempat parkir kendaraan katering — beberapa hari sebelumnya.",
+              },
+              {
+                term: "Venue terbuka",
+                text: "Untuk acara di tepi pantai, siapkan area teduh untuk meja hidangan dan stall agar terlindung dari panas dan angin.",
+              },
+            ],
+          },
+          langkah.id,
+        ],
+        faq: [
+          {
+            q: "Apakah Tiska melayani Jakarta Utara meski dapurnya di Bogor?",
+            a: "Ya. Kami melayani seluruh Jakarta. Untuk Jakarta Utara, keberangkatan kami rencanakan lebih awal dan biaya pengiriman menyesuaikan jarak serta jumlah pesanan.",
+          },
+          {
+            q: "Bisakah menghadirkan live cooking untuk acara di Ancol atau venue terbuka?",
+            a: "Bisa. Kami kerap menghadirkan area live cooking seperti grill, BBQ, egg station, atau steak. Sampaikan kondisi venue sejak awal agar penataannya disesuaikan.",
+          },
+          {
+            q: "Apakah katering Tiska halal?",
+            a: "Ya. Seluruh hidangan diolah di dapur bersertifikat Halal Indonesia yang menerapkan sistem keamanan pangan HACCP.",
+          },
+          faqWaktu.id,
+          faqTestFood.id,
+        ],
+      },
+      en: {
+        metaTitle: "North Jakarta Catering — Kelapa Gading, Sunter & PIK | Tiska Catering",
+        metaDescription:
+          "Catering in North Jakarta: Kelapa Gading, Sunter, Pluit, PIK, Ancol & Tanjung Priok. Office events, weddings, family celebrations. Halal & HACCP.",
+        eyebrow: "Service Area · North Jakarta",
+        h1: [{ text: "Catering in " }, { text: "North Jakarta", italic: true }],
+        intro:
+          "Kelapa Gading, Sunter, Pluit, Pantai Indah Kapuk, and the Tanjung Priok port area — served with careful timing.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Longer distance, " }, { text: "earlier planning", italic: true }],
+            paragraphs: [
+              "North Jakarta is among the farthest areas from our central kitchen in Bogor. The main route runs along the Jagorawi toll road and then the Wiyoto Wiyono toll road (Cawang–Tanjung Priok) or the inner-city toll road. For events in North Jakarta we therefore plan earlier departures and account for peak hours on the way.",
+              "The range of events is wide: offices and warehouses in Sunter and around the port, malls and event halls in Kelapa Gading, homes in Pluit and PIK, and open-air venues along the Ancol waterfront.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Most requested " }, { text: "in North Jakarta", italic: true }],
+            items: [
+              {
+                term: "Offices, warehouses & logistics",
+                text: "Meetings, trainings, and daily staff meals with meal boxes or buffets.",
+              },
+              {
+                term: "Weddings & receptions",
+                text: "Buffet and banquet receptions at halls and hotels, with food stalls and live cooking.",
+              },
+              {
+                term: "Open-air events",
+                text: "Gatherings and family days by the beach with grill, BBQ, and interactive stalls.",
+              },
+              {
+                term: "Family events",
+                text: "Birthdays, thanksgivings, and arisan at home with a menu from 800+ choices — Indonesian, Asian, Peranakan, and Western.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "What to plan " }, { text: "for distant venues", italic: true }],
+            items: [
+              {
+                term: "Meal times & safe window",
+                text: "Food is safe to eat for up to four hours after delivery. For long events, two servings are safer than one large delivery.",
+              },
+              {
+                term: "Confirm early",
+                text: "Lock in the event time and full address — including the entrance and parking for the catering vehicle — a few days ahead.",
+              },
+              {
+                term: "Open-air venues",
+                text: "For beachside events, prepare a shaded area for food tables and stalls, sheltered from heat and wind.",
+              },
+            ],
+          },
+          langkah.en,
+        ],
+        faq: [
+          {
+            q: "Does Tiska serve North Jakarta even though the kitchen is in Bogor?",
+            a: "Yes. We serve all of Jakarta. For North Jakarta we plan earlier departures, and the delivery fee depends on distance and order size.",
+          },
+          {
+            q: "Can you bring live cooking to events in Ancol or other open-air venues?",
+            a: "Yes. We often set up live-cooking areas such as grill, BBQ, egg station, or steak. Tell us about the venue early so the setup can be adjusted.",
+          },
+          faqWaktu.en,
+          faqTestFood.en,
+        ],
+      },
+    },
+  },
+  {
+    kind: "area",
+    induk: "jakarta",
+    slug: { id: "jakarta-barat", en: "west-jakarta" },
+    label: { id: "Jakarta Barat", en: "West Jakarta" },
+    quote: "event",
+    copy: {
+      id: {
+        metaTitle: "Catering Jakarta Barat — Kebon Jeruk, Puri & Slipi | Tiska Catering",
+        metaDescription:
+          "Catering di Jakarta Barat: Kebon Jeruk, Puri Indah, Kembangan, Slipi & Grogol. Acara keluarga di rumah, kantor, dan pernikahan. Halal & HACCP.",
+        eyebrow: "Area Layanan · Jakarta Barat",
+        h1: [{ text: "Catering di " }, { text: "Jakarta Barat", italic: true }],
+        intro:
+          "Dari perkantoran di Kebon Jeruk dan Slipi hingga perayaan keluarga di Puri Indah dan Meruya.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Banyak perayaan " }, { text: "digelar di rumah", italic: true }],
+            paragraphs: [
+              "Jakarta Barat punya kawasan perkantoran di Slipi, Kebon Jeruk, dan Puri Kembangan, tetapi juga permukiman luas tempat banyak keluarga merayakan momen pentingnya di rumah sendiri — ulang tahun orang tua, syukuran rumah baru, arisan, hingga lamaran.",
+              "Hidangan dikirim dari dapur kami di Bogor melalui Tol Jagorawi lalu Lingkar Luar Barat atau tol dalam kota menuju Tomang dan Slipi. Untuk acara di rumah, kami membantu sejak perencanaan ruang, agar tuan rumah bisa ikut menikmati acaranya.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Yang paling sering " }, { text: "diminta di Jakarta Barat", italic: true }],
+            items: [
+              {
+                term: "Ulang tahun & syukuran",
+                text: "Prasmanan, tumpeng, atau tampah jajan pasar untuk perayaan keluarga.",
+              },
+              {
+                term: "Lamaran di rumah",
+                text: "Jamuan hangat untuk pertemuan dua keluarga, dari hidangan utama hingga jajan pasar dalam tampah.",
+              },
+              {
+                term: "Rapat & acara kantor",
+                text: "Snack box, coffee break, dan makan siang untuk rapat, pelatihan, dan peluncuran.",
+              },
+              {
+                term: "Arisan & makan malam",
+                text: "Hidangan Nusantara, Asian, hingga Western, dengan foodstall atau live cooking bila diinginkan.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Menyiapkan rumah " }, { text: "untuk jamuan", italic: true }],
+            intro: "Beberapa hal kecil yang membuat acara di rumah berjalan lebih tenang.",
+            items: [
+              {
+                term: "Area meja hidangan",
+                text: "Pilih ruang yang mudah dijangkau tamu dan tidak menghalangi jalur keluar-masuk.",
+              },
+              {
+                term: "Akses kendaraan",
+                text: "Bila rumah berada di kompleks atau cluster dengan penjagaan, kabari petugas agar kendaraan katering bisa masuk.",
+              },
+              {
+                term: "Jumlah tamu",
+                text: "Hitung tamu yang hadir, termasuk keluarga inti dan petugas yang ikut makan, bukan jumlah undangan saja.",
+              },
+            ],
+          },
+          langkah.id,
+        ],
+        faq: [
+          {
+            q: "Berapa minimum pesanan untuk acara keluarga di rumah?",
+            a: "Minimum 25 pax untuk buffet maupun meal box. Untuk acara yang lebih intim, kami dapat melayani mulai 20 pax dengan penyesuaian ketentuan service charge.",
+          },
+          {
+            q: "Apakah bisa test food sebelum memesan untuk acara di rumah?",
+            a: "Bisa. Hidangan test food dapat kami antar langsung ke rumah, sehingga keluarga bisa mencicipi bersama.",
+          },
+          {
+            q: "Apakah katering Tiska halal?",
+            a: "Ya. Seluruh hidangan diolah di dapur bersertifikat Halal Indonesia yang menerapkan sistem keamanan pangan HACCP.",
+          },
+          faqWaktu.id,
+        ],
+      },
+      en: {
+        metaTitle: "West Jakarta Catering — Kebon Jeruk, Puri & Slipi | Tiska Catering",
+        metaDescription:
+          "Catering in West Jakarta: Kebon Jeruk, Puri Indah, Kembangan, Slipi & Grogol. Family events at home, offices, and weddings. Halal & HACCP.",
+        eyebrow: "Service Area · West Jakarta",
+        h1: [{ text: "Catering in " }, { text: "West Jakarta", italic: true }],
+        intro:
+          "From offices in Kebon Jeruk and Slipi to family celebrations in Puri Indah and Meruya.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [{ text: "Many celebrations " }, { text: "happen at home", italic: true }],
+            paragraphs: [
+              "West Jakarta has business districts in Slipi, Kebon Jeruk, and Puri Kembangan, but also wide residential areas where many families celebrate at home — a parent's birthday, a new-home thanksgiving, an arisan, or an engagement.",
+              "Food is delivered from our kitchen in Bogor via the Jagorawi toll road and then the western Outer Ring Road or the inner-city toll road towards Tomang and Slipi. For home events, we help from the space planning onwards, so hosts can enjoy the occasion too.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Most requested " }, { text: "in West Jakarta", italic: true }],
+            items: [
+              {
+                term: "Birthdays & thanksgivings",
+                text: "Buffets, tumpeng, or tampah platters for family celebrations.",
+              },
+              {
+                term: "Engagements at home",
+                text: "A warm meal for two families meeting, from main dishes to traditional snacks on tampah trays.",
+              },
+              {
+                term: "Office meetings & events",
+                text: "Snack boxes, coffee breaks, and lunches for meetings, trainings, and launches.",
+              },
+              {
+                term: "Arisan & dinners",
+                text: "Indonesian, Asian, and Western dishes, with food stalls or live cooking if desired.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Preparing your home " }, { text: "for a gathering", italic: true }],
+            intro: "A few small things that make a home event run more calmly.",
+            items: [
+              {
+                term: "Food table area",
+                text: "Choose a space guests can reach easily that does not block the way in and out.",
+              },
+              {
+                term: "Vehicle access",
+                text: "If your home is in a gated complex, let security know so the catering vehicle can enter.",
+              },
+              {
+                term: "Guest count",
+                text: "Count the guests who will attend, including close family and helpers who will eat, not just invitations.",
+              },
+            ],
+          },
+          langkah.en,
+        ],
+        faq: [
+          {
+            q: "What is the minimum order for a family event at home?",
+            a: "A minimum of 25 guests for buffet or meal boxes. For more intimate gatherings we can serve from 20 guests, with an adjusted service charge.",
+          },
+          faqTestFood.en,
+          faqWaktu.en,
         ],
       },
     },

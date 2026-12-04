@@ -31,7 +31,7 @@ Company profile Tiska bisa diunduh langsung dari halaman [tentang kami](/tentang
 
 ## Bagaimana menilai keamanan pangan sebuah vendor?
 
-Sertifikat adalah titik awal. Sejak 2022, sertifikasi halal di Indonesia diterbitkan BPJPH dengan logo Halal Indonesia, jadi pastikan logo dan masa berlakunya sesuai. Untuk keamanan pangan, tanyakan apakah dapur menerapkan HACCP (Hazard Analysis and Critical Control Point), yaitu sistem yang mengidentifikasi titik rawan di setiap tahap produksi, dari penerimaan bahan sampai makanan disajikan.
+Sertifikat adalah titik awal. Sertifikat halal di Indonesia diterbitkan BPJPH dan sejak 2022 memakai logo Halal Indonesia, jadi pastikan logo dan masa berlakunya sesuai. Untuk keamanan pangan, tanyakan apakah dapur menerapkan HACCP (Hazard Analysis and Critical Control Point), yaitu sistem yang mengidentifikasi titik rawan di setiap tahap produksi, dari penerimaan bahan sampai makanan disajikan.
 
 Dapur Tiska bersertifikat Halal Indonesia dan menerapkan sistem keamanan pangan HACCP. Satu pertanyaan praktis yang sering terlewat: **berapa lama makanan aman dikonsumsi setelah disajikan?** Ketentuan kami mengikuti batas empat jam sejak makanan disajikan atau diterima. Angka ini penting untuk acara yang molor, rapat yang makan siangnya baru disentuh pukul tiga sore, atau sisa konsumsi yang ingin dibawa pulang peserta.
 
