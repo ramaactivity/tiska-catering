@@ -110,6 +110,7 @@ venue/klien spesifik per wilayah tanpa data dari Rama. Kandidat berikutnya bila 
 4. `/kabar/<slug>` & `/en/news/<slug>` kini di-cache (ISR) — sebelumnya selalu dirender ulang (no-store), temuan audit teknis.
 5. Footer menambah tautan Kabar & Panduan Acara (artikel sebelumnya tidak punya tautan internal dari seluruh situs).
 6. `public/llms.txt` diganti route dinamis `app/llms.txt/route.ts` supaya daftar panduan ikut bertambah sendiri.
+7. (4 Des 2026, Rama) Label yang terlihat pengunjung = **"Artikel"** (menu atas, footer, judul halaman, breadcrumb, bagian di /kabar). Bukan "Panduan" (dikira kursus masak) dan bukan "Tips Acara". Alamat tetap `/panduan/...` supaya indeks Google tidak mulai dari nol.
 
 ## Sampul artikel (4 Des 2026)
 
