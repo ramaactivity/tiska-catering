@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { fraunces, instrumentSerif, spaceGrotesk } from "./fonts";
 import LenisProvider from "@/components/providers/LenisProvider";
+import WaKlik from "@/components/providers/WaKlik";
 import { company } from "@/lib/content";
 
 const SITE_URL = "https://tiskacatering.com";
@@ -132,6 +133,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <LenisProvider>{children}</LenisProvider>
+        <WaKlik />
       </body>
     </html>
   );

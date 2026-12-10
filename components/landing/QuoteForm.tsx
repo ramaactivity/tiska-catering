@@ -1,6 +1,7 @@
 "use client";
 
 import { company } from "@/lib/content";
+import { catatWa } from "@/components/providers/WaKlik";
 import { landingUi } from "@/lib/landing";
 import type { Lang } from "@/lib/i18n";
 import Eyebrow from "@/components/ui/Eyebrow";
@@ -32,6 +33,7 @@ export default function QuoteForm({ lang, corporate, jenisDefault, profileHref }
       .filter(([, v]) => String(v).trim())
       .map(([k, v]) => `${k}: ${String(v).trim()}`);
     const text = [t.salam, "", ...baris].join("\n");
+    catatWa("Formulir penawaran");
     window.open(`${company.whatsappLink}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
   }
 

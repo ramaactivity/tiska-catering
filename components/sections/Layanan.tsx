@@ -163,6 +163,7 @@ function ServiceCard({
           href={company.whatsappLink}
           target="_blank"
           rel="noopener noreferrer"
+          aria-label={`${ui.layananTanya}: ${judul}`}
           className="group/cta mt-4 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-gold-soft transition-colors hover:text-gold-bright"
         >
           {ui.layananTanya}
