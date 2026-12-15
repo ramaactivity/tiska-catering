@@ -10,6 +10,7 @@ const artikel: Panduan = {
   kategori: "Korporat",
   keyword: "konsumsi rapat masuk akun apa",
   terbit: "2026-12-04",
+  diperbarui: "2026-12-15",
   sampul: "/panduan/pencatatan-biaya-konsumsi-rapat.jpg",
   sampulAlt: "Meja prasmanan bertaplak putih dengan wadah saji tembaga di ruang rapat kantor",
   terkait: ["/layanan/katering-korporat", "/area/jakarta"],
@@ -50,7 +51,7 @@ Perhatikan juga ketentuan pembatalan. Di Tiska, pembayaran yang sudah masuk tida
 
 ## Bagaimana membaca komponen pajak di tagihan katering?
 
-Tagihan katering umumnya sudah memuat pajak daerah atas makanan dan minuman, yang sering disebut PB1 atau PBJT. Harga menu Tiska, misalnya, sudah termasuk PB1 sebesar 10% dan service charge. Jasa katering tidak dikenai PPN, sehingga tagihannya tidak memuat faktur pajak PPN. Bila perusahaan Anda pemotong PPh 23, pembayaran katering umumnya dipotong 2% dari jumlah bruto. Penjelasan lengkap tentang ketiga hal ini ada di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan).
+Tagihan katering umumnya sudah memuat pajak daerah atas makanan dan minuman, yang sering disebut PB1 atau PBJT. Harga paket prasmanan dan box Tiska, misalnya, sudah termasuk PB1 sebesar 10% dan service charge. Jasa katering tidak dikenai PPN, sehingga tagihannya tidak memuat faktur pajak PPN. Bila perusahaan Anda pemotong PPh 23, pembayaran katering umumnya dipotong 2% dari jumlah bruto. Penjelasan lengkap tentang ketiga hal ini ada di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan).
 
 ## Dokumen apa yang perlu disimpan?
 

@@ -45,7 +45,7 @@ Pax adalah istilah dari dunia hotel dan perjalanan yang dipakai juga di katering
 | Nasi box dan snack box | Hidangan dalam kemasan per orang | Rapat tanpa meja saji, acara lapangan |
 | Tumpeng dan tampah | Nasi kerucut atau hidangan di nampan bambu untuk bersama | Syukuran, peresmian |
 
-Dalam satu acara, cara penyajian ini sering digabung, misalnya prasmanan dengan beberapa gubukan. Perbandingan prasmanan, gubukan, dan set menu kami bahas di [beda prasmanan dan gubukan](/panduan/beda-prasmanan-dan-gubukan), sedangkan susunan set menu untuk acara formal ada di [catering gala dinner perusahaan](/panduan/catering-gala-dinner-perusahaan).
+Dalam satu acara, cara penyajian ini sering digabung, misalnya prasmanan dengan beberapa gubukan. Perbandingan prasmanan, gubukan, dan set menu kami bahas di [beda prasmanan dan gubukan](/panduan/beda-prasmanan-dan-gubukan), sedangkan susunan set menu untuk acara formal ada di [catering gala dinner perusahaan](/panduan/catering-gala-dinner-perusahaan). Ukuran tumpeng dan tampah per jumlah tamu ada di [tumpeng untuk berapa orang](/panduan/tumpeng-untuk-berapa-orang).
 
 Istilah susunan hidangan juga sering muncul: **appetizer** (hidangan pembuka), **main course** (hidangan utama), dan **dessert** (hidangan penutup). Paket rapat sehari penuh Tiska, misalnya, berisi satu kali prasmanan dengan satu appetizer, satu sup, enam main course, dan tiga dessert, ditambah dua kali coffee break. Pilihan kudapannya ada di [menu coffee break rapat](/panduan/menu-coffee-break-rapat).
 
@@ -74,7 +74,7 @@ Dalam paket prasmanan Tiska, tata meja dengan taplak, chafing dish, peralatan ma
 | Booking fee dan DP | Tanda jadi dan uang muka | Jadwal pelunasan |
 | PPh 23 | Pajak 2 persen yang dipotong perusahaan saat membayar vendor berbadan usaha | Tidak menambah tagihan |
 
-Harga Tiska sudah termasuk PB1 10 persen dan service charge. Standar service charge Tiska mencakup acara sekitar enam jam: satu jam persiapan, empat jam penyajian, dan satu jam penutupan. Penjelasan pajaknya lengkap di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan), dan cara membandingkan penawaran yang memakai istilah berbeda ada di [membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering).
+Harga paket prasmanan, nasi box, dan snack box Tiska sudah termasuk PB1 10 persen dan service charge, sedangkan tumpeng dan tampahan dikenakan PB1 dan ongkos kirim terpisah. Standar service charge Tiska mencakup acara sekitar enam jam: satu jam persiapan, empat jam penyajian, dan satu jam penutupan. Penjelasan pajaknya lengkap di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan), dan cara membandingkan penawaran yang memakai istilah berbeda ada di [membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering).
 
 ## Istilah apa yang paling sering tertukar?
 
