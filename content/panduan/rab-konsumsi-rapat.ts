@@ -74,7 +74,7 @@ Belum tentu, dan inilah sumber selisih yang paling sering. Ada tiga hal yang per
 - **Service charge.** Sama seperti PB1, bisa sudah termasuk atau ditambahkan terpisah.
 - **PPh 23 sebesar 2 persen.** Pajak ini dipotong perusahaan saat membayar vendor berbadan usaha, sehingga tidak menambah anggaran. Yang berubah hanya jumlah yang ditransfer.
 
-Harga paket Tiska sudah termasuk PB1 10 persen dan service charge, sehingga harga satuan di penawaran bisa langsung dipakai di RAB. Penjelasan lengkap soal PB1, PPN, dan PPh 23 ada di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan). Bila Anda membandingkan beberapa vendor, samakan dulu dasar hitungannya, seperti dijelaskan di [cara membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering).
+Harga paket Tiska sudah termasuk PB1 10 persen dan service charge, sehingga harga satuan di penawaran bisa langsung dipakai di RAB. Penjelasan lengkap soal PB1, PPN, dan PPh 23 ada di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan). Bila Anda membandingkan beberapa vendor, samakan dulu dasar hitungannya, seperti dijelaskan di [cara membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering). Arti istilah lain di penawaran, seperti harga nett dan cover charge, ada di [kamus istilah catering](/panduan/istilah-katering).
 
 ## Bagaimana cara membuat RAB konsumsi di Excel?
 
