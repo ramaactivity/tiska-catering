@@ -42,7 +42,7 @@ Hampir tidak pernah. Tumpeng berfungsi sebagai simbol dalam acara inti, terutama
 - **Tumpeng dan nasi box.** Cocok untuk kantor yang tidak memiliki ruang makan bersama. Setiap karyawan menerima kotak, sementara tumpeng dinikmati bersama di ruang acara. Aturan memesan kotak yang tetap enak saat dibuka kami bahas di [nasi box rapat](/panduan/nasi-box-rapat).
 - **Beberapa tumpeng.** Untuk kantor dengan beberapa lantai atau divisi, setiap divisi bisa mendapat tumpeng sendiri, sehingga syukuran terasa lebih dekat.
 
-Sebagian kantor juga memilih tumpeng berukuran kecil untuk setiap orang. Tanyakan pilihan ukuran yang tersedia kepada vendor saat meminta penawaran.
+Sebagian kantor juga memilih tumpeng berukuran kecil untuk setiap orang. Perkiraan jumlah orang untuk tiap ukuran tumpeng kami rangkum di [tumpeng untuk berapa orang](/panduan/tumpeng-untuk-berapa-orang).
 
 ## Bagaimana urutan acara pemotongan tumpeng?
 

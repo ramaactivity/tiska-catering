@@ -41,7 +41,7 @@ Kirimkan rundown akhir kepada vendor. Di Tiska, perubahan waktu dan agenda perlu
 
 ## Apakah peresmian kantor perlu tumpeng?
 
-Di banyak perusahaan, pemotongan tumpeng menjadi simbol syukur dan penanda dimulainya babak baru. Potongan pertama biasanya diserahkan oleh pimpinan kepada karyawan terlama atau tamu kehormatan. Tumpeng bisa menjadi satu-satunya seremoni, atau dipadukan dengan pengguntingan pita. Ukuran, jenis, dan cara penyajiannya kami bahas di [tumpeng syukuran kantor](/panduan/tumpeng-syukuran-kantor).
+Di banyak perusahaan, pemotongan tumpeng menjadi simbol syukur dan penanda dimulainya babak baru. Potongan pertama biasanya diserahkan oleh pimpinan kepada karyawan terlama atau tamu kehormatan. Tumpeng bisa menjadi satu-satunya seremoni, atau dipadukan dengan pengguntingan pita. Jenis dan cara penyajiannya kami bahas di [tumpeng syukuran kantor](/panduan/tumpeng-syukuran-kantor), sedangkan pilihan ukurannya ada di [tumpeng untuk berapa orang](/panduan/tumpeng-untuk-berapa-orang).
 
 ## Apa bedanya catering untuk launching produk dan konferensi pers?
 

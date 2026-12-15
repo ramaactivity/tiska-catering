@@ -17,7 +17,7 @@ const artikel: Panduan = {
 
 ## Bagaimana menyesuaikan konsumsi dengan pagu anggaran?
 
-Konsumsi rapat di instansi pemerintah umumnya dianggarkan mengacu pada Standar Biaya Masukan yang ditetapkan Kementerian Keuangan. Satuan biaya ini mengatur makan dan kudapan per orang untuk rapat atau pertemuan, dengan nilai yang berbeda per provinsi, dan diperbarui secara berkala. BUMN biasanya memiliki pedoman pengadaan internal sendiri.
+Konsumsi rapat di instansi pemerintah umumnya dianggarkan mengacu pada Standar Biaya Masukan yang ditetapkan Kementerian Keuangan. Satuan biaya ini mengatur makan dan kudapan per orang untuk rapat atau pertemuan, dengan nilai yang berbeda per provinsi, dan diperbarui secara berkala. BUMN biasanya memiliki pedoman pengadaan internal sendiri. Cara memasukkan pagu ini ke rencana anggaran, lengkap dengan template Excel, ada di [RAB konsumsi rapat](/panduan/rab-konsumsi-rapat).
 
 Karena itu, sampaikan kepada vendor sejak awal:
 

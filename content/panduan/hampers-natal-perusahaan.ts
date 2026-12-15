@@ -61,6 +61,8 @@ Hampers Natal paling tepat tiba satu sampai dua minggu sebelum 25 Desember. Pada
 | Menjelang 24 Desember | Penerima utama di rumah | Hidangan siap santap untuk malam Natal |
 | Akhir Desember sampai awal Januari | Relasi yang tidak merayakan Natal | Kartu berisi ucapan tahun baru |
 
+Bila perusahaan Anda juga mengirim bingkisan Imlek, jadwalnya lebih rapat karena Imlek 2027 jatuh pada 6 Februari. Waktu kirim dan isi yang lazim kami bahas di [hampers Imlek perusahaan](/panduan/hampers-imlek-perusahaan).
+
 ## Kapan sebaiknya memesan hampers Natal?
 
 Desember adalah bulan yang padat untuk vendor makanan, karena pesanan hampers berbarengan dengan acara akhir tahun perusahaan. Untuk pesanan perusahaan dalam jumlah besar, hubungi vendor pada awal Desember, atau lebih awal bila proses pengadaan internal Anda membutuhkan persetujuan berlapis dan penerbitan PO.

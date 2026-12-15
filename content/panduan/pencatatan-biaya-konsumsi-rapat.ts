@@ -73,7 +73,7 @@ Untuk katering rutin, seperti makan siang harian atau rapat mingguan, kontrak ta
 - **Tagihan tanpa rincian.** Minta vendor mencantumkan jumlah pax, jenis menu, dan tanggal acara di invoice agar mudah dicocokkan.
 - **Pembayaran ke rekening pribadi.** Pastikan rekening tujuan atas nama badan usaha vendor, sesuai yang tercantum di penawaran atau kontrak.
 
-Bila tim Anda sedang menilai beberapa vendor sekaligus, cara membandingkan penawaran dengan dasar hitungan yang sama ada di [membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering).`,
+Bila tim Anda sedang menilai beberapa vendor sekaligus, cara membandingkan penawaran dengan dasar hitungan yang sama ada di [membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering), dan cara menyusun anggarannya sebelum acara ada di [RAB konsumsi rapat](/panduan/rab-konsumsi-rapat).`,
   faq: [
     {
       q: "Konsumsi rapat masuk akun apa?",

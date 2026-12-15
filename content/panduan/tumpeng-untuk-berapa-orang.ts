@@ -11,7 +11,7 @@ const artikel: Panduan = {
   keyword: "tumpeng untuk berapa orang",
   terbit: "2026-12-15",
   sampul: "/panduan/tumpeng-untuk-berapa-orang.jpg",
-  sampulAlt: "Tampah jajan pasar beralas daun pisang berisi kue lapis, klepon, nagasari, dan kue mangkok",
+  sampulAlt: "Tumpeng nasi kuning berhias anyaman kacang panjang dan bunga wortel, dikelilingi ayam bakar, sate, dan irisan timun",
   terkait: ["/layanan/tumpeng-dan-hampers", "/area/bogor"],
   isi: `Pertanyaan pertama saat memesan tumpeng hampir selalu sama: tumpeng untuk berapa orang, dan ukuran mana yang pas untuk acara saya? Jawabannya bergantung pada jenis tumpeng dan jumlah lauknya. Panduan ini merangkum ukuran tumpeng yang kami sajikan di Tiska, dari tumpeng keluarga sampai tumpeng besar untuk syukuran kantor, beserta cara memilihnya untuk 20, 50, atau 100 orang. Pilihan lengkapnya ada di halaman [tumpeng dan hampers](/layanan/tumpeng-dan-hampers).
 

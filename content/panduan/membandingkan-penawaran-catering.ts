@@ -18,7 +18,7 @@ const artikel: Panduan = {
 
 ## Apa arti pax dan harga per pax?
 
-Pax adalah satuan jumlah orang yang dipakai di dunia katering, hotel, dan perjalanan. Satu pax berarti satu orang tamu, sehingga harga per pax adalah harga hidangan untuk satu orang, dan penawaran 300 pax berarti hidangan untuk 300 orang.
+Pax adalah satuan jumlah orang yang dipakai di dunia katering, hotel, dan perjalanan. Satu pax berarti satu orang tamu, sehingga harga per pax adalah harga hidangan untuk satu orang, dan penawaran 300 pax berarti hidangan untuk 300 orang. Istilah lain yang sering muncul di penawaran, seperti service charge, PB1, dan chafing dish, kami jelaskan di [kamus istilah catering](/panduan/istilah-katering).
 
 Yang sering keliru: pax dihitung dari jumlah tamu yang makan, bukan jumlah undangan. Undangan pernikahan biasanya ditujukan untuk pasangan atau keluarga, sementara acara kantor dihitung per peserta ditambah pembicara, panitia, dan petugas. Cara mengubah jumlah undangan menjadi jumlah porsi ada di [menghitung porsi prasmanan](/panduan/menghitung-porsi-prasmanan).
 
@@ -47,7 +47,7 @@ Selain empat komponen itu, periksa juga **pajak**. Katering dikenakan pajak daer
 
 ## Bagaimana menyamakan dasar hitungan?
 
-Sebelum membandingkan, susun satu lembar kerja dengan asumsi yang sama untuk semua vendor.
+Sebelum membandingkan, susun satu lembar kerja dengan asumsi yang sama untuk semua vendor. Lembar "Bandingkan vendor" di [template RAB konsumsi rapat](/panduan/rab-konsumsi-rapat) bisa langsung dipakai untuk ini.
 
 1. **Jumlah tamu yang sama.** Bila satu vendor menghitung 200 pax dan yang lain 180 pax, hasilnya tidak bisa dibandingkan.
 2. **Format yang sama.** Prasmanan, nasi box, dan set menu membutuhkan biaya layanan yang berbeda. Perbandingan formatnya ada di [beda prasmanan dan gubukan](/panduan/beda-prasmanan-dan-gubukan).
