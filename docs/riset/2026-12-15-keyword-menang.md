@@ -146,7 +146,8 @@ Juga diperbaiki:
 3. **Tumpeng untuk berapa orang / ukuran tumpeng** — tumpeng indeks 214, Tiska sudah #2 untuk "tumpeng bancaan"; fakta ukuran ada di pricelist 06. Cek halaman 1 dulu.
 4. **Hampers Imlek perusahaan** — "hampers imlek" naik pesat; Imlek 6 Feb 2027. Pricelist 17 ada. **Izin Rama 15 Des: segera diproses**, sekalian artikel Ramadan.
 5. **Snack box**: subjudul "snack berat untuk rapat" dan "tulisan snack box yang benar" (fakta dari pricelist 03).
-6. Cek ulang posisi kelompok A & B sekitar **29 Des** (Chrome, ≤ 30 pencarian).
+6. **16 Des: minta indeks GSC** untuk 4 artikel Ramadan yang dipercepat (buka-puasa-bersama-kantor, hampers-lebaran-perusahaan, buka-puasa-anak-yatim-perusahaan, halal-bihalal-kantor) — jatah 15 Des habis di permintaan ke-12. IndexNow sudah dikirim.
+7. Cek ulang posisi kelompok A & B sekitar **29 Des** (Chrome, ≤ 30 pencarian).
 
 ## 8. Butuh keputusan / tindakan Rama
 
