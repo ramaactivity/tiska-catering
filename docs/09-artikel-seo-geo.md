@@ -38,24 +38,25 @@ nasi box H-2 · waktu/agenda H-3 · tambahan porsi min 10% · makanan aman 4 jam
 layanan standar 6 jam (1 persiapan + 4 penyajian + 1 penutupan) · prasmanan < 500 porsi = satu titik ·
 umumnya DP 50% H-30, lunas H-14 · instansi pemerintah boleh bayar setelah acara (invoice/faktur + kwitansi bermaterai) · rekanan Puri Begawan.
 
-**Belum boleh ditulis sampai Rama konfirmasi:** menu adat Sunda spesifik (kata "Sunda" belum ada di situs), hampers Imlek, klaim gluten-free/alergen, nomor sertifikat halal/HACCP, biaya test food. (Hampers Natal/akhir tahun boleh sejak 4 Des 2026 — Rama minta artikel Natal; fakta dari pricelist Tiska Ops no. 08 Artisan Holiday Hampers 2025.)
+**Belum boleh ditulis sampai Rama konfirmasi:** menu adat Sunda spesifik (kata "Sunda" belum ada di situs), klaim gluten-free/alergen, nomor sertifikat halal/HACCP, biaya test food. (Hampers Natal/akhir tahun boleh sejak 4 Des 2026 — Rama minta artikel Natal; fakta dari pricelist Tiska Ops no. 08 Artisan Holiday Hampers 2025.)
 
 ## Jadwal (Selasa & Jumat)
 
 | Terbit | Judul / kata kunci | Kategori | Status |
 |---|---|---|---|
 | Jum 4 Des 2026 | **Peluncuran 10 artikel sekaligus** (permintaan Rama "Desember posting banyak dulu, minimal 10"): syarat catering perusahaan · menu coffee break rapat · test food catering pernikahan · menghitung porsi prasmanan · menu catering harian kantor · beda prasmanan dan gubukan · menu catering lamaran · cara cek catering halal · nasi box rapat · tumpeng syukuran kantor | campuran | ✅ tayang |
-| Sel 8 Des | Konsumsi seminar & pelatihan sehari penuh | Korporat | ✅ terjadwal |
-| Sel 15 Des | Catering family gathering perusahaan | Korporat | ✅ terjadwal |
+| Sel 8 Des | Konsumsi seminar & pelatihan sehari penuh | Korporat | ✅ tayang |
+| Sel 15 Des | Catering family gathering perusahaan | Korporat | ✅ tayang |
 | Sel 22 Des | Catering intimate wedding 50–100 tamu | Pernikahan | ✅ terjadwal |
-| Sel 29 Des | Buka puasa bersama kantor (rundown, takjil, menu) | Korporat | ✅ terjadwal |
+| ~~Sel 29 Des~~ → Sel 15 Des | Buka puasa bersama kantor (rundown, takjil, menu) | Korporat | ✅ tayang |
 | Jum 4 Des 2026 | **Batch korporat, 6 artikel tayang** (Rama: "posting minimal 5 artikel lagi"): memilih catering kantor jakarta · membandingkan penawaran catering · pajak catering perusahaan · kontrak catering perusahaan · jamuan tamu kantor · catering gala dinner perusahaan | Korporat | ✅ tayang |
-| Sel 19 Jan 2027 | Menu catering halal bihalal kantor | Korporat | ✅ terjadwal |
-| Sel 5 Jan 2027 | Hampers Lebaran perusahaan (fakta dari pricelist Tiska Ops no. 10 & 11: katalog Ramadan + Sedandang) | Tumpeng & Hampers | ✅ terjadwal |
+| ~~Sel 19 Jan 2027~~ → Sel 15 Des | Menu catering halal bihalal kantor | Korporat | ✅ tayang |
+| ~~Sel 5 Jan 2027~~ → Sel 15 Des | Hampers Lebaran perusahaan (fakta dari pricelist Tiska Ops no. 10 & 11: katalog Ramadan + Sedandang) | Tumpeng & Hampers | ✅ tayang |
 | Jum 4 Des 2026 | **Batch korporat ke-2, 6 artikel tayang** (Rama: "posting artikel lagi yang korporat"): konsumsi rapat kerja (paket meeting full/half day, pricelist no. 12) · snack box rapat · catering peresmian kantor (Zeelandia, BMW) · catering acara instansi pemerintah (SBM Kemenkeu, tanpa angka) · pencatatan biaya konsumsi rapat (PMK 66/2023 via DDTC, SE-27/1986 via Ortax) · catering event outdoor skala besar (studi kasus SRC Lido) | Korporat | ✅ tayang |
 | Jum 4 Des 2026 | **Natal** (Rama: "sebentar lagi natal dan ramadan"): hampers Natal perusahaan (Tumpeng & Hampers) · catering perayaan Natal kantor (Korporat) — tayang langsung karena Natal tinggal 3 minggu | campuran | ✅ tayang |
 | Sel 15 Des 2026 | **RAB konsumsi rapat** + template Excel gratis (`public/unduh/template-rab-konsumsi-rapat-tiska.xlsx`, dibuat ulang lewat `python3 scripts/buat-template-unduhan.py`; tanpa angka harga, rumus diuji dengan pustaka `formulas`). Pagu SBM: TA 2026 = PMK 32/2025, TA 2027 = PMK 54/2026. Tautan `/unduh/<file>` sekarang diterima `cek-panduan` asal filenya ada | Korporat | ✅ tayang |
-| Jum 8 Jan 2027 | Buka puasa bersama anak yatim (program CSR Ramadan) — menu iftar & stall dari pricelist no. 09, Sedandang no. 11 | Korporat | ✅ terjadwal |
+| Sel 15 Des 2026 | **Imlek & Ramadan dipercepat** (Rama 15 Des: "imlek dan ramadan gua izinkan harus segera di proses"): hampers Imlek perusahaan (pricelist 17, sampul foto jamuan Imlek dari Drive 2025) tayang; 4 artikel Ramadan yang terjadwal 29 Des–19 Jan ditayangkan hari ini supaya sempat diindeks sebelum musim (Imlek 6 Feb, cuti bersama 5 Feb; Ramadan ±8 Feb 2027) | campuran | ✅ tayang |
+| ~~Jum 8 Jan 2027~~ → Sel 15 Des | Buka puasa bersama anak yatim (program CSR Ramadan) — menu iftar & stall dari pricelist no. 09, Sedandang no. 11 | Korporat | ✅ tayang |
 | — | ~~Menu pernikahan adat Sunda per prosesi~~ — dibatalkan: pricelist/S&K Tiska Ops tidak memuat menu per prosesi adat Sunda. Pengganti yang datanya ada: hantaran lamaran (pricelist no. 05) | Pernikahan | ⏳ kandidat |
 
 Kalender musim: Imlek 6 Feb 2027, Ramadan mulai ±8 Feb 2027, Idulfitri ±10–11 Mar 2027 → artikel hampers & bukber harus tayang awal Januari.

@@ -9,7 +9,7 @@ const artikel: Panduan = {
     "Menu catering halal bihalal kantor biasanya berpusat pada hidangan khas Lebaran seperti ketupat, opor ayam, rendang, dan sambal goreng ati. Karena karyawan baru saja menyantap hidangan serupa di rumah, lengkapi dengan pilihan lain seperti soto, hidangan Asian, atau stall. Prasmanan dengan satu atau dua gubukan cocok untuk acara ini, dan pesanan sebaiknya dikonfirmasi jauh hari karena jadwal Syawal cepat penuh.",
   kategori: "Korporat",
   keyword: "menu catering halal bihalal",
-  terbit: "2027-01-19",
+  terbit: "2026-12-15",
   sampul: "/panduan/halal-bihalal-kantor.jpg",
   sampulAlt: "Karyawan berbaju koko dan berpeci di acara halal bihalal kantor dengan sajian takjil",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-timur"],

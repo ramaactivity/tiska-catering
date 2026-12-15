@@ -9,7 +9,7 @@ const artikel: Panduan = {
     "Buka puasa bersama anak yatim sebaiknya direncanakan bersama yayasan sejak awal: tentukan jumlah anak dan pengasuh, lokasi, serta waktu acara yang selesai tidak terlalu malam. Pilih takjil dan menu yang ramah anak dan tidak terlalu pedas, gunakan prasmanan atau stall bila acara digelar bersama, atau nasi box bila dikirim ke panti, lalu siapkan dokumentasi untuk laporan CSR.",
   kategori: "Korporat",
   keyword: "buka puasa bersama anak yatim",
-  terbit: "2027-01-08",
+  terbit: "2026-12-15",
   sampul: "/panduan/buka-puasa-anak-yatim-perusahaan.jpg",
   sampulAlt: "Bakso tahu dengan sayuran hijau di wadah saji prasmanan",
   terkait: ["/layanan/katering-korporat", "/area/jakarta"],

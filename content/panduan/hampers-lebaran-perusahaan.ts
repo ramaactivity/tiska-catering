@@ -9,7 +9,7 @@ const artikel: Panduan = {
     "Hampers Lebaran perusahaan sebaiknya disiapkan sejak awal Ramadan. Susun daftar penerima dan tingkatannya lebih dulu, lalu pilih isi yang sesuai: kue kering dalam toples untuk dikirim jauh hari, atau hidangan siap santap seperti ketupat opor untuk diterima dekat hari raya. Pesan dalam masa pre-order, cek kebijakan bingkisan penerima, dan kirim sebelum kantor memasuki cuti bersama.",
   kategori: "Tumpeng & Hampers",
   keyword: "hampers lebaran perusahaan",
-  terbit: "2027-01-05",
+  terbit: "2026-12-15",
   sampul: "menuKategori.hampers",
   sampulAlt: "Kotak hampers hijau berpita Tiska berisi nastar dan kaastengels",
   terkait: ["/layanan/tumpeng-dan-hampers", "/area/jakarta"],
@@ -69,7 +69,7 @@ Pengiriman adalah bagian yang paling sering membuat repot. Beberapa hal yang mem
 
 ## Bagaimana dengan hampers untuk perayaan lain?
 
-Selain Lebaran, perusahaan juga sering mengirim bingkisan saat Imlek dan akhir tahun. Tiska memiliki katalog hampers Imlek dan hampers akhir tahun, selain [tumpeng syukuran kantor](/panduan/tumpeng-syukuran-kantor) untuk perayaan internal. Bila perusahaan Anda juga menggelar acara selama Ramadan, persiapannya kami bahas di [buka puasa bersama kantor](/panduan/buka-puasa-bersama-kantor), sehingga hampers dan bukber bisa direncanakan sekaligus bersama vendor yang sama.`,
+Selain Lebaran, perusahaan juga sering mengirim bingkisan saat Imlek dan akhir tahun. Tiska memiliki katalog [hampers Imlek](/panduan/hampers-imlek-perusahaan) dan [hampers akhir tahun](/panduan/hampers-natal-perusahaan), selain [tumpeng syukuran kantor](/panduan/tumpeng-syukuran-kantor) untuk perayaan internal. Bila perusahaan Anda juga menggelar acara selama Ramadan, persiapannya kami bahas di [buka puasa bersama kantor](/panduan/buka-puasa-bersama-kantor), sehingga hampers dan bukber bisa direncanakan sekaligus bersama vendor yang sama.`,
   faq: [
     {
       q: "Kapan sebaiknya memesan hampers Lebaran perusahaan?",

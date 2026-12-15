@@ -31,6 +31,7 @@ import hampersNatalPerusahaan from "./hampers-natal-perusahaan.ts";
 import cateringNatalKantor from "./catering-natal-kantor.ts";
 import bukaPuasaAnakYatimPerusahaan from "./buka-puasa-anak-yatim-perusahaan.ts";
 import rabKonsumsiRapat from "./rab-konsumsi-rapat.ts";
+import hampersImlekPerusahaan from "./hampers-imlek-perusahaan.ts";
 
 // Registri panduan. Tambah artikel baru di sini; tayang otomatis saat tanggal `terbit` (WIB) tiba.
 // Jadwal & rencana topik: docs/09-artikel-seo-geo.md.
@@ -67,4 +68,5 @@ export const semuaPanduan: Panduan[] = [
   cateringNatalKantor,
   bukaPuasaAnakYatimPerusahaan,
   rabKonsumsiRapat,
+  hampersImlekPerusahaan,
 ];
