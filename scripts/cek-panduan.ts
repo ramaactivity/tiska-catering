@@ -8,7 +8,7 @@
 import { existsSync } from "node:fs";
 import { semuaPanduan } from "../content/panduan/index.ts";
 import { areas, services } from "../lib/landing.ts";
-import { KATEGORI_PANDUAN, type Panduan } from "../lib/panduan/types.ts";
+import { hariIniWib, KATEGORI_PANDUAN, type Panduan } from "../lib/panduan/types.ts";
 
 const STATIS = ["/", "/layanan", "/menu", "/galeri", "/tentang", "/panduan"];
 const LANDING = [
@@ -81,7 +81,8 @@ function cek(p: Panduan) {
     if (href.startsWith("/panduan/")) {
       const t = slugs.get(href.slice(9));
       if (!t) err.push(`tautan ke panduan tidak ada: ${href}`);
-      else if (t.terbit > p.terbit) err.push(`tautan ke ${href} yang baru tayang ${t.terbit} (artikel ini ${p.terbit}) → 404`);
+      // 404 hanya bila tujuan belum tayang saat artikel ini sudah tayang; tujuan yang sudah tayang hari ini aman.
+      else if (t.terbit > p.terbit && t.terbit > hariIniWib()) err.push(`tautan ke ${href} yang baru tayang ${t.terbit} (artikel ini ${p.terbit}) → 404`);
       else kePanduan++;
     } else if (href.startsWith("/unduh/")) {
       if (!existsSync(`public${href}`)) err.push(`file unduhan tidak ada: public${href}`);

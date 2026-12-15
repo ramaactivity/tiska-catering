@@ -144,9 +144,9 @@ Juga diperbaiki:
 1. ~~RAB konsumsi rapat + template Excel gratis~~ — ✅ tayang 15 Des (/panduan/rab-konsumsi-rapat).
 2. ~~Istilah katering~~ — ✅ tayang 15 Des (/panduan/istilah-katering).
 3. ~~Tumpeng untuk berapa orang~~ — ✅ tayang 15 Des (/panduan/tumpeng-untuk-berapa-orang). Catatan lama: — tumpeng indeks 214, Tiska sudah #2 untuk "tumpeng bancaan"; fakta ukuran ada di pricelist 06. Cek halaman 1 dulu.
-4. **Hampers Imlek perusahaan** — "hampers imlek" naik pesat; Imlek 6 Feb 2027. Pricelist 17 ada. **Izin Rama 15 Des: segera diproses**, sekalian artikel Ramadan.
-5. **Snack box**: subjudul "snack berat untuk rapat" dan "tulisan snack box yang benar" (fakta dari pricelist 03).
-6. **16 Des: minta indeks GSC** untuk istilah-katering, tumpeng-untuk-berapa-orang + 4 artikel Ramadan yang dipercepat (buka-puasa-bersama-kantor, hampers-lebaran-perusahaan, buka-puasa-anak-yatim-perusahaan, halal-bihalal-kantor) — jatah 15 Des habis di permintaan ke-12. IndexNow sudah dikirim.
+4. ~~Hampers Imlek perusahaan~~ — ✅ tayang 15 Des (/panduan/hampers-imlek-perusahaan), sekalian 4 artikel Ramadan dipercepat.
+5. ~~Snack box~~ — ✅ 15 Des: /panduan/snack-box-rapat dapat subjudul "snack berat untuk rapat" (pricelist 03) dan "tulisan snack box yang benar" (KBBI: kudapan), judul baru, `diperbarui` 15 Des.
+6. **16 Des: minta indeks GSC** untuk istilah-katering, tumpeng-untuk-berapa-orang + 4 artikel Ramadan yang dipercepat (buka-puasa-bersama-kantor, hampers-lebaran-perusahaan, buka-puasa-anak-yatim-perusahaan, halal-bihalal-kantor) + snack-box-rapat kalau jatah cukup — jatah 15 Des habis di permintaan ke-12. IndexNow sudah dikirim.
 7. Cek ulang posisi kelompok A & B sekitar **29 Des** (Chrome, ≤ 30 pencarian).
 
 ## 8. Butuh keputusan / tindakan Rama
