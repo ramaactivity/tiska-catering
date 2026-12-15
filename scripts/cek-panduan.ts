@@ -5,6 +5,7 @@
  * Diadaptasi dari tools/artikel/cek.mjs milik Atapura Website.
  * Pengecualian kata terlarang: tulis `<!-- cek-izinkan: kata -->` di isi.
  */
+import { existsSync } from "node:fs";
 import { semuaPanduan } from "../content/panduan/index.ts";
 import { areas, services } from "../lib/landing.ts";
 import { KATEGORI_PANDUAN, type Panduan } from "../lib/panduan/types.ts";
@@ -82,6 +83,8 @@ function cek(p: Panduan) {
       if (!t) err.push(`tautan ke panduan tidak ada: ${href}`);
       else if (t.terbit > p.terbit) err.push(`tautan ke ${href} yang baru tayang ${t.terbit} (artikel ini ${p.terbit}) → 404`);
       else kePanduan++;
+    } else if (href.startsWith("/unduh/")) {
+      if (!existsSync(`public${href}`)) err.push(`file unduhan tidak ada: public${href}`);
     } else if (!VALID.has(href)) err.push(`tautan internal tidak dikenal: ${href}`);
     else if (LANDING.includes(href)) keLanding++;
   }
