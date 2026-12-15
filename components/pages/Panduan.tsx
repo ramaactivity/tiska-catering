@@ -282,7 +282,7 @@ export async function PanduanDetail({ slug }: { slug: string }) {
           </header>
 
           <div className="bg-paper-bg px-6 py-[10vh] text-paper-ink md:px-10">
-            <div className="mx-auto grid max-w-[1080px] gap-12 lg:grid-cols-[220px_minmax(0,1fr)]">
+            <div className="mx-auto grid max-w-[1080px] grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[220px_minmax(0,1fr)]">
               {subjudul.length > 2 && (
                 <nav aria-label="Daftar isi" className="hidden lg:block">
                   <div className="sticky top-28">
