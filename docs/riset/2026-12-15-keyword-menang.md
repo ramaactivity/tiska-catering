@@ -158,3 +158,22 @@ Juga diperbaiki:
 - **Halaman area Depok terpisah?** "catering depok" 649 tayangan (posisi 7,9) masih menumpang di /area/depok-bekasi. Mengubah struktur situs → tunggu izin.
 - **Catering western**: Tiska punya Pleasant Western, Western Set Menu, dan Iftar Western, tapi posisi "catering western jakarta" 34–56. Halaman menu sendiri atau artikel?
 - **High tea**: apakah Tiska menawarkan high tea? Kata itu belum ada di situs, jadi belum ditulis.
+
+## 9. Patokan: apakah artikel ikut mengangkat halaman lain? (dicek 15 Des)
+
+Pertanyaan Rama: kalau artikel naik, apakah seluruh situs ikut naik? Search Console, mode bandingkan:
+**20 Nov–3 Des (14 hari, sebelum 22 artikel tayang)** vs **4–14 Des (11 hari data, sesudah)**.
+
+| Kelompok | Klik sebelum → sesudah | Tayangan sebelum → sesudah | Per hari (tayangan) |
+|---|---|---|---|
+| Seluruh situs | 65 → 117 | 2.500 → 11.100 | 179 → 1.009 |
+| Artikel /panduan | 0 → 56 | 0 → 8.572 | baru |
+| Halaman lain (beranda, area, layanan) | 68 → 62 | 2.941 → 2.980 | 210 → 271 (+29%) |
+
+Posisi rata-rata halaman lain justru sedikit turun (beranda 7,4 → 8,0; /area/tangerang-selatan 7,3 → 8,6).
+Bacaan: dalam 11 hari, hampir seluruh kenaikan datang dari artikel itu sendiri. Halaman lain naik tipis per hari, tapi
+belum bisa dipisahkan dari musim acara akhir tahun. Efek "artikel mengangkat situs" butuh berbulan-bulan untuk terlihat.
+
+Kata kunci kepala yang dipantau tiap bulan (posisi 3 bulan s.d. 12 Des): catering 7,6 · catering bogor 10,0 ·
+catering premium jakarta 7,2 · catering jakarta selatan 9,0 · catering depok 7,9 · catering tangerang selatan 7,0.
+Ulang perbandingan yang sama pada pertengahan Januari dan Maret 2027 (halaman lain saja, per hari, plus posisi daftar ini).
