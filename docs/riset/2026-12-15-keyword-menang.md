@@ -113,12 +113,31 @@ Pengungkitnya bukan artikel: Google Business Profile (ulasan baru, foto, posting
 - Ringkasan AI (AI Overview) muncul di sebagian besar kueri definisi ("artinya", "adalah", "berapa persen"), tidak muncul di kueri
   komersial ("catering premium jakarta", "catering bogor"). Kueri definisi = tempat Tiska bisa dikutip AI.
 
+### Indeks Google (laporan Pages, data 11 Des)
+
+54 halaman terindeks, 41 tidak:
+- **Discovered – currently not indexed (16):** 4 artikel — menghitung-porsi-prasmanan, menu-coffee-break-rapat,
+  syarat-catering-perusahaan, test-food-catering-pernikahan (inilah sebab keempatnya nol tayangan) — plus 5 halaman
+  /en/areas/* wilayah Jakarta, /en/news + 3 berita EN, dan 3 /kabar/*.
+- Crawled – currently not indexed (10): hanya file font dan favicon — wajar.
+- 404 (7): URL situs PHP lama (/services/wedding, /services/retail, /profile, /donatur, /tiska-kepet-covid-19, /en/index)
+  dan satu kabar yang dihapus — dibiarkan.
+- Redirect (7) dan canonical (1): wajar (www → apex, /kabar → /panduan).
+
+15 Des: **permintaan indeks** lewat URL Inspection untuk 9 URL — 6 artikel yang diperbarui + syarat-catering-perusahaan,
+menu-coffee-break-rapat, test-food-catering-pernikahan. 6 artikel yang diperbarui juga dikirim ke IndexNow (HTTP 200).
+
 ## 6. Dikerjakan 15 Des
 
 Enam artikel diberi judul, subjudul, dan FAQ baru sesuai frasa GSC + SERP, tanggal `diperbarui: 2026-12-15`:
 gala dinner (arti + contoh 3 set menu asli), hampers Natal (kapan diberikan), prasmanan & gubukan (food stall),
 membandingkan penawaran (arti pax), menghitung porsi (catering 100 orang), pajak (berapa persen, PPh 21 vs 23).
 Fakta baru hanya dari pricelist 13 (Set Menu Sitting Dinner 2026) dan DDTC News (PMK 168/2023 Pasal 12 ayat 4a).
+
+Juga diperbaiki:
+- **Tampilan HP artikel bertabel**: grid pembungkus tanpa `minmax(0,1fr)` membuat kolom artikel melebar ke 410 px di layar 390 px,
+  teks terpotong di kanan (sudah terjadi di produksi sejak awal). Sekarang tabel lebar digeser di dalam kotaknya.
+- **Judul artikel tanpa akhiran " — Tiska Catering"** bila total > 65 karakter (pola Atapura/Tetra) — berlaku untuk 31 artikel.
 
 ## 7. Antrean berikutnya (satu per sesi, urut dampak)
 
