@@ -180,7 +180,8 @@ export async function panduanMetadata(slug: string): Promise<Metadata> {
   const si = await getSiteImages();
   const url = pathPanduan(p.slug);
   return {
-    title: p.judul,
+    // Google memotong judul di ±65 karakter; akhiran " — Tiska Catering" (17) dibuang bila judul panjang (pola Atapura/Tetra).
+    title: p.judul.length + 17 > 65 ? { absolute: p.judul } : p.judul,
     description: p.ringkasan,
     alternates: { canonical: url },
     openGraph: {
