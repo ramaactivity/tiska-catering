@@ -2,20 +2,29 @@ import type { Panduan } from "../../lib/panduan/types.ts";
 
 const artikel: Panduan = {
   slug: "menu-coffee-break-rapat",
-  judul: "Menu Coffee Break Rapat: Jam, Porsi, dan Susunan yang Pas",
+  judul: "Coffee Break Artinya Apa? Jam, Porsi, dan Menu Coffee Break Rapat",
   ringkasan:
-    "Kapan coffee break sebaiknya dijadwalkan, berapa kudapan per orang, dan bagaimana menyusun menu coffee break rapat yang tidak membuat peserta mengantuk.",
+    "Arti coffee break dalam bahasa Indonesia, coffee break biasanya jam berapa, berapa kudapan per orang, dan cara menyusun menu coffee break rapat.",
   jawaban:
-    "Menu coffee break rapat yang pas terdiri dari dua atau tiga kudapan per orang, campuran manis dan gurih, ditambah kopi, teh, dan air mineral. Jadwalkan di tengah sesi pagi sekitar pukul 10.00 dan sesi siang sekitar pukul 15.00, masing-masing 15 sampai 30 menit. Untuk rapat panjang, kudapan ringan yang tidak berminyak membantu peserta tetap fokus.",
+    "Coffee break artinya jeda singkat di tengah rapat atau acara untuk menikmati kopi, teh, dan kudapan, dalam bahasa Indonesia sering disebut rehat kopi. Biasanya dijadwalkan sekitar pukul 10.00 dan 15.00, masing-masing 15 sampai 30 menit. Menu yang pas terdiri dari dua atau tiga kudapan per orang, campuran manis dan gurih, ditambah kopi, teh, dan air mineral.",
   kategori: "Korporat",
   keyword: "menu coffee break rapat",
   terbit: "2026-12-04",
+  diperbarui: "2026-12-15",
   sampul: "layanan.3",
   sampulAlt: "Kotak kudapan rapat tertata rapi",
   terkait: ["/layanan/katering-korporat", "/area/jakarta"],
   isi: `Coffee break sering dianggap pelengkap, padahal di rapat dan pelatihan sehari penuh, jeda inilah yang menentukan apakah peserta kembali ke ruangan dengan segar atau dengan mata berat. Menu coffee break rapat yang baik tidak perlu mewah. Yang dibutuhkan adalah jadwal yang tepat, porsi yang cukup, dan susunan kudapan yang mudah dimakan sambil berdiri dan berbincang. Panduan ini kami susun dari pengalaman menyiapkan konsumsi untuk rapat, seminar, dan pelatihan di [acara korporat](/layanan/katering-korporat).
 
-## Coffee break sebaiknya jam berapa?
+## Apa arti coffee break?
+
+Coffee break artinya jeda singkat di tengah rapat, seminar, pelatihan, atau jam kerja untuk menikmati minuman dan kudapan. Dalam bahasa Indonesia istilah ini sering dipadankan dengan rehat kopi, walaupun yang disajikan tidak hanya kopi: teh, air mineral, dan kudapan manis maupun gurih juga termasuk. Coffee break time berarti waktu rehat kopi, yaitu jam jeda yang tercantum di susunan acara.
+
+Di dunia acara, coffee break juga menjadi nama komponen konsumsi. Saat hotel, gedung pertemuan, atau katering menawarkan paket rapat, coffee break adalah sesi kudapan di sela acara, terpisah dari makan siang. Di paket rapat Tiska, setiap coffee break berisi tiga jenis kudapan beserta kopi dan teh. Paket sehari penuh berisi dua kali coffee break dan satu kali makan siang, sedangkan paket setengah hari berisi satu kali coffee break; rinciannya ada di [konsumsi rapat kerja](/panduan/konsumsi-rapat-kerja).
+
+Di surat atau undangan resmi, istilah asing seperti coffee break ditulis miring, atau diganti dengan rehat kopi. Istilah lain yang sering muncul di penawaran katering kami jelaskan di [kamus istilah catering](/panduan/istilah-katering).
+
+## Coffee break biasanya jam berapa?
 
 Pola yang paling umum dipakai panitia adalah dua kali coffee break dalam satu hari: satu di tengah sesi pagi dan satu di tengah sesi siang. Makan siang berada di antara keduanya.
 
@@ -26,6 +35,8 @@ Pola yang paling umum dipakai panitia adalah dua kali coffee break dalam satu ha
 | Coffee break siang | Sekitar 15.00 | 15–30 menit |
 
 Untuk rapat setengah hari, cukup satu kali coffee break di tengah sesi. Untuk acara yang dimulai sangat pagi, misalnya registrasi pukul 07.00, sebagian panitia menambahkan kudapan ringan saat registrasi karena banyak peserta berangkat tanpa sarapan.
+
+Di kantor, rehat kopi harian biasanya mengikuti pola yang sama, sekitar pukul 10.00 dan 15.00, karena di jam itulah konsentrasi mulai turun. Di hotel atau gedung pertemuan, jam coffee break ditentukan oleh susunan acara yang disepakati panitia, jadi sampaikan jamnya sejak awal kepada pengelola atau vendor.
 
 Jangan menempatkan coffee break terlalu dekat dengan makan siang. Kudapan pukul 11.30 yang disusul makan siang pukul 12.00 biasanya hanya membuat makanan tersisa di dua tempat sekaligus.
 
@@ -75,6 +86,14 @@ Bila ada peserta yang tidak berpuasa, sediakan air mineral dan kudapan sederhana
 
 Kalau rapat Anda bagian dari pengadaan vendor yang lebih besar, daftar periksa di [syarat catering perusahaan](/panduan/syarat-catering-perusahaan) membantu memastikan dokumen dan ketentuannya lengkap sejak awal. Untuk acara rutin dengan jumlah peserta yang berubah-ubah, artikel [kapan sebaiknya memesan katering](/kabar/kapan-sebaiknya-memesan-katering) merangkum waktu pemesanan per jenis acara.`,
   faq: [
+    {
+      q: "Coffee break artinya apa dalam bahasa Indonesia?",
+      a: "Coffee break artinya jeda singkat untuk menikmati minuman dan kudapan di tengah rapat atau acara. Padanannya dalam bahasa Indonesia adalah rehat kopi, walaupun yang disajikan juga teh, air mineral, dan kudapan.",
+    },
+    {
+      q: "Coffee break biasanya jam berapa?",
+      a: "Sekitar pukul 10.00 di tengah sesi pagi dan sekitar pukul 15.00 di tengah sesi siang. Rapat setengah hari cukup satu kali coffee break di tengah sesi.",
+    },
     {
       q: "Coffee break biasanya berapa menit?",
       a: "Umumnya 15 sampai 30 menit. Lima belas menit cukup untuk rapat internal, sementara seminar dengan banyak peserta lebih nyaman dengan jeda 30 menit agar tidak terjadi antrean.",
