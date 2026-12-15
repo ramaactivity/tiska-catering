@@ -51,7 +51,7 @@ Hitungan berikut berlaku bila tumpeng menjadi hidangan utama untuk semua tamu.
 | 50 orang | Tumpeng besar ditambah lauk, atau dua tumpeng kecil | Dua tumpeng cocok untuk dua titik saji |
 | 100 orang | Satu tumpeng utama ditambah prasmanan atau nasi box | Atau tumpeng mini per orang |
 
-Untuk acara dengan ratusan tamu, tumpeng biasanya menjadi simbol dalam acara inti, sementara tamu makan dari prasmanan atau kotak. Polanya kami bahas di [tumpeng syukuran kantor](/panduan/tumpeng-syukuran-kantor). Bila memilih nasi box, aturan agar tetap enak saat dibuka ada di [nasi box rapat](/panduan/nasi-box-rapat), dan cara menghitung porsi prasmanan ada di [menghitung porsi prasmanan](/panduan/menghitung-porsi-prasmanan).
+Untuk acara dengan ratusan tamu, tumpeng biasanya menjadi simbol dalam acara inti, sementara tamu makan dari prasmanan atau kotak. Polanya kami bahas di [tumpeng syukuran kantor](/panduan/tumpeng-syukuran-kantor). Bila memilih nasi box, aturan agar tetap enak saat dibuka ada di [nasi box rapat](/panduan/nasi-box-rapat), dan cara menghitung porsi prasmanan ada di [menghitung porsi prasmanan](/panduan/menghitung-porsi-prasmanan). Hidangan khas untuk syukuran rumah baru, 4 bulanan, 7 bulanan, dan khitanan kami rangkum di [menu catering syukuran](/panduan/menu-catering-syukuran).
 
 ## Berapa ukuran tampah tumpeng?
 

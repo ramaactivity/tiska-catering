@@ -74,7 +74,7 @@ Untuk syukuran kecil, konfirmasi pesanan paling lambat H-3. Bila tumpeng dipaduk
 - Format hidangan untuk seluruh karyawan
 - Jam acara inti dan alamat lengkap, termasuk akses gedung
 
-Untuk acara syukuran yang lebih besar, misalnya peresmian dengan tamu dari luar, kebutuhan dokumen vendor dan alur pengadaan dibahas di [syarat catering perusahaan](/panduan/syarat-catering-perusahaan). Pilihan hidangan untuk acara kantor lainnya dapat dilihat di halaman [katering korporat](/layanan/katering-korporat).`,
+Untuk acara syukuran yang lebih besar, misalnya peresmian dengan tamu dari luar, kebutuhan dokumen vendor dan alur pengadaan dibahas di [syarat catering perusahaan](/panduan/syarat-catering-perusahaan). Pilihan hidangan untuk acara kantor lainnya dapat dilihat di halaman [katering korporat](/layanan/katering-korporat), sedangkan menu untuk syukuran keluarga di rumah ada di [menu catering syukuran](/panduan/menu-catering-syukuran).`,
   faq: [
     {
       q: "Apa beda tumpeng nasi kuning dan nasi putih?",

@@ -148,6 +148,10 @@ Juga diperbaiki:
 5. ~~Snack box~~ — ✅ 15 Des: /panduan/snack-box-rapat dapat subjudul "snack berat untuk rapat" (pricelist 03) dan "tulisan snack box yang benar" (KBBI: kudapan), judul baru, `diperbarui` 15 Des.
 6. **16 Des: minta indeks GSC** untuk istilah-katering, tumpeng-untuk-berapa-orang + 4 artikel Ramadan yang dipercepat (buka-puasa-bersama-kantor, hampers-lebaran-perusahaan, buka-puasa-anak-yatim-perusahaan, halal-bihalal-kantor) + snack-box-rapat kalau jatah cukup — jatah 15 Des habis di permintaan ke-12. IndexNow sudah dikirim.
 7. Cek ulang posisi kelompok A & B sekitar **29 Des** (Chrome, ≤ 30 pencarian).
+8. ~~Menu catering syukuran~~ — ✅ tayang 15 Des (/panduan/menu-catering-syukuran). Autocomplete ±20 frasa (syukuran rumah, 4/7 bulanan, khitan, menu prasmanan syukuran); halaman 1 "menu catering syukuran" = Dapur Bu Sastro, Kompasiana, Cookpad, Pinterest, Lemon8, Instagram (lemah). Tradisi dicek ke HaiBunda/detik/jurnal (ngapati 120 hari + ketupat; mitoni = pitu, rujak 7 buah). Sampul: tumpeng + tampah urap dari Drive "Pengajian-3 Mar 2023-Telaga Kahuripan" (P1030702).
+9. **Coffee break artinya / jam berapa** — 12 frasa autocomplete; halaman 1 = Telkom University, Instagram ×3, Facebook ×2, Jobstreet (lemah). Tindakan: subjudul baru di /panduan/menu-coffee-break-rapat (artikel ini juga belum terindeks).
+10. **Nasi box tahan berapa lama / isinya apa saja / ukuran berapa** — halaman 1 = 3 artikel vendor (foodspot, royaltumpeng, cateringmami), Instagram, Facebook, Quora (sedang). Tindakan: subjudul baru di /panduan/nasi-box-rapat (fakta: baik dikonsumsi 4 jam sejak diterima, menu tidak rawan basi, kemasan food grade — S&K box).
+11. High tea (3 frasa) — belum ada fakta di pricelist; tunggu Rama.
 
 ## 8. Butuh keputusan / tindakan Rama
 

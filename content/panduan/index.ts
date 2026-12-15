@@ -34,6 +34,7 @@ import rabKonsumsiRapat from "./rab-konsumsi-rapat.ts";
 import hampersImlekPerusahaan from "./hampers-imlek-perusahaan.ts";
 import istilahKatering from "./istilah-katering.ts";
 import tumpengUntukBerapaOrang from "./tumpeng-untuk-berapa-orang.ts";
+import menuCateringSyukuran from "./menu-catering-syukuran.ts";
 
 // Registri panduan. Tambah artikel baru di sini; tayang otomatis saat tanggal `terbit` (WIB) tiba.
 // Jadwal & rencana topik: docs/09-artikel-seo-geo.md.
@@ -73,4 +74,5 @@ export const semuaPanduan: Panduan[] = [
   hampersImlekPerusahaan,
   istilahKatering,
   tumpengUntukBerapaOrang,
+  menuCateringSyukuran,
 ];
