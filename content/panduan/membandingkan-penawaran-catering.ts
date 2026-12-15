@@ -2,7 +2,7 @@ import type { Panduan } from "../../lib/panduan/types.ts";
 
 const artikel: Panduan = {
   slug: "membandingkan-penawaran-catering",
-  judul: "Cara Membandingkan Penawaran Catering: Membaca Harga per Pax",
+  judul: "Cara Membandingkan Penawaran Catering dan Arti Harga per Pax",
   ringkasan:
     "Cara membandingkan penawaran catering dari beberapa vendor: komponen di balik harga per pax, biaya di luar menu, dan cara menyamakan dasar hitungannya.",
   jawaban:
@@ -10,10 +10,17 @@ const artikel: Panduan = {
   kategori: "Korporat",
   keyword: "membandingkan penawaran catering",
   terbit: "2026-12-04",
+  diperbarui: "2026-12-15",
   sampul: "/panduan/membandingkan-penawaran-catering.jpg",
   sampulAlt: "Deretan chafing dish di meja prasmanan acara kantor",
   terkait: ["/layanan/katering-korporat", "/area/depok-bekasi"],
   isi: `Setelah brief dikirim ke beberapa vendor, penawaran mulai berdatangan, dan biasanya tidak ada dua penawaran yang disusun dengan cara yang sama. Satu vendor mencantumkan angka per pax yang tampak rendah tetapi menagih peralatan terpisah. Vendor lain memasukkan hampir semuanya dalam satu angka. Bagi tim procurement atau panitia acara, membandingkan penawaran catering secara adil berarti membaca apa yang ada di balik angka itu. Panduan ini membantu Anda melakukannya, dan melengkapi tulisan kami tentang [membaca biaya katering](/kabar/membaca-biaya-katering).
+
+## Apa arti pax dan harga per pax?
+
+Pax adalah satuan jumlah orang yang dipakai di dunia katering, hotel, dan perjalanan. Satu pax berarti satu orang tamu, sehingga harga per pax adalah harga hidangan untuk satu orang, dan penawaran 300 pax berarti hidangan untuk 300 orang.
+
+Yang sering keliru: pax dihitung dari jumlah tamu yang makan, bukan jumlah undangan. Undangan pernikahan biasanya ditujukan untuk pasangan atau keluarga, sementara acara kantor dihitung per peserta ditambah pembicara, panitia, dan petugas. Cara mengubah jumlah undangan menjadi jumlah porsi ada di [menghitung porsi prasmanan](/panduan/menghitung-porsi-prasmanan).
 
 ## Mengapa harga per pax sulit dibandingkan langsung?
 
@@ -93,6 +100,10 @@ Bila hasil test food sudah ada, sertakan catatan singkat dari peserta yang ikut 
     {
       q: "Mengapa dua penawaran dengan harga per pax sama bisa berbeda totalnya?",
       a: "Karena isi menu, service charge, pengiriman, peralatan, dan pajak bisa sudah termasuk atau ditagih terpisah. Bandingkan total akhirnya, bukan angka per pax saja.",
+    },
+    {
+      q: "Apa arti per pax dalam katering?",
+      a: "Pax berarti satu orang tamu. Harga per pax adalah harga hidangan untuk satu orang, dan jumlah pax dihitung dari tamu yang makan, bukan jumlah undangan.",
     },
   ],
 };

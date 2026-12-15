@@ -2,7 +2,7 @@ import type { Panduan } from "../../lib/panduan/types.ts";
 
 const artikel: Panduan = {
   slug: "pajak-catering-perusahaan",
-  judul: "Pajak Catering untuk Perusahaan: PB1, PPN, dan PPh 23",
+  judul: "Pajak Catering Berapa Persen? PB1, PPN, dan PPh 23 Perusahaan",
   ringkasan:
     "Pajak catering untuk perusahaan dalam bahasa sederhana: mengapa katering tidak dikenai PPN, apa itu PB1 atau PBJT, potongan PPh 23, dan dokumen yang dibutuhkan.",
   jawaban:
@@ -10,6 +10,7 @@ const artikel: Panduan = {
   kategori: "Korporat",
   keyword: "pajak catering perusahaan",
   terbit: "2026-12-04",
+  diperbarui: "2026-12-15",
   sampul: "/panduan/pajak-catering-perusahaan.jpg",
   sampulAlt: "Meja prasmanan kantor dengan rangkaian bunga dan taplak motif batik",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-pusat"],
@@ -44,7 +45,18 @@ Umumnya ya, bila klien adalah pemotong pajak, misalnya perseroan terbatas, badan
 | Pemotong | Klien yang membayar | Klien menyetor dan melaporkan potongannya |
 | Bukti | Bukti potong untuk vendor | Vendor memakainya sebagai kredit pajak |
 
-Bila vendor katering adalah orang pribadi, bukan badan usaha, perlakuannya berbeda dan umumnya masuk ke ranah PPh Pasal 21. Bagaimana PB1 diperlakukan dalam dasar pemotongan PPh 23 juga sebaiknya dikonfirmasi dengan tim pajak Anda, karena praktiknya bisa berbeda antar-perusahaan.
+Bagaimana PB1 diperlakukan dalam dasar pemotongan PPh 23 sebaiknya dikonfirmasi dengan tim pajak Anda, karena praktiknya bisa berbeda antar-perusahaan.
+
+## Katering orang pribadi kena PPh 21 atau PPh 23?
+
+PPh 23 berlaku bila vendor katering berbentuk badan, misalnya PT atau CV. Bila penyedia katering adalah orang pribadi, misalnya usaha rumahan yang belum berbadan usaha, pemotongannya memakai PPh Pasal 21 untuk bukan pegawai. Menurut PMK Nomor 168 Tahun 2023, dasar penghitungan untuk jasa katering oleh orang pribadi adalah seluruh jumlah yang dibayarkan, seperti diulas [DDTC News](https://news.ddtc.co.id/berita/nasional/1799742/pmk-168-bedakan-pph-21-bukan-pegawai-jasa-katering-dan-selain-katering).
+
+| Bentuk vendor | Jenis potongan | Dasar aturan |
+|---|---|---|
+| Badan usaha, misalnya PT atau CV | PPh Pasal 23 | PMK 141/PMK.03/2015 |
+| Orang pribadi | PPh Pasal 21 bukan pegawai | PMK 168 Tahun 2023 |
+
+Karena itu, cek bentuk usaha vendor sebelum membayar, misalnya dari nama yang tercantum pada NPWP dan invoice.
 
 ## Bagaimana contoh alurnya dalam satu transaksi?
 
@@ -95,6 +107,14 @@ Penjelasan dalam panduan ini merujuk pada ulasan pajak katering dari [DDTC News]
     {
       q: "Siapa yang menerbitkan bukti potong PPh 23 catering?",
       a: "Klien yang membayar dan memotong pajak, misalnya perusahaan atau bendahara instansi. Bukti potong diberikan kepada vendor katering.",
+    },
+    {
+      q: "Jasa katering orang pribadi kena PPh 21 atau 23?",
+      a: "PPh 21 bukan pegawai, dengan dasar seluruh jumlah pembayaran menurut PMK 168 Tahun 2023. PPh 23 sebesar 2% berlaku bila vendor katering berbentuk badan usaha.",
+    },
+    {
+      q: "Konsumsi rapat dari katering kena pajak apa?",
+      a: "Tagihannya memuat PB1 atau PBJT dari pemerintah daerah, bukan PPN. Bila vendornya badan usaha, pembayarannya dipotong PPh 23 oleh perusahaan pemesan.",
     },
   ],
 };

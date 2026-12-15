@@ -2,7 +2,7 @@ import type { Panduan } from "../../lib/panduan/types.ts";
 
 const artikel: Panduan = {
   slug: "beda-prasmanan-dan-gubukan",
-  judul: "Beda Prasmanan dan Gubukan, dan Kapan Memilih Set Menu",
+  judul: "Beda Prasmanan dan Gubukan (Food Stall), dan Kapan Memilih Set Menu",
   ringkasan:
     "Perbedaan prasmanan, gubukan atau foodstall, dan set menu: cocok untuk acara apa, kelebihan masing-masing, dan cara memadukannya agar antrean tidak menumpuk.",
   jawaban:
@@ -10,16 +10,17 @@ const artikel: Panduan = {
   kategori: "Perencanaan",
   keyword: "beda prasmanan dan gubukan",
   terbit: "2026-12-04",
+  diperbarui: "2026-12-15",
   sampul: "/panduan/beda-prasmanan-dan-gubukan.jpg",
   sampulAlt: "Gubukan Mie Vietnam dengan mangkuk-mangkuk siap saji dan kartu nama hidangan",
   terkait: ["/layanan/katering-pernikahan", "/layanan/acara-privat"],
   isi: `Saat menyusun konsep jamuan, istilah prasmanan, gubukan, dan set menu sering dipakai bergantian, padahal ketiganya membentuk suasana acara yang sangat berbeda. Pilihan format menentukan berapa luas ruang yang dibutuhkan, berapa lama tamu mengantre, dan seberapa banyak tamu saling berbaur. Panduan ini membandingkan ketiganya, lalu membahas cara memadukannya untuk [pernikahan](/layanan/katering-pernikahan) maupun [acara privat](/layanan/acara-privat).
 
-## Apa itu prasmanan, gubukan, dan set menu?
+## Apa itu prasmanan, gubukan atau food stall, dan set menu?
 
 **Prasmanan** atau buffet menyajikan hidangan utama dalam satu meja panjang. Tamu mengambil sendiri nasi, lauk, sayur, dan pelengkap, lalu makan di tempat duduk atau sambil berdiri.
 
-**Gubukan** adalah stall atau foodstall yang berdiri terpisah dan masing-masing menyajikan satu jenis hidangan, misalnya sate, bakso, atau dimsum. Banyak gubukan disajikan dengan live cooking, sehingga hidangan dimasak atau diselesaikan di depan tamu.
+**Gubukan**, disebut juga food stall atau stall makanan, adalah meja saji kecil yang berdiri terpisah dan masing-masing menyajikan satu jenis hidangan, misalnya sate, bakso, atau dimsum. Banyak gubukan disajikan dengan live cooking, sehingga hidangan dimasak atau diselesaikan di depan tamu.
 
 **Set menu** atau sajian per meja menghadirkan hidangan langsung ke meja tamu oleh pramusaji, biasanya dalam beberapa tahap. Tamu tidak perlu berdiri untuk mengambil makanan.
 
@@ -91,6 +92,10 @@ Sebelum menentukan format akhir, cicipi hidangan dari setiap format lewat [test 
     {
       q: "Live cooking apa saja yang bisa dihadirkan?",
       a: "Tiska kerap menghadirkan egg station, grill, BBQ, dan steak, selain stall hidangan Nusantara dan Asian. Sampaikan konsep dan denah venue agar pilihan stall disesuaikan.",
+    },
+    {
+      q: "Apa itu food stall dalam katering?",
+      a: "Food stall atau stall makanan adalah sebutan lain untuk gubukan: meja saji terpisah yang menyajikan satu jenis hidangan, sering dengan live cooking, sebagai pelengkap prasmanan.",
     },
   ],
 };

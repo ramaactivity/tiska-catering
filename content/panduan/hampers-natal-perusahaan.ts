@@ -2,14 +2,15 @@ import type { Panduan } from "../../lib/panduan/types.ts";
 
 const artikel: Panduan = {
   slug: "hampers-natal-perusahaan",
-  judul: "Hampers Natal dan Tahun Baru Perusahaan: Isi, Jadwal, dan Pengiriman",
+  judul: "Hampers Natal Perusahaan: Kapan Diberikan, Isi, dan Pengiriman",
   ringkasan:
     "Panduan hampers Natal dan Tahun Baru untuk klien, mitra, dan karyawan: memilih isi, kue kering atau hidangan siap santap, jadwal pesan, dan pengiriman.",
   jawaban:
-    "Hampers Natal dan Tahun Baru perusahaan sebaiknya dipesan pada awal Desember dan dikirim sebelum kantor penerima libur akhir tahun. Kue kering dalam toples dan kue lapis paling aman untuk banyak alamat, sedangkan hidangan siap santap seperti ayam kodok, lasagna, atau salmon en croute cocok untuk penerima utama yang akan merayakan bersama keluarga.",
+    "Hampers Natal dan Tahun Baru perusahaan sebaiknya dipesan pada awal Desember dan tiba satu sampai dua minggu sebelum 25 Desember, sebelum kantor penerima libur akhir tahun. Kue kering dalam toples dan kue lapis paling aman untuk banyak alamat, sedangkan hidangan siap santap seperti ayam kodok, lasagna, atau salmon en croute cocok untuk penerima utama yang akan merayakan bersama keluarga.",
   kategori: "Tumpeng & Hampers",
   keyword: "hampers natal perusahaan",
   terbit: "2026-12-04",
+  diperbarui: "2026-12-15",
   sampul: "/panduan/hampers-natal-perusahaan.jpg",
   sampulAlt: "Pie buah dan pastel tertata rapi dalam kemasan mika",
   terkait: ["/layanan/tumpeng-dan-hampers", "/area/jakarta"],
@@ -49,6 +50,16 @@ Pilihan biasanya ditentukan oleh logistik:
 - **Hidangan siap santap** cocok bila penerima jumlahnya terbatas, alamatnya jelas, dan pengiriman bisa diatur tepat sebelum hari perayaan. Hidangan seperti ini sebaiknya diterima di hari yang sama dengan jadwal kirim, lalu segera disimpan atau disajikan.
 
 Banyak perusahaan memadukan keduanya: kue kering untuk seluruh relasi, dan hidangan istimewa hanya untuk beberapa penerima utama.
+
+## Kapan hampers Natal diberikan?
+
+Hampers Natal paling tepat tiba satu sampai dua minggu sebelum 25 Desember. Pada rentang ini penerima masih berada di kantor, bingkisan sempat dinikmati menjelang perayaan, dan ucapan terima kasih Anda tidak tenggelam di antara kiriman lain. Hampers yang baru tiba setelah Natal tetap diterima dengan baik bila kartunya berisi ucapan tahun baru.
+
+| Waktu tiba | Cocok untuk | Catatan |
+|---|---|---|
+| Minggu kedua Desember | Klien dan mitra di kantor | Sebelum kantor mulai sepi |
+| Menjelang 24 Desember | Penerima utama di rumah | Hidangan siap santap untuk malam Natal |
+| Akhir Desember sampai awal Januari | Relasi yang tidak merayakan Natal | Kartu berisi ucapan tahun baru |
 
 ## Kapan sebaiknya memesan hampers Natal?
 
@@ -90,6 +101,10 @@ Bila perusahaan Anda juga mengadakan perayaan Natal untuk karyawan, persiapannya
     {
       q: "Kapan hampers akhir tahun sebaiknya dikirim?",
       a: "Sebelum kantor penerima libur akhir tahun. Untuk penerima yang merayakan Natal, kirim sebelum 25 Desember, dan hidangan siap santap lebih tepat dikirim ke rumah.",
+    },
+    {
+      q: "Kapan hampers Natal sebaiknya diberikan?",
+      a: "Idealnya tiba satu sampai dua minggu sebelum 25 Desember, saat penerima masih di kantor. Untuk penerima utama, hidangan siap santap dikirim ke rumah menjelang malam Natal.",
     },
   ],
 };

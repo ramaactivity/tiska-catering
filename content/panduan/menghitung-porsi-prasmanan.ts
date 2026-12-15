@@ -2,7 +2,7 @@ import type { Panduan } from "../../lib/panduan/types.ts";
 
 const artikel: Panduan = {
   slug: "menghitung-porsi-prasmanan",
-  judul: "Cara Menghitung Porsi Prasmanan untuk 100 sampai 1.000 Tamu",
+  judul: "Catering 100 Orang Berapa Porsi? Cara Menghitung Porsi Prasmanan",
   ringkasan:
     "Langkah menghitung porsi prasmanan dari jumlah undangan, cara memperkirakan tamu yang hadir, cadangan porsi, dan berapa meja prasmanan yang dibutuhkan.",
   jawaban:
@@ -10,6 +10,7 @@ const artikel: Panduan = {
   kategori: "Perencanaan",
   keyword: "menghitung porsi prasmanan",
   terbit: "2026-12-04",
+  diperbarui: "2026-12-15",
   sampul: "layanan.5",
   sampulAlt: "Meja prasmanan dengan hidangan tertata rapi",
   terkait: ["/layanan/katering-pernikahan", "/layanan/katering-korporat"],
@@ -20,6 +21,19 @@ const artikel: Panduan = {
 Satu undangan jarang berarti satu orang. Undangan pernikahan biasanya ditujukan untuk pasangan atau keluarga, sementara sebagian undangan tidak hadir sama sekali. Di acara kantor polanya lain: daftar peserta sudah tetap, tetapi sering ada tamu tambahan, pembicara, panitia, dan petugas yang juga makan.
 
 Karena itu, langkah pertama selalu memperkirakan jumlah orang yang benar-benar hadir. Porsi dihitung dari angka itu, bukan dari jumlah kartu undangan yang dicetak.
+
+## Catering 100 pax untuk berapa orang?
+
+Satu pax adalah porsi untuk satu orang, jadi catering 100 pax disiapkan untuk 100 orang yang makan. Masalahnya, angka yang dipegang panitia sering berupa jumlah undangan atau jumlah peserta terdaftar, bukan jumlah orang yang makan. Contoh berikut memakai rata-rata 2 orang per undangan pernikahan dan kehadiran 80%, angka yang perlu Anda sesuaikan sendiri:
+
+| Yang Anda pegang | Cara hitung | Perkiraan porsi |
+|---|---|---|
+| 100 peserta rapat kantor | Peserta ditambah pembicara dan panitia | Sekitar 110 pax |
+| 100 undangan pernikahan | 100 × 2 orang × 80% | Sekitar 160 pax |
+| 300 undangan pernikahan | 300 × 2 orang × 80% | Sekitar 480 pax |
+| 500 undangan pernikahan | 500 × 2 orang × 80% | Sekitar 800 pax |
+
+Angka di kolom terakhir belum termasuk cadangan, yang dibahas di bawah. Pesanan di Tiska dimulai dari 25 pax, atau 20 pax untuk acara intim.
 
 ## Bagaimana memperkirakan jumlah tamu yang hadir?
 
@@ -93,6 +107,10 @@ Sebelum angka porsi dikunci, pastikan rasa hidangannya sudah sesuai lewat [test 
     {
       q: "Berapa lama prasmanan disajikan?",
       a: "Standar layanan Tiska enam jam: satu jam persiapan, empat jam penyajian, dan satu jam penutupan. Hidangan aman dikonsumsi hingga empat jam sejak disajikan.",
+    },
+    {
+      q: "Catering 100 pax untuk berapa orang?",
+      a: "Untuk 100 orang yang makan. Satu pax berarti satu porsi untuk satu orang, sehingga jumlah pax dihitung dari tamu yang hadir, bukan dari jumlah undangan.",
     },
   ],
 };
