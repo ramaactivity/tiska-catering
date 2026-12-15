@@ -2,14 +2,15 @@ import type { Panduan } from "../../lib/panduan/types.ts";
 
 const artikel: Panduan = {
   slug: "nasi-box-rapat",
-  judul: "Nasi Box Rapat: Aturan Praktis agar Tetap Enak Saat Dibuka",
+  judul: "Nasi Box Rapat: Isi, Ukuran, Tahan Berapa Lama, dan Jam Kirim",
   ringkasan:
-    "Cara memesan nasi box rapat yang tetap enak saat dibuka: isi kotak yang mudah dimakan di meja rapat, jam kirim, cara membagikan, dan batas perubahan jumlah.",
+    "Nasi box rapat: isinya apa saja, ukuran kotak, nasi box tahan berapa lama, jam kirim yang pas, cara membagikan, dan batas perubahan jumlah pesanan.",
   jawaban:
-    "Nasi box rapat yang baik berisi hidangan yang tetap enak setelah satu sampai dua jam, mudah dimakan di meja tanpa pisau, dan tidak berkuah. Pisahkan sambal dan kerupuk, minta kotak berlabel untuk peserta dengan kebutuhan khusus, lalu jadwalkan pengiriman sekitar satu jam sebelum jam makan agar kotak tidak terlalu lama menunggu.",
+    "Nasi box rapat yang baik berisi nasi, lauk utama, lauk pendamping, tumisan sayur, sambal, dan kerupuk yang tetap enak setelah satu sampai dua jam dan mudah dimakan tanpa pisau. Nasi box baik dimakan dalam empat jam sejak diterima, jadi jadwalkan pengiriman sekitar satu jam sebelum jam makan. Pisahkan sambal dan kerupuk, dan minta kotak berlabel untuk peserta dengan kebutuhan khusus.",
   kategori: "Korporat",
   keyword: "nasi box rapat",
   terbit: "2026-12-04",
+  diperbarui: "2026-12-15",
   sampul: "/panduan/nasi-box-rapat.jpg",
   sampulAlt: "Nasi box berisi nasi daun pisang, sate daging, udang bakar madu, dan tumis buncis",
   terkait: ["/layanan/katering-korporat", "/layanan/tumpeng-dan-hampers"],
@@ -28,6 +29,24 @@ Peserta rapat makan di meja kerja atau meja rapat, sering sambil membuka laptop 
 
 Hidangan seperti sate, empal, atau ayam bakar justru cocok untuk kotak karena tetap terasa enak meski tidak lagi panas. Gorengan tepung renyah boleh disertakan, tetapi perlu dikemas tanpa uap panas yang terperangkap agar tidak melempem.
 
+## Nasi box isinya apa saja?
+
+Nasi box berisi satu porsi makan lengkap: nasi, satu lauk utama, satu atau dua lauk pendamping, tumisan sayur, kerupuk, dan air mineral. Paket yang lebih lengkap menambahkan sambal, buah, dan hidangan penutup. Paket nasi box Tiska tersusun seperti ini:
+
+| Paket | Isi kotak | Contoh menu |
+|---|---|---|
+| Basic | Nasi, lauk utama, lauk pendamping, tumisan, kerupuk, air mineral | Nasi ayam bakar madu dengan telur balado dan tumisan sayur |
+| Preferred | Isi Basic ditambah sambal dan buah | Nasi ayam goreng kalasan dengan sambal goreng tahu dan urap |
+| Premium | Nasi, lauk utama, dua lauk pendamping, tumisan, sambal, buah, puding, air mineral | Nasi berkat dengan ayam gongso, telur balado, dan sambal goreng kentang |
+
+Semua paket box di Tiska memiliki minimal pesanan 25 kotak. Untuk dibawa pulang atau dikirim sebagai bingkisan, tersedia kemasan tambahan berupa tas serut, sleeve, dan kartu.
+
+## Nasi box ukuran berapa?
+
+Kotak nasi yang kami pakai berukuran sekitar 20 × 20 × 8 cm untuk box standar dan 30 × 20 × 8 cm untuk box premium yang isinya lebih banyak. Di pasaran, ukuran kotak nasi yang umum mulai dari 18 × 18 cm. Ukuran menentukan berapa lauk yang muat tanpa saling menindih: kotak yang terlalu kecil membuat sambal dan sayur bercampur dengan nasi sebelum dibuka. Kotak Tiska dilapisi bahan food grade dan dilengkapi tatakan untuk nasi dan lauk.
+
+Bila nasi box dibagikan di meja rapat yang sempit, kotak persegi lebih mudah ditata dan ditumpuk. Kotak memanjang yang lebih besar terasa lebih istimewa untuk tamu atau direksi.
+
 ## Nasi box, lunch box, atau prasmanan?
 
 Ketiga format ini sama-sama umum untuk rapat, tetapi cocok untuk situasi berbeda.
@@ -37,6 +56,17 @@ Ketiga format ini sama-sama umum untuk rapat, tetapi cocok untuk situasi berbeda
 - **Prasmanan** lebih cocok bila ada jeda makan yang jelas dan ruang terpisah untuk meja hidangan. Format ini memberi pilihan lebih luas, tetapi membutuhkan waktu dan ruang lebih banyak.
 
 Untuk rapat yang juga memiliki sesi pagi dan sore, nasi box biasanya dipadukan dengan snack box untuk jeda kopi. Susunan kudapan dan jamnya kami bahas di [menu coffee break rapat](/panduan/menu-coffee-break-rapat).
+
+## Nasi box tahan berapa lama?
+
+Nasi box baik dimakan dalam waktu empat jam sejak diterima. Batas ini mengikuti standar Dinas Kesehatan untuk makanan dalam kemasan, dan setiap kotak Tiska diberi label agar panitia tahu kapan batasnya. Menu nasi box standar kami dipilih dari hidangan yang tidak mudah basi, dan kemasannya dilapisi bahan food grade.
+
+Setelah empat jam, makanan matang yang dibiarkan di suhu ruang makin berisiko basi, terutama lauk bersantan dan berkuah. Beberapa kebiasaan yang membantu:
+
+- **Simpan kotak di ruangan sejuk**, bukan di mobil atau dekat jendela yang terkena matahari.
+- **Jangan menumpuk kotak yang masih hangat** terlalu tinggi, agar uap panas tidak terperangkap.
+- **Untuk acara sampai malam**, pesan pengiriman kedua daripada menyimpan kotak dari siang.
+- **Kotak yang dibawa pulang** sebaiknya dimakan pada hari yang sama.
 
 ## Jam berapa nasi box sebaiknya tiba?
 
@@ -57,7 +87,7 @@ Tiska memiliki kategori menu vegetarian yang sepenuhnya nabati. Catat jumlah dan
 
 ## Berapa minimum pesanan dan kapan jumlahnya bisa diubah?
 
-Di Tiska, pesanan dalam bentuk box minimal 25 box dan dikenakan pajak PB1 sebesar 10%. Jumlah peserta rapat sering berubah di hari-hari terakhir karena undangan yang batal hadir atau tamu tambahan. Perubahan jumlah nasi box dapat dilakukan paling lambat H-2 pada jam kantor, jadi kirimkan angka akhir setelah konfirmasi kehadiran peserta terkumpul.
+Di Tiska, pesanan dalam bentuk box minimal 25 box, dan harganya sudah termasuk PB1 10 persen. Jumlah peserta rapat sering berubah di hari-hari terakhir karena undangan yang batal hadir atau tamu tambahan. Perubahan jumlah nasi box dapat dilakukan paling lambat H-2 pada jam kantor, jadi kirimkan angka akhir setelah konfirmasi kehadiran peserta terkumpul.
 
 Sebagai cadangan, banyak panitia menambah beberapa kotak di luar daftar hadir untuk tamu yang datang tanpa konfirmasi. Untuk acara besar dengan prasmanan, cara menghitung cadangan porsinya berbeda dan kami jelaskan di [cara menghitung porsi prasmanan](/panduan/menghitung-porsi-prasmanan).
 
@@ -76,8 +106,20 @@ Untuk rapat mingguan atau pelatihan berseri, pesan menu yang berganti setiap per
 Selain untuk rapat, kotak praktis seperti ini juga dipakai untuk bingkisan dan [tumpeng syukuran kantor](/panduan/tumpeng-syukuran-kantor), sebagai hidangan bagi karyawan yang tidak kebagian tumpeng. Pilihannya dapat dilihat di halaman [tumpeng, hampers, dan box](/layanan/tumpeng-dan-hampers).`,
   faq: [
     {
+      q: "Nasi box tahan berapa lama?",
+      a: "Nasi box baik dimakan dalam empat jam sejak diterima, sesuai standar Dinas Kesehatan untuk makanan dalam kemasan. Simpan kotak di ruangan sejuk dan jangan menyimpannya untuk dimakan malam hari.",
+    },
+    {
+      q: "Nasi box isinya apa saja?",
+      a: "Nasi, satu lauk utama, satu atau dua lauk pendamping, tumisan sayur, kerupuk, dan air mineral. Paket yang lebih lengkap menambahkan sambal, buah, dan puding.",
+    },
+    {
+      q: "Nasi box ukuran berapa?",
+      a: "Kotak nasi Tiska berukuran sekitar 20 × 20 × 8 cm untuk box standar dan 30 × 20 × 8 cm untuk box premium. Ukuran kotak nasi di pasaran umumnya mulai dari 18 × 18 cm.",
+    },
+    {
       q: "Berapa minimum pesanan nasi box rapat di Tiska?",
-      a: "Pesanan dalam bentuk box minimal 25 box dan dikenakan pajak PB1 sebesar 10%. Perubahan jumlah dapat dilakukan paling lambat H-2 pada jam kantor.",
+      a: "Pesanan dalam bentuk box minimal 25 box, dan harganya sudah termasuk PB1 10 persen. Perubahan jumlah dapat dilakukan paling lambat H-2 pada jam kantor.",
     },
     {
       q: "Jam berapa nasi box rapat sebaiknya dikirim?",
