@@ -28,7 +28,7 @@ Rundown di bawah adalah pola yang paling umum. Jam magrib bergeser beberapa meni
 | ±15 menit setelah azan | Salat magrib berjamaah | Hidangan utama dibuka |
 | Setelah salat | Makan utama dan ramah tamah | Prasmanan atau nasi box |
 
-Pastikan acara selesai dengan jeda yang cukup sebelum isya, karena banyak karyawan ingin salat tarawih di masjid dekat rumah atau di kantor.
+Pastikan acara selesai dengan jeda yang cukup sebelum isya, karena banyak karyawan ingin salat tarawih di masjid dekat rumah atau di kantor. Contoh teks MC, sambutan pimpinan, dan undangan bukber ada di panduan Tetra Photobooth tentang [bukber perusahaan](https://tetraphoto.com/artikel/bukber-perusahaan-jakarta).
 
 Bila bukber dirangkai dengan santunan anak yatim atau warga sekitar, hitung tamu undangan tersebut sebagai peserta makan. Siapkan juga bingkisan atau nasi box untuk dibawa pulang, karena sebagian tamu undangan datang bersama keluarga atau pendamping yang tidak tercatat di daftar.
 

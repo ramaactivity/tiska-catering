@@ -87,7 +87,7 @@ Rundown keluarga biasanya lebih santai dibanding acara kantor. Berikut contoh un
 | 12.00 | Makan siang prasmanan dan foto per cabang keluarga |
 | 13.30 | Acara keluarga, misalnya arisan, lalu penutupan |
 
-Buka prasmanan setelah sungkeman selesai, agar tamu tidak bersalaman sambil memegang piring. Hidangan prasmanan sebaiknya tersaji paling lama sekitar 4 jam agar tetap aman disantap, jadi rundown yang terlalu panjang perlu dipecah. Rundown versi kantor dan tata cara bersalaman untuk peserta yang banyak ada di [halal bihalal kantor](/panduan/halal-bihalal-kantor).
+Buka prasmanan setelah sungkeman selesai, agar tamu tidak bersalaman sambil memegang piring. Hidangan prasmanan sebaiknya tersaji paling lama sekitar 4 jam agar tetap aman disantap, jadi rundown yang terlalu panjang perlu dipecah. Rundown versi kantor dan tata cara bersalaman untuk peserta yang banyak ada di [halal bihalal kantor](/panduan/halal-bihalal-kantor). Teks MC dan ikrar untuk acara keluarga ada di panduan Tetra Photobooth tentang [susunan acara halal bihalal keluarga besar](https://tetraphoto.com/artikel/halal-bihalal-keluarga-besar).
 
 ## Kapan sebaiknya memesan catering halal bihalal keluarga?
 

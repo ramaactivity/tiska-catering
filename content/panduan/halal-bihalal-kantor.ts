@@ -59,6 +59,8 @@ Rundown halal bihalal umumnya berlangsung dua sampai tiga jam:
 
 Sesi bersalaman perlu diperhitungkan saat mengatur jam makan. Sebagian panitia membuka meja hidangan sejak sesi bersalaman dimulai, sehingga karyawan yang sudah bersalaman bisa langsung makan dan antrean tidak menumpuk di akhir.
 
+Contoh kalimat pembuka MC, sambutan direksi, dan ikrar halal bihalal ada di panduan Tetra Photobooth tentang [halal bihalal perusahaan](https://tetraphoto.com/artikel/halal-bihalal-perusahaan-jakarta).
+
 ## Bagaimana bila halal bihalal dirangkai dengan acara lain?
 
 Sebagian perusahaan merangkai halal bihalal dengan agenda lain, seperti santunan, peluncuran program tahunan, atau pengumuman penghargaan karyawan. Rangkaian ini membuat acara lebih panjang, sehingga hidangan perlu dibagi dalam dua tahap: kudapan dan minuman saat tamu datang, lalu makan utama setelah acara inti selesai. Kue kering khas Lebaran, jajanan pasar dalam tampah, dan minuman dingin cocok untuk tahap pertama.

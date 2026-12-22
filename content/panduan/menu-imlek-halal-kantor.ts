@@ -65,7 +65,7 @@ Bedanya prasmanan dan stall, serta cara menggabungkan keduanya, kami jelaskan di
 
 ## Kapan acara Imlek di kantor sebaiknya digelar?
 
-Tahun Baru Imlek berpindah setiap tahun, jatuh antara akhir Januari dan pertengahan Februari. Kantor umumnya merayakannya pada hari kerja terakhir sebelum Imlek, karena banyak karyawan mengambil cuti untuk berkumpul dengan keluarga.
+Tahun Baru Imlek berpindah setiap tahun, jatuh antara akhir Januari dan pertengahan Februari. Kantor umumnya merayakannya pada hari kerja terakhir sebelum Imlek, karena banyak karyawan mengambil cuti untuk berkumpul dengan keluarga. Ide dekorasi, games, dan rundown acaranya dibahas di panduan Tetra Photobooth tentang [acara Imlek di kantor](https://tetraphoto.com/artikel/acara-imlek-di-kantor).
 
 Pada 2027, Tahun Baru Imlek jatuh pada Sabtu, 6 Februari, dan Jumat, 5 Februari ditetapkan sebagai cuti bersama. Artinya, makan siang Imlek di kantor paling lambat digelar Kamis, 4 Februari. Ramadan 2027 diperkirakan dimulai sekitar 8 Februari, hanya dua hari setelah Imlek, dan Cap Go Meh jatuh di tengah bulan puasa. Bila kantor ingin merayakan Cap Go Meh, pertimbangkan acara sore menjelang waktu berbuka, supaya rekan yang berpuasa bisa ikut menikmati hidangannya. Persiapan buka puasa bersama ada di [buka puasa bersama kantor](/panduan/buka-puasa-bersama-kantor).
 
