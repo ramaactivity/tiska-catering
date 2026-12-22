@@ -173,8 +173,11 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
   /layanan/katering-korporat. Rekomendasi: (a), tayang ±10 Jan. **✅ (a) tayang 22 Des.**
 - **Google Business Profile**: posting Ramadan & Imlek (produk hampers + menu iftar) mulai Januari; kotak peta muncul di
   "catering buka puasa jakarta". **⏳ 22 Des: 8 draf siap tempel + foto 1200×900 di `docs/gbp/` (jadwal tiap Senin 4 Jan–1 Mar 2027). #1 hampers Imlek tayang 22 Des; #2–#8 dijadwalkan di GBP (tiap Senin 08.00, 11 Jan–1 Mar), status "Scheduled" sudah dicek.**
-- **Bing Webmaster Tools** masih belum didaftarkan (celah GEO dari riset 15 Des): AI Overview muncul di 15/15 kueri musim ini,
+- **Bing Webmaster Tools** ~~masih belum didaftarkan (celah GEO dari riset 15 Des)~~: AI Overview muncul di 15/15 kueri musim ini,
   dan ChatGPT/Copilot memakai indeks Bing.
+  **✅ Koreksi 22 Des: ternyata sudah terdaftar sejak 15 Jun 2026** (akun catering.tiska via Google). Sitemap dikirim ulang
+  (81 → 91 URL), IndexNow menerima semua kiriman 22 Des. AI Performance 10–20 Des: 46 kutipan Copilot, dari pajak-catering-perusahaan 15,
+  rab-konsumsi-rapat 13, pencatatan-biaya-konsumsi-rapat 8, snack-box-rapat 4, tumpeng-untuk-berapa-orang 4, kontrak-catering-perusahaan 2.
 - **Tautan Tetra ↔ Tiska**: Tetra sudah menerbitkan halal-bihalal-keluarga-besar, acara-bukber, bukber-perusahaan-jakarta,
   halal-bihalal-perusahaan-jakarta, acara-imlek-di-kantor. Saling menautkan artikel pasangan (photobooth ↔ katering untuk acara
   yang sama) wajar bagi pembaca. Dua bisnis yang terkait Rama → keputusan Rama.
