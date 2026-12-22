@@ -207,7 +207,7 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
   menu-catering-harian-kantor; rab-buka-puasa-bersama diberi kalimat Tiska. Service charge belum diubah (S&K ambigu, tunggu Rama).
   **Service charge diputuskan 22 Des** ("ikutin S&K, Bogor termasuk, Jakarta terpisah"): FAQ situs ID/EN, landing, llms.txt, istilah-katering,
   menu-catering-syukuran, rab-konsumsi-rapat, pencatatan-biaya-konsumsi-rapat, membandingkan-penawaran-catering, pajak-catering-perusahaan,
-  rab-buka-puasa-bersama dikoreksi. Kabar "membaca-biaya-katering" (Supabase Storage kabar/posts.json) menunggu izin apply.
+  rab-buka-puasa-bersama dikoreksi. Kabar "membaca-biaya-katering" (Supabase Storage kabar/posts.json) dikoreksi ID+EN atas izin Rama, terverifikasi live.
 
 ## 8. Butuh jawaban Rama
 
