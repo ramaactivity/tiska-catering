@@ -172,7 +172,7 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
   semua halaman area Jakarta — **ini menambah struktur situs, jadi perlu izin Rama**; atau (b) cukup bagian "Ramadan" di
   /layanan/katering-korporat. Rekomendasi: (a), tayang ±10 Jan. **✅ (a) tayang 22 Des.**
 - **Google Business Profile**: posting Ramadan & Imlek (produk hampers + menu iftar) mulai Januari; kotak peta muncul di
-  "catering buka puasa jakarta".
+  "catering buka puasa jakarta". **⏳ 22 Des: 8 draf siap tempel + foto 1200×900 di `docs/gbp/` (jadwal tiap Senin 4 Jan–1 Mar 2027); belum diposting.**
 - **Bing Webmaster Tools** masih belum didaftarkan (celah GEO dari riset 15 Des): AI Overview muncul di 15/15 kueri musim ini,
   dan ChatGPT/Copilot memakai indeks Bing.
 - **Tautan Tetra ↔ Tiska**: Tetra sudah menerbitkan halal-bihalal-keluarga-besar, acara-bukber, bukber-perusahaan-jakarta,
@@ -232,3 +232,7 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
 2. ~~**Takjil box**~~ — artikel tayang 22 Des sebagai snack box berisi takjil (bukti Drive Ramadan 2024); Rama cukup koreksi kalau tidak lagi dijual.
 3. **Halaman musiman `/layanan/catering-buka-puasa`** (§7C): boleh dibuat?
 4. **Tautan dari/ke artikel Tetra** (§7C): boleh?
+- 22 Des: **draf GBP selesai** ("lanjut posting google business profile ramadan dan imlek" Rama): `docs/gbp/2027-imlek-ramadan-lebaran.md`
+  + `docs/gbp/foto/01–08` (foto asli Drive, crop 4:3). Postingan Ramadan/Imlek terlalu dini kalau tayang Desember, jadi dijadwalkan
+  tiap Senin mulai 4 Jan. Foto hampers Lebaran diambil dari Drive 009. HAMPERS/Hampers 17 April 23' (P1060618) karena foto slot
+  menu-hampers situs ternyata hampers Natal.
