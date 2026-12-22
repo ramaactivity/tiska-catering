@@ -12,7 +12,7 @@ const artikel: Panduan = {
   terbit: "2026-12-15",
   sampul: "/panduan/buka-puasa-anak-yatim-perusahaan.jpg",
   sampulAlt: "Bakso tahu dengan sayuran hijau di wadah saji prasmanan",
-  terkait: ["/layanan/katering-korporat", "/area/jakarta"],
+  terkait: ["/layanan/catering-buka-puasa", "/area/jakarta"],
   isi: `Setiap Ramadan, banyak perusahaan menyisihkan satu agenda untuk berbagi, dan buka puasa bersama anak yatim termasuk yang paling sering dipilih. Acara ini bisa digelar di kantor, di aula yayasan, atau dengan mengirim hidangan berbuka ke panti asuhan. Bagi tim CSR, HR, atau panitia Ramadan, tantangannya berbeda dari bukber karyawan: tamu utamanya anak-anak, ada yayasan yang perlu diajak berkoordinasi, dan kegiatan perlu didokumentasikan untuk laporan. Panduan ini membantu menyusunnya, berdasarkan pengalaman Tiska menyiapkan [hidangan acara perusahaan](/layanan/katering-korporat). Ramadan 2027 diperkirakan dimulai sekitar 8 Februari, sehingga perencanaan sebaiknya dimulai pada Januari.
 
 ## Apa yang perlu dibicarakan dengan yayasan lebih dulu?

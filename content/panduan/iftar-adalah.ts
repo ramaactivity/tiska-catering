@@ -12,8 +12,8 @@ const artikel: Panduan = {
   terbit: "2026-12-22",
   sampul: "/panduan/iftar-adalah.jpg",
   sampulAlt: "Deretan mangkuk kaca berisi pisang dan kolang-kaling yang disiapkan sebagai takjil buka puasa bersama",
-  terkait: ["/layanan/katering-korporat", "/area/jakarta"],
-  isi: `Menjelang Ramadan, kata iftar mulai sering muncul di undangan kantor, promosi hotel, dan ucapan di media sosial: *iftar gathering*, *iftar dinner*, *happy iftar*. Di percakapan sehari-hari, orang Indonesia lebih sering menyebutnya buka puasa atau bukber. Panduan ini menjelaskan arti iftar, bedanya dengan takjil, sahur, dan bukber, ejaan takjil yang baku, serta contoh menu iftar untuk acara kantor. Contohnya kami ambil dari [katering korporat](/layanan/katering-korporat) untuk buka puasa bersama yang kami siapkan, termasuk takjil kolang-kaling dan pisang seperti pada foto di atas.
+  terkait: ["/layanan/catering-buka-puasa", "/area/jakarta"],
+  isi: `Menjelang Ramadan, kata iftar mulai sering muncul di undangan kantor, promosi hotel, dan ucapan di media sosial: *iftar gathering*, *iftar dinner*, *happy iftar*. Di percakapan sehari-hari, orang Indonesia lebih sering menyebutnya buka puasa atau bukber. Panduan ini menjelaskan arti iftar, bedanya dengan takjil, sahur, dan bukber, ejaan takjil yang baku, serta contoh menu iftar untuk acara kantor. Contohnya kami ambil dari [catering buka puasa](/layanan/catering-buka-puasa) untuk buka puasa bersama yang kami siapkan, termasuk takjil kolang-kaling dan pisang seperti pada foto di atas.
 
 ## Apa arti iftar?
 

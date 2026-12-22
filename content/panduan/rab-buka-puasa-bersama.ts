@@ -12,8 +12,8 @@ const artikel: Panduan = {
   terbit: "2026-12-22",
   sampul: "/panduan/rab-buka-puasa-bersama.jpg",
   sampulAlt: "Gelas takjil berisi ketan hitam, mutiara merah muda, dan nangka tertata di meja buka puasa bersama",
-  terkait: ["/layanan/katering-korporat", "/area/jakarta"],
-  isi: `RAB buka puasa bersama biasanya disusun panitia di bulan yang sama dengan rencana acara, lalu diajukan ke atasan atau bagian keuangan sebelum Ramadan tiba. Di halaman 1 Google, contoh RAB bukber yang tersedia kebanyakan berupa dokumen lama yang diunggah ulang, tanpa penjelasan cara menghitungnya. Panduan ini membahas susunan RAB bukber dari awal: komponen konsumsi dan non-konsumsi, cara menghitung porsi ketika ada tamu santunan, contoh RAB bukber kantor, pajak di penawaran katering, dan [template RAB buka puasa bersama dalam format Excel](/unduh/template-rab-buka-puasa-bersama-tiska.xlsx) yang bisa diunduh gratis. Contoh-contohnya kami ambil dari [katering korporat](/layanan/katering-korporat) untuk buka puasa bersama yang kami siapkan, antara lain bagi Telkomsat, Indosat, BMW, dan WCS.
+  terkait: ["/layanan/catering-buka-puasa", "/area/jakarta"],
+  isi: `RAB buka puasa bersama biasanya disusun panitia di bulan yang sama dengan rencana acara, lalu diajukan ke atasan atau bagian keuangan sebelum Ramadan tiba. Di halaman 1 Google, contoh RAB bukber yang tersedia kebanyakan berupa dokumen lama yang diunggah ulang, tanpa penjelasan cara menghitungnya. Panduan ini membahas susunan RAB bukber dari awal: komponen konsumsi dan non-konsumsi, cara menghitung porsi ketika ada tamu santunan, contoh RAB bukber kantor, pajak di penawaran katering, dan [template RAB buka puasa bersama dalam format Excel](/unduh/template-rab-buka-puasa-bersama-tiska.xlsx) yang bisa diunduh gratis. Contoh-contohnya kami ambil dari [catering buka puasa](/layanan/catering-buka-puasa) untuk buka puasa bersama yang kami siapkan, antara lain bagi Telkomsat, Indosat, BMW, dan WCS.
 
 ## Apa saja isi RAB buka puasa bersama?
 

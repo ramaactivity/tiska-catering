@@ -170,7 +170,7 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
   Jakbar, Jakpus, Jakut, Bekasi, Tangerang, Depok, Bintaro), dan halaman 1-nya halaman layanan vendor + kotak peta. Dua pilihan:
   (a) halaman musiman `/layanan/catering-buka-puasa` (menu iftar, takjil, bukber kantor, halal bihalal) yang ditautkan dari
   semua halaman area Jakarta — **ini menambah struktur situs, jadi perlu izin Rama**; atau (b) cukup bagian "Ramadan" di
-  /layanan/katering-korporat. Rekomendasi: (a), tayang ±10 Jan.
+  /layanan/katering-korporat. Rekomendasi: (a), tayang ±10 Jan. **✅ (a) tayang 22 Des.**
 - **Google Business Profile**: posting Ramadan & Imlek (produk hampers + menu iftar) mulai Januari; kotak peta muncul di
   "catering buka puasa jakarta".
 - **Bing Webmaster Tools** masih belum didaftarkan (celah GEO dari riset 15 Des): AI Overview muncul di 15/15 kueri musim ini,
@@ -207,6 +207,12 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
   + "sampai kapan" dari pola Drive) · buka-puasa-bersama-kantor (judul diawali "Menu Buka Puasa Bersama Kantor", keyword utuh
   dipertahankan) · hampers-imlek-perusahaan (H2 makna diganti "kue keranjang, bacang, dan mi" + baris bacang/bakpao) ·
   istilah-katering (paragraf takjil & iftar). Sisa riset: bagian C (keputusan Rama).
+- 22 Des: **Halaman `/layanan/catering-buka-puasa` (EN `/en/services/iftar-catering`) tayang** atas izin Rama ("iya bikin halaman
+  layanan catering buka puasa"), opsi (a) §7C. Entri ke-5 di `services` (lib/landing.ts) → otomatis tampil di /layanan, footer,
+  sitemap, hreflang, dan tautan "Layanan" di semua halaman area (termasuk 5 halaman Jakarta). Isi: takjil & menu iftar Western
+  (pricelist 09), prasmanan, stall, takjil box/nasi box (S&K box), anak yatim, alur hari acara, sambungan ke hampers & halal bihalal.
+  Klien bukber 2025 dari Drive: Indosat, Telkomsat, BMW Motorrad Indonesia. Foto: lesehan Indosat Berkah Ramadan 2025 (P1530505).
+  Artikel Ramadan (bukber kantor, RAB bukber, iftar adalah, takjil box, anak yatim) kini menaut ke halaman ini; llms.txt ditambah.
 - **Temuan saat menulis — PB1 tidak konsisten:** `syarat.json` Tiska Ops (harga_buffet, harga_box) menulis "sudah termasuk PB-1 (10%)",
   tetapi PDF pricelist 01 (JKT), 02 (Bogor), dan 04 (box) bertanda "++" / "Harga belum termasuk Service Charge & PB-1" / "akan dikenakan PB-1",
   dan FAQ situs (lib/content.ts) menulis "Seluruh harga dikenakan PB1 10%". Pricelist 09 (iftar), 12 (meeting), 16 (ATF) = nett.

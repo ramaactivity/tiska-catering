@@ -13,8 +13,8 @@ const artikel: Panduan = {
   diperbarui: "2026-12-22",
   sampul: "/panduan/buka-puasa-bersama-kantor.jpg",
   sampulAlt: "Meja lesehan berbantal tertata untuk acara buka puasa bersama",
-  terkait: ["/layanan/katering-korporat", "/area/jakarta-selatan"],
-  isi: `Bagi banyak perusahaan, buka puasa bersama adalah acara paling ditunggu sepanjang Ramadan. Karyawan dari berbagai divisi duduk di satu ruangan, pimpinan menyampaikan terima kasih, dan acara sering dirangkai dengan santunan atau tausiyah. Namun bukber juga acara dengan tenggat paling ketat: semua hidangan harus siap tepat saat azan magrib, tidak semenit lebih lambat. Panduan ini membantu panitia menyiapkan buka puasa bersama kantor, dari rundown sampai menu, berdasarkan pengalaman Tiska melayani [acara perusahaan dan instansi](/layanan/katering-korporat). Beberapa buka puasa bersama yang kami siapkan dalam beberapa tahun terakhir antara lain untuk Telkomsat, Indosat, BMW, dan WCS. Ramadan 2027 diperkirakan dimulai sekitar 8 Februari, sehingga persiapan sebaiknya dimulai sejak Januari.
+  terkait: ["/layanan/catering-buka-puasa", "/area/jakarta-selatan"],
+  isi: `Bagi banyak perusahaan, buka puasa bersama adalah acara paling ditunggu sepanjang Ramadan. Karyawan dari berbagai divisi duduk di satu ruangan, pimpinan menyampaikan terima kasih, dan acara sering dirangkai dengan santunan atau tausiyah. Namun bukber juga acara dengan tenggat paling ketat: semua hidangan harus siap tepat saat azan magrib, tidak semenit lebih lambat. Panduan ini membantu panitia menyiapkan buka puasa bersama kantor, dari rundown sampai menu, berdasarkan pengalaman Tiska menyiapkan [catering buka puasa](/layanan/catering-buka-puasa) untuk perusahaan dan instansi. Beberapa buka puasa bersama yang kami siapkan dalam beberapa tahun terakhir antara lain untuk Telkomsat, Indosat, BMW, dan WCS. Ramadan 2027 diperkirakan dimulai sekitar 8 Februari, sehingga persiapan sebaiknya dimulai sejak Januari.
 
 ## Seperti apa rundown buka puasa bersama kantor?
 

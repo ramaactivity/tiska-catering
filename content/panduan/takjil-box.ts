@@ -13,7 +13,7 @@ const artikel: Panduan = {
   sampul: "/panduan/takjil-box.jpg",
   sampulAlt:
     "Takjil box Tiska berisi kurma, risoles, puding buah, bakpao, dan buko pandan dalam cup tertutup, dikemas dalam box kraft bertutup plastik",
-  terkait: ["/layanan/katering-korporat", "/area/jakarta"],
+  terkait: ["/layanan/catering-buka-puasa", "/area/jakarta"],
   isi: `Selama Ramadan, banyak kantor membagikan takjil box kepada karyawan yang masih bekerja menjelang magrib, kepada pengemudi dan petugas keamanan, atau kepada warga di sekitar kantor. Ada juga yang mengirimnya ke masjid dan panti asuhan sebagai bagian dari program berbagi. Bentuknya sama, yaitu snack box berisi takjil yang dikemas per orang, tetapi isi yang tepat berbeda untuk tiap tujuan.
 
 Panduan ini membahas isi takjil box yang umum, jumlah item per box, cara memilih isi untuk karyawan dan untuk dibagikan, serta jadwal kirim yang aman. Contohnya kami ambil dari snack box takjil yang kami siapkan pada Ramadan 2024, seperti pada foto di atas: kurma, risoles, puding buah, bakpao, dan buko pandan dalam cup tertutup.
@@ -92,7 +92,7 @@ Sebelum memesan, siapkan beberapa hal berikut agar penawaran yang diterima bisa 
 - **Kebutuhan label**, misalnya nama perusahaan atau ucapan Ramadan pada stiker box.
 - **Status halal dapur katering.** Cara memeriksanya kami bahas di [cara cek catering halal](/panduan/cara-cek-catering-halal).
 
-Takjil box adalah bagian dari layanan [katering korporat](/layanan/katering-korporat) kami untuk kantor di Bogor, [Jakarta](/area/jakarta), dan sekitarnya.`,
+Takjil box adalah bagian dari layanan [catering buka puasa](/layanan/catering-buka-puasa) kami untuk kantor di Bogor, [Jakarta](/area/jakarta), dan sekitarnya.`,
   faq: [
     {
       q: "Apa isi takjil box?",

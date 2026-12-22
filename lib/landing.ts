@@ -738,6 +738,239 @@ export const services: Landing[] = [
       },
     },
   },
+  {
+    kind: "service",
+    slug: { id: "catering-buka-puasa", en: "iftar-catering" },
+    foto: {
+      src: "/galeri/korporat-bukber-lesehan.jpg",
+      alt: {
+        id: "Meja rendah berlapis kain dengan bantal duduk bermotif dan lentera keemasan, ditata untuk buka puasa bersama lesehan",
+        en: "Low tables dressed in linen with patterned floor cushions and golden lanterns, set for a floor-seated iftar gathering",
+      },
+    },
+    label: { id: "Katering Buka Puasa", en: "Iftar Catering" },
+    showKlien: true,
+    showSertifikasi: true,
+    quote: "corporate",
+    copy: {
+      id: {
+        metaTitle: "Catering Buka Puasa & Bukber Kantor di Jakarta | Tiska Catering",
+        metaDescription:
+          "Catering buka puasa bersama untuk kantor dan instansi di Jakarta, Bogor & JaDeTaBek: takjil, menu iftar, prasmanan, food stall, takjil box, dan nasi box. Dapur Halal & HACCP.",
+        eyebrow: "Layanan · Ramadan",
+        h1: [
+          { text: "Catering buka puasa " },
+          { text: "untuk kantor & instansi", italic: true },
+        ],
+        intro:
+          "Takjil yang sudah tertata sebelum azan, hidangan utama yang siap saat peserta kembali dari salat, dan suasana berbuka yang tenang untuk seluruh tim Anda.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [
+              { text: "Satu tenggat: " },
+              { text: "azan magrib", italic: true },
+            ],
+            paragraphs: [
+              "Buka puasa bersama hanya punya satu tenggat yang tidak bisa digeser. Takjil harus sudah ada di meja sebelum azan, hidangan utama siap ketika peserta kembali dari salat magrib, dan antrean tidak boleh menumpuk di menit yang sama. Karena itu kami menyusun alur penyajian dari jadwal magrib di kota acara, lalu tim kami tiba lebih awal untuk menata.",
+              "Pada Ramadan 2025, kami menyiapkan buka puasa bersama untuk Indosat, Telkomsat, dan BMW Motorrad Indonesia. Seluruh hidangan diolah di dapur kami di Bogor yang bersertifikat Halal Indonesia dan menerapkan sistem keamanan pangan HACCP.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Hidangan " }, { text: "selama Ramadan", italic: true }],
+            items: [
+              {
+                term: "Takjil",
+                text: "Kurma, kolak, biji salak, es dawet ireng, atau es kelapa muda, ditemani teh hangat — tertata sebelum azan berkumandang.",
+              },
+              {
+                term: "Menu iftar Western",
+                text: "Paket iftar berharga nett: sup, butter rice atau pasta, smoked beef brisket atau ayam panggang, salad, dan dessert.",
+              },
+              {
+                term: "Prasmanan Nusantara & Asian",
+                text: "Hidangan berkuah hangat, ayam, daging, dan sayur yang ramah lambung setelah seharian berpuasa.",
+              },
+              {
+                term: "Food stall",
+                text: "Bakwan Malang, Bakwan Toegoe, soto Betawi, soto mie Bogor, dan siomay — hangat dan akrab di lidah semua usia.",
+              },
+              {
+                term: "Takjil box & nasi box",
+                text: "Untuk kantor tanpa ruang makan bersama, pembagian takjil di gerbang kantor, atau kiriman ke masjid dan panti asuhan. Minimal 25 box.",
+              },
+              {
+                term: "Buka puasa bersama anak yatim",
+                text: "Menu yang akrab untuk anak-anak, sambal disajikan terpisah, dan alur acara yang selesai tidak terlalu malam.",
+              },
+            ],
+          },
+          {
+            type: "steps",
+            heading: [{ text: "Alur di " }, { text: "hari acara", italic: true }],
+            items: [
+              {
+                term: "Tiba & menata",
+                text: "Tim tiba satu sampai dua jam sebelum magrib untuk menata meja saji, takjil, dan stall. Hidangan tetap tertutup sampai waktunya.",
+              },
+              {
+                term: "Takjil tersaji",
+                text: "Takjil dan minuman sudah di meja atau di tangan peserta sebelum azan, bukan baru dibagikan saat azan berkumandang.",
+              },
+              {
+                term: "Hidangan utama dibuka",
+                text: "Prasmanan dan stall siap ketika peserta kembali dari salat magrib, sehingga antrean tidak menumpuk.",
+              },
+              {
+                term: "Ramah tamah",
+                text: "Hidangan dijaga dan diisi ulang selama acara. Standar layanan kami enam jam, termasuk persiapan dan penutupan.",
+              },
+            ],
+          },
+          {
+            type: "prose",
+            heading: [
+              { text: "Setelah Ramadan: " },
+              { text: "hampers & halal bihalal", italic: true },
+            ],
+            paragraphs: [
+              "Rangkaian Ramadan di kantor biasanya berlanjut ke hampers Lebaran untuk klien dan mitra, lalu halal bihalal setelah cuti bersama. Hampers Lebaran kami — kue kering dalam toples, nasi kebuli, ketupat opor, dan Hampers Sedandang — dibuka dalam masa pre-order menjelang hari raya.",
+              "Halal bihalal kantor umumnya digelar satu sampai lima minggu setelah Lebaran, ketika jadwal vendor dan venue cepat terisi. Buka puasa bersama, hampers, dan halal bihalal dapat direncanakan sekaligus dalam satu pembicaraan.",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "Kapan sebaiknya memesan catering buka puasa?",
+            a: "Sejak Januari untuk acara besar. Ramadan 2027 diperkirakan dimulai sekitar 8–9 Februari, dan tanggal favorit di pertengahan Ramadan cepat terisi. Untuk acara besar, konfirmasi paling lambat H-30.",
+          },
+          {
+            q: "Jam berapa tim katering tiba untuk acara buka puasa?",
+            a: "Satu sampai dua jam sebelum magrib, agar takjil dan hidangan utama tertata sebelum azan. Hidangan baik disantap dalam empat jam sejak tersaji.",
+          },
+          faqMinimum.id,
+          {
+            q: "Apakah ada pilihan takjil box untuk dibagikan?",
+            a: "Ada. Takjil box berisi kurma, hidangan manis dalam cup tertutup, kue, dan air mineral, minimal 25 box. Perubahan jumlah dapat dilakukan paling lambat H-2 sebelum pengiriman pada jam kantor.",
+          },
+          {
+            q: "Apakah dapur Tiska bersertifikat halal?",
+            a: "Ya. Setiap hidangan diolah di dapur bersertifikat Halal Indonesia yang menerapkan sistem keamanan pangan HACCP.",
+          },
+          faqTestFood.id,
+        ],
+      },
+      en: {
+        metaTitle: "Iftar Catering for Offices in Jakarta | Tiska Catering",
+        metaDescription:
+          "Iftar catering for companies and institutions in Jakarta, Bogor & Greater Jakarta: takjil, iftar menus, buffets, food stalls, takjil boxes, and meal boxes. Halal & HACCP kitchen.",
+        eyebrow: "Services · Ramadan",
+        h1: [
+          { text: "Iftar catering " },
+          { text: "for offices & institutions", italic: true },
+        ],
+        intro:
+          "Takjil laid out before the call to prayer, a main spread ready as guests return from maghrib, and a calm, unhurried iftar for your whole team.",
+        blocks: [
+          {
+            type: "prose",
+            heading: [
+              { text: "One deadline: " },
+              { text: "the maghrib call", italic: true },
+            ],
+            paragraphs: [
+              "An iftar has one deadline that never moves. Takjil must be on the tables before the call to prayer, the main spread must be ready as guests return from maghrib prayer, and queues must not build up all at once. We plan the service around the maghrib time in your city, and our team arrives early to set up.",
+              "During Ramadan 2025 we catered iftar gatherings for Indosat, Telkomsat, and BMW Motorrad Indonesia. Every dish is prepared in our Bogor kitchen, which is Halal Indonesia certified and applies the HACCP food safety system.",
+            ],
+          },
+          {
+            type: "list",
+            heading: [{ text: "Food " }, { text: "for Ramadan", italic: true }],
+            items: [
+              {
+                term: "Takjil",
+                text: "Dates, kolak, biji salak, es dawet ireng, or young coconut ice, with hot tea — set out before the call to prayer.",
+              },
+              {
+                term: "Western iftar menu",
+                text: "A nett-priced iftar package: soup, butter rice or pasta, smoked beef brisket or oven-baked chicken, salad, and dessert.",
+              },
+              {
+                term: "Indonesian & Asian buffet",
+                text: "Warm broths, chicken, beef, and vegetables that are gentle after a full day of fasting.",
+              },
+              {
+                term: "Food stalls",
+                text: "Bakwan Malang, Bakwan Toegoe, soto Betawi, soto mie Bogor, and siomay — warm, familiar food for every age.",
+              },
+              {
+                term: "Takjil boxes & meal boxes",
+                text: "For offices without a shared dining space, takjil handed out at the office gate, or deliveries to mosques and orphanages. Minimum 25 boxes.",
+              },
+              {
+                term: "Iftar with orphaned children",
+                text: "Child-friendly menus, sambal served on the side, and a programme that ends at a reasonable hour.",
+              },
+            ],
+          },
+          {
+            type: "steps",
+            heading: [{ text: "On the " }, { text: "day", italic: true }],
+            items: [
+              {
+                term: "Arrival & set-up",
+                text: "Our team arrives one to two hours before maghrib to set up the buffet, takjil, and stalls. Dishes stay covered until it is time.",
+              },
+              {
+                term: "Takjil served",
+                text: "Takjil and drinks are on the tables or in guests' hands before the call to prayer, not handed out as it sounds.",
+              },
+              {
+                term: "Main spread opens",
+                text: "The buffet and stalls are ready as guests return from maghrib prayer, so queues stay short.",
+              },
+              {
+                term: "Gathering",
+                text: "Dishes are tended and replenished throughout. Our standard service runs six hours, including set-up and close.",
+              },
+            ],
+          },
+          {
+            type: "prose",
+            heading: [
+              { text: "After Ramadan: " },
+              { text: "hampers & halal bihalal", italic: true },
+            ],
+            paragraphs: [
+              "Ramadan at the office usually continues with Eid hampers for clients and partners, then a halal bihalal gathering after the collective leave. Our Eid hampers — cookies in jars, nasi kebuli, ketupat opor, and Sedandang hampers — open for pre-order ahead of the holiday.",
+              "Office halal bihalal gatherings are usually held one to five weeks after Eid, when caterers and venues book up quickly. Iftar, hampers, and halal bihalal can all be planned in a single conversation.",
+            ],
+          },
+        ],
+        faq: [
+          {
+            q: "When should we book iftar catering?",
+            a: "From January for large events. Ramadan 2027 is expected to begin around 8–9 February, and popular mid-Ramadan dates fill quickly. For large events, confirm at least 30 days ahead.",
+          },
+          {
+            q: "What time does the catering team arrive for an iftar?",
+            a: "One to two hours before maghrib, so takjil and the main spread are ready before the call to prayer. Food is best enjoyed within four hours of being served.",
+          },
+          faqMinimum.en,
+          {
+            q: "Do you offer takjil boxes for giving out?",
+            a: "Yes. A takjil box holds dates, a sweet dish in a sealed cup, a cake, and mineral water, with a minimum of 25 boxes. Quantities can be changed up to two days before delivery during office hours.",
+          },
+          {
+            q: "Is Tiska's kitchen halal certified?",
+            a: "Yes. Every dish is prepared in a Halal Indonesia certified kitchen that applies the HACCP food safety system.",
+          },
+          faqTestFood.en,
+        ],
+      },
+    },
+  },
 ];
 
 // ─── Halaman area ───────────────────────────────────────────────────────────
