@@ -4,6 +4,7 @@ Dibangun 4 Des 2026. Pola diadaptasi dari Atapura (website + Ops), disesuaikan u
 Riset pendukung: `docs/riset/2026-12-serp-kompetitor.md`, `docs/riset/2026-12-audit-teknis.md`,
 `docs/riset/2026-12-audit-geo-konten-persona.md`.
 Riset 15 Des 2026 (data Search Console + Trends + halaman 1 google.co.id, metode Atapura & Tetra): `docs/riset/2026-12-15-keyword-menang.md` — antrean artikel berikutnya ada di §7 file itu.
+Riset musim Ramadan, Lebaran & Imlek 22 Des 2026 (metode Tetra; data Drive, GSC, Trends, autocomplete, SerpApi): `docs/riset/2026-12-22-ramadan-lebaran-imlek.md` — antrean musim ada di §7, semua harus tayang paling lambat ±10 Jan 2027.
 
 ## Cara kerja
 
