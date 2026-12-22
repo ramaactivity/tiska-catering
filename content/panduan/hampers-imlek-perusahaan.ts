@@ -62,7 +62,7 @@ Pilihan biasanya ditentukan oleh penerima dan logistik:
 - **Dimsum dalam box atau tampah** cocok untuk dikirim ke kantor, karena bisa langsung dinikmati bersama tim penerima.
 - **Kue kering dan kue keranjang** paling aman bila penerima tersebar di banyak alamat atau berada di luar kota, karena lebih tahan dalam perjalanan.
 
-Banyak perusahaan memadukan pilihan ini: kue untuk seluruh relasi, dan rantang hanya untuk beberapa penerima utama. Pola yang sama juga kami bahas untuk [hampers Natal perusahaan](/panduan/hampers-natal-perusahaan).
+Banyak perusahaan memadukan pilihan ini: kue untuk seluruh relasi, dan rantang hanya untuk beberapa penerima utama. Pola yang sama juga kami bahas untuk [hampers Natal perusahaan](/panduan/hampers-natal-perusahaan). Bila kantor Anda juga menggelar makan siang Imlek bersama karyawan, contoh susunannya ada di [menu Imlek halal untuk acara kantor](/panduan/menu-imlek-halal-kantor).
 
 ## Bagaimana mengatur pengiriman hampers Imlek?
 

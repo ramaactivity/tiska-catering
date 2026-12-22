@@ -75,7 +75,7 @@ Perusahaan dengan banyak kantor cabang sering membagi program ke beberapa panti 
 
 ## Kapan sebaiknya memesan?
 
-Jadwal vendor katering di bulan Ramadan cepat terisi oleh pesanan bukber kantor. Untuk acara besar, konfirmasi paling lambat H-30, artinya pemesanan idealnya dilakukan sebelum Ramadan dimulai. Bila perusahaan Anda juga menyiapkan bingkisan Lebaran untuk klien dan mitra, persiapannya kami bahas di [hampers Lebaran perusahaan](/panduan/hampers-lebaran-perusahaan), sehingga semua agenda Ramadan bisa dibicarakan sekaligus dengan vendor yang sama.`,
+Jadwal vendor katering di bulan Ramadan cepat terisi oleh pesanan bukber kantor. Untuk acara besar, konfirmasi paling lambat H-30, artinya pemesanan idealnya dilakukan sebelum Ramadan dimulai. Anggaran konsumsi, santunan, dan bingkisan bisa disusun dengan template Excel gratis di [RAB buka puasa bersama](/panduan/rab-buka-puasa-bersama). Bila perusahaan Anda juga menyiapkan bingkisan Lebaran untuk klien dan mitra, persiapannya kami bahas di [hampers Lebaran perusahaan](/panduan/hampers-lebaran-perusahaan), sehingga semua agenda Ramadan bisa dibicarakan sekaligus dengan vendor yang sama.`,
   faq: [
     {
       q: "Menu apa yang cocok untuk buka puasa bersama anak yatim?",

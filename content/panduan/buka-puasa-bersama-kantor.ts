@@ -69,7 +69,7 @@ Bukber di kantor membawa kebutuhan yang jarang muncul di acara lain.
 
 ## Kapan sebaiknya memesan katering bukber?
 
-Banyak perusahaan menggelar bukber pada minggu-minggu yang sama, terutama pertengahan Ramadan, sehingga jadwal vendor cepat terisi. Bila acara Anda berskala besar, konfirmasi paling lambat H-30. Untuk acara sedang, paling lambat H-14. Semakin awal Anda menghubungi vendor, semakin leluasa memilih tanggal dan melakukan test food bersama panitia.
+Banyak perusahaan menggelar bukber pada minggu-minggu yang sama, terutama pertengahan Ramadan, sehingga jadwal vendor cepat terisi. Bila acara Anda berskala besar, konfirmasi paling lambat H-30. Untuk acara sedang, paling lambat H-14. Semakin awal Anda menghubungi vendor, semakin leluasa memilih tanggal dan melakukan test food bersama panitia. Untuk menyusun anggarannya, termasuk porsi tamu santunan dan biaya non-konsumsi, gunakan panduan dan template Excel di [RAB buka puasa bersama](/panduan/rab-buka-puasa-bersama).
 
 Bila bukber juga dibarengi rapat atau acara internal pada siang harinya, ingat bahwa coffee break biasanya ditiadakan selama Ramadan. Penyesuaiannya kami bahas di [menu coffee break rapat](/panduan/menu-coffee-break-rapat). Untuk menghitung jumlah porsi prasmanan, termasuk cadangan bagi tamu undangan dan panitia, gunakan langkah di [cara menghitung porsi prasmanan](/panduan/menghitung-porsi-prasmanan).`,
   faq: [

@@ -1,6 +1,6 @@
 """Bikin template unduhan gratis untuk artikel panduan → public/unduh/*.xlsx.
 
-Jalankan: python3 scripts/buat-template-unduhan.py
+Jalankan: python3 scripts/buat-template-unduhan.py [rapat|bukber]  (tanpa argumen = semua)
 Pola diambil dari Tetra (lead magnet Excel di artikel). Tanpa angka harga:
 kolom kuning diisi pengguna dari penawaran vendor.
 """
@@ -172,7 +172,7 @@ def rab(wb):
     return s + 3  # baris total, untuk uji
 
 
-def bandingkan(wb):
+def bandingkan(wb, footer=FOOTER):
     ws = wb.create_sheet("Bandingkan vendor")
     ws["A1"] = "Bandingkan Penawaran Vendor"
     ws["A1"].font = JUDUL
@@ -229,7 +229,7 @@ def bandingkan(wb):
             c = ws.cell(r, col, "Ya")
             isian(c)
             ya_tidak(ws, c.coordinate)
-    ws.cell(26, 1, FOOTER).font = KECIL
+    ws.cell(26, 1, footer).font = KECIL
     lebar(ws, {"A": 40, "B": 20, "C": 20, "D": 20})
 
 
@@ -261,8 +261,145 @@ def pagu(wb):
     lebar(ws, {"A": 34, "B": 20, "C": 24, "D": 30})
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
+FOOTER_BUKBER = "Template gratis dari Tiska Catering · tiskacatering.com/panduan/rab-buka-puasa-bersama"
+
+
+def mulai_bukber(wb):
+    ws = wb.active
+    ws.title = "Mulai di sini"
+    baris = [
+        ("Template RAB Buka Puasa Bersama", JUDUL),
+        ("Rencana anggaran biaya (RAB) buka puasa bersama kantor, komunitas, atau program santunan Ramadan.", None),
+        ("", None),
+        ("Cara pakai", TEBAL),
+        ("1. Buka lembar RAB Bukber. Isi sel kuning: nama kegiatan, karyawan yang hadir, tamu undangan, panitia, dan cadangan porsi.", None),
+        ("2. Bagian A (konsumsi): volume takjil dan hidangan utama mengikuti jumlah porsi. Isi harga satuan dari penawaran vendor.", None),
+        ("3. Memakai nasi box, bukan prasmanan? Ubah volume hidangan utama menjadi 0 dan isi baris nasi box.", None),
+        ("4. Pilih Ya/Tidak: apakah harga penawaran sudah termasuk PB1 dan service charge (lihat tanda nett atau ++ di penawaran).", None),
+        ("5. Bagian B (non-konsumsi) untuk honor penceramah, santunan, dekorasi, dan lain-lain. Baris yang tidak dipakai biarkan kosong.", None),
+        ("6. Sedang memilih vendor? Pakai lembar Bandingkan vendor supaya penawaran dibandingkan dengan dasar yang sama.", None),
+        ("", None),
+        ("Catatan", TEBAL),
+        ("• Tamu undangan (anak yatim, warga, mitra) dihitung sebagai peserta makan, ditambah bingkisan atau nasi box untuk dibawa pulang.", None),
+        ("• Cadangan porsi umumnya 5–10% untuk pendamping tamu, pengisi acara, dan sopir yang tidak tercatat.", None),
+        ("• Hidangan prasmanan baik dikonsumsi 4 jam sejak disajikan: minta katering tiba 1–2 jam sebelum magrib.", None),
+        ("• PPh 23 (2%) dipotong saat membayar vendor berbadan usaha, bukan ditambahkan ke anggaran.", None),
+        ("• Penjelasan lengkap: tiskacatering.com/panduan/rab-buka-puasa-bersama", None),
+        ("", None),
+        (FOOTER_BUKBER, KECIL),
+    ]
+    for i, (t, f) in enumerate(baris, 1):
+        c = ws.cell(i, 1, t)
+        if f:
+            c.font = f
+    lebar(ws, {"A": 118})
+
+
+def rab_bukber(wb):
+    ws = wb.create_sheet("RAB Bukber")
+    ws["A1"] = "RAB Buka Puasa Bersama"
+    ws["A1"].font = JUDUL
+    info = [
+        ("Nama kegiatan", None, None),
+        ("Tanggal", None, None),
+        ("Tempat", None, None),
+        ("Karyawan / anggota yang hadir", 0, "#,##0"),
+        ("Tamu undangan (anak yatim, warga, mitra)", 0, "#,##0"),
+        ("Panitia, pengisi acara, sopir", 0, "#,##0"),
+        ("Cadangan porsi", 0.05, PERSEN),
+    ]
+    for i, (label, nilai, fmt) in enumerate(info, 3):
+        ws.cell(i, 1, label).font = TEBAL
+        isian(ws.cell(i, 2, nilai), fmt)
+    # B6 karyawan, B7 tamu, B8 panitia, B9 cadangan
+    ws["A10"], ws["B10"] = "Total orang", "=B6+B7+B8"
+    ws["A11"], ws["B11"] = "Porsi dipesan (dengan cadangan)", "=ROUNDUP(B10*(1+B9),0)"
+    for r in (10, 11):
+        ws.cell(r, 1).font = TEBAL
+        ws.cell(r, 2).fill = TOTAL
+        ws.cell(r, 2).number_format = "#,##0"
+
+    kolom = ["No", "Uraian", "Volume", "Satuan", "Harga satuan", "Jumlah", "Keterangan"]
+
+    def bagian(r0, judul, pos):
+        ws.cell(r0, 1, judul).font = TEBAL
+        header(ws, r0 + 1, kolom)
+        awal = r0 + 2
+        for i, (uraian, vol, satuan, ket) in enumerate(pos):
+            r = awal + i
+            ws.cell(r, 1, i + 1)
+            ws.cell(r, 2, uraian)
+            isian(ws.cell(r, 3, vol), "#,##0")
+            ws.cell(r, 4, satuan)
+            isian(ws.cell(r, 5), RP)
+            ws.cell(r, 6, f"=C{r}*E{r}").number_format = RP
+            ws.cell(r, 7, ket).font = KECIL
+            for col in (1, 2, 4, 6, 7):
+                ws.cell(r, col).border = GARIS
+        return awal, awal + len(pos) - 1
+
+    a1, z1 = bagian(13, "A. Konsumsi", [
+        ("Takjil dan minuman berbuka", "=$B$11", "OK", "Kurma, kolak atau es, teh hangat, air mineral"),
+        ("Hidangan utama (prasmanan)", "=$B$11", "OK", "Isi 0 bila memakai nasi box"),
+        ("Food stall / gubukan", 0, "porsi", "Jumlah porsi per stall sesuai penawaran"),
+        ("Nasi box (pengganti prasmanan / karyawan lapangan)", 0, "box", "Perhatikan minimum pesanan box"),
+        ("Nasi box atau bingkisan dibawa pulang tamu", "=$B$7", "box", "Untuk tamu santunan dan pendampingnya"),
+        ("Kudapan untuk yang tidak berpuasa", 0, "OK", "Disajikan sejak kedatangan"),
+        ("Air mineral tambahan", 0, "dus", "Bila belum termasuk paket"),
+        ("Pengiriman / transport", 1, "kali", "Di luar area layanan vendor"),
+        ("Sewa alat tambahan", 0, "paket", "Meja, karpet lesehan, alat saji di luar standar"),
+        ("Lain-lain konsumsi", 0, "paket", ""),
+    ])
+    s = z1 + 2
+    ws.cell(s, 5, "Subtotal konsumsi").font = TEBAL
+    ws.cell(s, 6, f"=SUM(F{a1}:F{z1})")
+    ws.cell(s + 1, 2, "Harga sudah termasuk PB1?")
+    isian(ws.cell(s + 1, 3, "Ya"))
+    ya_tidak(ws, f"C{s + 1}")
+    ws.cell(s + 1, 4, "Tarif")
+    ws.cell(s + 1, 5, "PB1")
+    isian(ws.cell(s + 1, 7, 0.1), PERSEN)
+    ws.cell(s + 1, 6, f'=IF(C{s + 1}="Tidak",F{s}*G{s + 1},0)')
+    ws.cell(s + 2, 2, "Harga sudah termasuk service charge?")
+    isian(ws.cell(s + 2, 3, "Ya"))
+    ya_tidak(ws, f"C{s + 2}")
+    ws.cell(s + 2, 4, "Tarif")
+    ws.cell(s + 2, 5, "Service charge")
+    isian(ws.cell(s + 2, 7, 0), PERSEN)
+    ws.cell(s + 2, 6, f'=IF(C{s + 2}="Tidak",F{s}*G{s + 2},0)')
+    ws.cell(s + 3, 5, "Total konsumsi").font = TEBAL
+    ws.cell(s + 3, 6, f"=F{s}+F{s + 1}+F{s + 2}").font = TEBAL
+    for rr in range(s, s + 4):
+        ws.cell(rr, 6).number_format = RP
+        ws.cell(rr, 6).fill, ws.cell(rr, 6).border = TOTAL, GARIS
+
+    a2, z2 = bagian(s + 5, "B. Non-konsumsi (bila ada)", [
+        ("Honor penceramah / pengisi tausiyah", 0, "orang", ""),
+        ("Santunan", "=$B$7", "orang", "Volume mengikuti jumlah tamu undangan"),
+        ("Bingkisan atau goodie bag", 0, "paket", ""),
+        ("Dekorasi dan backdrop", 0, "paket", ""),
+        ("Sound system dan proyektor", 0, "paket", ""),
+        ("Sewa tempat", 0, "kali", "Bila acara tidak di kantor"),
+        ("Dokumentasi", 0, "paket", "Foto/video untuk laporan kegiatan"),
+        ("Lain-lain", 0, "paket", ""),
+    ])
+    t = z2 + 2
+    ws.cell(t, 5, "Subtotal non-konsumsi").font = TEBAL
+    ws.cell(t, 6, f"=SUM(F{a2}:F{z2})")
+    ws.cell(t + 1, 5, "TOTAL ANGGARAN").font = TEBAL
+    ws.cell(t + 1, 6, f"=F{s + 3}+F{t}").font = TEBAL
+    ws.cell(t + 2, 5, "Per orang yang hadir")
+    ws.cell(t + 2, 6, f"=IFERROR(F{t + 1}/B10,0)")
+    for rr in range(t, t + 3):
+        ws.cell(rr, 6).number_format = RP
+        ws.cell(rr, 6).fill, ws.cell(rr, 6).border = TOTAL, GARIS
+    ws.cell(t + 4, 1, "PPh 23 (2%) dipotong saat membayar vendor berbadan usaha; tidak menambah anggaran.").font = KECIL
+    ws.cell(t + 5, 1, FOOTER_BUKBER).font = KECIL
+    lebar(ws, {"A": 38, "B": 44, "C": 10, "D": 10, "E": 20, "F": 18, "G": 44})
+    return t + 1  # baris total, untuk uji
+
+
+def buat_rapat():
     wb = Workbook()
     mulai(wb)
     rab(wb)
@@ -271,6 +408,27 @@ def main():
     path = OUT / "template-rab-konsumsi-rapat-tiska.xlsx"
     wb.save(path)
     print(path)
+
+
+def buat_bukber():
+    wb = Workbook()
+    mulai_bukber(wb)
+    rab_bukber(wb)
+    bandingkan(wb, FOOTER_BUKBER)
+    path = OUT / "template-rab-buka-puasa-bersama-tiska.xlsx"
+    wb.save(path)
+    print(path)
+
+
+def main():
+    import sys
+
+    OUT.mkdir(parents=True, exist_ok=True)
+    pilih = sys.argv[1:] or ["rapat", "bukber"]
+    if "rapat" in pilih:
+        buat_rapat()
+    if "bukber" in pilih:
+        buat_bukber()
 
 
 if __name__ == "__main__":

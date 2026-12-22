@@ -189,6 +189,16 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
 - Parcel sembako, hampers non-makanan, "hampers lebaran budget 50 ribu": bukan segmen Tiska.
 - Artikel gratifikasi sendiri: ranah hukum, cukup satu subjudul bersumber resmi.
 
+## Status
+
+- 22 Des: **#1 `menu-imlek-halal-kantor` dan #2 `rab-buka-puasa-bersama` (+ template Excel) tayang** (dipercepat dari 5 Jan atas "lanjut" Rama).
+  Tautan masuk ditambahkan dari hampers-imlek-perusahaan, buka-puasa-bersama-kantor, buka-puasa-anak-yatim-perusahaan, rab-konsumsi-rapat.
+- **Temuan saat menulis — PB1 tidak konsisten:** `syarat.json` Tiska Ops (harga_buffet, harga_box) menulis "sudah termasuk PB-1 (10%)",
+  tetapi PDF pricelist 01 (JKT), 02 (Bogor), dan 04 (box) bertanda "++" / "Harga belum termasuk Service Charge & PB-1" / "akan dikenakan PB-1",
+  dan FAQ situs (lib/content.ts) menulis "Seluruh harga dikenakan PB1 10%". Pricelist 09 (iftar), 12 (meeting), 16 (ATF) = nett.
+  Artikel lama yang menulis "sudah termasuk PB1": rab-konsumsi-rapat, nasi-box-rapat, pencatatan-biaya-konsumsi-rapat, istilah-katering,
+  menu-catering-syukuran. Artikel baru ditulis netral. **Perlu keputusan Rama mana yang benar** sebelum artikel lama dikoreksi.
+
 ## 8. Butuh jawaban Rama
 
 1. **Ramadan 2026**: folder Drive Feb–Mar 2026 kosong. Ada bukber/halal bihalal korporat tahun ini yang tidak didokumentasikan?

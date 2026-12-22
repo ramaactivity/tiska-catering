@@ -95,7 +95,7 @@ Sel berwarna kuning adalah sel yang perlu diisi. Template ini tidak berisi angka
 - **PPh 23 ditambahkan ke anggaran.** Pajak ini dipotong dari pembayaran, bukan biaya tambahan.
 - **Ongkos kirim dan peralatan terlewat.** Untuk lokasi di luar area layanan vendor, biaya transport biasanya ditagih terpisah.
 
-Bila RAB sudah disetujui dan biayanya perlu dicatat, lanjutkan ke panduan [pencatatan biaya konsumsi rapat](/panduan/pencatatan-biaya-konsumsi-rapat).`,
+Bila RAB sudah disetujui dan biayanya perlu dicatat, lanjutkan ke panduan [pencatatan biaya konsumsi rapat](/panduan/pencatatan-biaya-konsumsi-rapat). Untuk acara Ramadan, susunan anggaran yang memuat takjil, tamu santunan, dan biaya non-konsumsi ada di [RAB buka puasa bersama](/panduan/rab-buka-puasa-bersama).`,
   faq: [
     {
       q: "Apa itu RAB konsumsi rapat?",
