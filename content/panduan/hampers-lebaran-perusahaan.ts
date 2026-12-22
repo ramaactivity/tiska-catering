@@ -33,7 +33,7 @@ Secara umum, isi hampers Lebaran terbagi dua: kue kering yang tahan lama, dan hi
 
 **Kue kering dalam toples** adalah pilihan paling aman untuk relasi bisnis. Kue kering bisa dikirim lebih awal, mudah disimpan, dan hampir selalu disukai. Dalam katalog hampers Lebaran Tiska, pilihan kue kering seperti nastar, kaastengels, putri salju, janhagel, dan toll house disusun dalam paket beberapa toples, lalu dikemas dalam kotak hias berpita.
 
-**Hidangan siap santap** memberi kesan lebih personal, karena penerima bisa langsung menyajikannya untuk keluarga. Katalog Lebaran Tiska memuat ketupat opor ayam lengkap dengan sambal goreng printil, sayur labu siam, dan telur pindang, nasi kebuli dengan gulai ayam atau kambing, serta roti jala dengan kari. Ada pula hidangan bergaya Barat seperti lasagna, salmon en croute, dan aneka pie, untuk penerima yang menyukai variasi.
+**Hidangan siap santap** memberi kesan lebih personal, karena penerima bisa langsung menyajikannya untuk keluarga. Katalog Lebaran Tiska memuat ketupat opor ayam lengkap dengan sambal goreng printil, sayur labu siam, dan telur pindang, nasi kebuli dengan gulai ayam atau kambing, serta roti jala dengan kari. Ada pula hidangan bergaya Barat seperti lasagna, salmon en croute, dan aneka pie, untuk penerima yang menyukai variasi. Ukuran porsi nasi kebuli kami jelaskan di [nasi kebuli untuk berapa orang](/panduan/nasi-kebuli-untuk-berapa-orang).
 
 Pilihan yang lebih tidak biasa adalah **Hampers Sedandang**, yaitu hidangan berkuah seperti bakso malang, miesoa, atau mie kari yang disajikan dalam dandang, dengan paket empat sampai sepuluh porsi. Bingkisan seperti ini cocok untuk penerima yang punya keluarga besar atau untuk dinikmati bersama satu tim kerja.
 

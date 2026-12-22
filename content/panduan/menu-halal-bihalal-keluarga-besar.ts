@@ -15,7 +15,7 @@ const artikel: Panduan = {
   terkait: ["/layanan/acara-privat", "/area/bogor"],
   isi: `Halal bihalal keluarga besar biasanya diadakan pada pekan pertama sampai ketiga bulan Syawal, ketika seluruh cabang keluarga sudah kembali dari mudik. Tempatnya bisa di rumah sesepuh, aula, atau gedung, dengan tamu yang bisa mencapai ratusan orang dari tiga atau empat generasi. Panduan ini membahas menu halal bihalal keluarga besar: hidangan yang biasa ada, cara agar tidak sama dengan hidangan di rumah selama Lebaran, contoh prasmanan untuk 200 orang, hitungan porsi, rundown, dan kenyamanan tamu lansia. Contohnya kami ambil dari [katering acara privat](/layanan/acara-privat) yang kami siapkan, termasuk prasmanan halal bihalal di rumah keluarga seperti pada foto di atas.
 
-Sebagai catatan ejaan, bentuk baku menurut Kamus Besar Bahasa Indonesia adalah *halalbihalal*, ditulis serangkai. Panduan ini memakai ejaan *halal bihalal* karena paling sering dipakai di undangan dan pencarian.
+Sebagai catatan ejaan, bentuk baku menurut Kamus Besar Bahasa Indonesia adalah *halalbihalal*, ditulis serangkai. Panduan ini memakai ejaan *halal bihalal* karena paling sering dipakai di undangan dan pencarian. Bila keluarga Anda menerima tamu bergantian di rumah pada hari raya, panduannya ada di [menu open house Lebaran](/panduan/menu-open-house-lebaran).
 
 ## Hidangan apa yang biasa ada di halal bihalal keluarga?
 

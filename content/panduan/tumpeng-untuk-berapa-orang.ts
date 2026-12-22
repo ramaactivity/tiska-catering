@@ -28,7 +28,7 @@ const artikel: Panduan = {
 | Tumpeng angka 4 digit | 30–40 orang | Angka tahun, misalnya 2027 |
 | Tumpeng mini | 1 orang | Dibagikan per orang di kantor atau acara besar |
 
-Tumpeng kecil dan besar tersedia dalam beberapa gaya, antara lain tumpeng adat Jawa, tumpeng rakyat, tumpeng tiga generasi dengan nasi kuning, putih, dan merah, serta tumpeng kerucut signature. Ukuran porsinya sama: kecil untuk 25 sampai 30 orang, besar untuk 30 sampai 40 orang.
+Tumpeng kecil dan besar tersedia dalam beberapa gaya, antara lain tumpeng adat Jawa, tumpeng rakyat, tumpeng tiga generasi dengan nasi kuning, putih, dan merah, serta tumpeng kerucut signature. Ukuran porsinya sama: kecil untuk 25 sampai 30 orang, besar untuk 30 sampai 40 orang. Untuk pengajian atau aqiqah yang memakai nasi kebuli sebagai pengganti tumpeng, hitungannya ada di [nasi kebuli untuk berapa orang](/panduan/nasi-kebuli-untuk-berapa-orang).
 
 ## Mengapa porsi tumpeng ditentukan lauknya?
 

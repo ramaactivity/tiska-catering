@@ -195,6 +195,8 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
   Tautan masuk ditambahkan dari hampers-imlek-perusahaan, buka-puasa-bersama-kantor, buka-puasa-anak-yatim-perusahaan, rab-konsumsi-rapat.
 - 22 Des: **#3 `iftar-adalah` dan #4 `menu-halal-bihalal-keluarga-besar` tayang** ("lanjut" Rama). Freebie Excel porsi halal bihalal belum dibuat
   (artikel menautkan ke menghitung-porsi-prasmanan). Tautan masuk dari buka-puasa-bersama-kantor, halal-bihalal-kantor, menghitung-porsi-prasmanan.
+- 22 Des: **#5 `menu-open-house-lebaran` dan #7 `nasi-kebuli-untuk-berapa-orang` tayang**. SERP nasi kebuli dicek (2 kueri SerpApi):
+  halaman 1 hanya video/marketplace/Cookpad, AI Overview menjawab "10–12 porsi per kg". Tersisa #6 `takjil-box` (menunggu Rama).
 - **Temuan saat menulis — PB1 tidak konsisten:** `syarat.json` Tiska Ops (harga_buffet, harga_box) menulis "sudah termasuk PB-1 (10%)",
   tetapi PDF pricelist 01 (JKT), 02 (Bogor), dan 04 (box) bertanda "++" / "Harga belum termasuk Service Charge & PB-1" / "akan dikenakan PB-1",
   dan FAQ situs (lib/content.ts) menulis "Seluruh harga dikenakan PB1 10%". Pricelist 09 (iftar), 12 (meeting), 16 (ATF) = nett.
