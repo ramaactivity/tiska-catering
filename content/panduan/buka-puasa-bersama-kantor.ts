@@ -2,14 +2,15 @@ import type { Panduan } from "../../lib/panduan/types.ts";
 
 const artikel: Panduan = {
   slug: "buka-puasa-bersama-kantor",
-  judul: "Buka Puasa Bersama Kantor: Rundown, Takjil, dan Menu Utama",
+  judul: "Menu Buka Puasa Bersama Kantor: Takjil, Hidangan Utama, dan Rundown",
   ringkasan:
-    "Panduan buka puasa bersama kantor: rundown dari kedatangan sampai ramah tamah, takjil yang siap saat azan, menu utama yang ramah lambung, dan kapan memesan.",
+    "Menu buka puasa bersama di kantor: takjil yang siap saat azan, hidangan utama yang ramah lambung, rundown dari kedatangan sampai ramah tamah, dan kapan memesan.",
   jawaban:
     "Buka puasa bersama kantor biasanya dimulai sekitar satu jam sebelum magrib dengan sambutan atau tausiyah, dilanjutkan takjil tepat saat azan, salat magrib, lalu makan utama dan ramah tamah. Takjil harus sudah tertata sebelum azan, menu utama sebaiknya tidak terlalu pedas dan berminyak, dan katering perlu dipesan jauh hari karena jadwal Ramadan cepat penuh.",
   kategori: "Korporat",
   keyword: "buka puasa bersama kantor",
   terbit: "2026-12-15",
+  diperbarui: "2026-12-22",
   sampul: "/panduan/buka-puasa-bersama-kantor.jpg",
   sampulAlt: "Meja lesehan berbantal tertata untuk acara buka puasa bersama",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-selatan"],

@@ -10,6 +10,7 @@ const artikel: Panduan = {
   kategori: "Korporat",
   keyword: "menu catering halal bihalal",
   terbit: "2026-12-15",
+  diperbarui: "2026-12-22",
   sampul: "/panduan/halal-bihalal-kantor.jpg",
   sampulAlt: "Karyawan berbaju koko dan berpeci di acara halal bihalal kantor dengan sajian takjil",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-timur"],
@@ -74,12 +75,34 @@ Bila acara digelar di beberapa kantor sekaligus, misalnya kantor pusat di Jakart
 
 Halal bihalal sering dihadiri lebih banyak orang daripada perkiraan awal, karena karyawan dari kantor cabang, pensiunan, atau mitra ikut diundang. Hitung semua kelompok tamu ini, lalu tambahkan cadangan yang wajar. Langkah menghitungnya ada di [menghitung porsi prasmanan](/panduan/menghitung-porsi-prasmanan). Di Tiska, perubahan porsi prasmanan dapat dilakukan paling lambat H-5 pada jam kantor. Untuk halal bihalal keluarga, contoh menu dan hitungan porsinya ada di [menu halal bihalal keluarga besar](/panduan/menu-halal-bihalal-keluarga-besar).
 
+## Halal bihalal biasanya sampai kapan?
+
+Tidak ada batas baku. Sebagian besar kantor menggelarnya di bulan Syawal, terutama satu sampai dua minggu pertama setelah karyawan kembali dari cuti bersama. Dari acara yang kami tangani, halal bihalal korporat berlangsung sekitar satu sampai lima minggu setelah Lebaran. Pada 2024, misalnya, Idulfitri jatuh pada 10 April, dan halal bihalal klien kami berlangsung dari April sampai Mei.
+
+Untuk 2027, Idulfitri jatuh pada 10 dan 11 Maret menurut SKB tiga menteri, dan cuti bersama berakhir Senin, 15 Maret. Dengan pola yang sama, minggu-minggu ramai halal bihalal kantor jatuh sekitar pertengahan Maret sampai pertengahan April 2027, sementara bulan Syawal sendiri berakhir sekitar awal April.
+
+Minggu pertama setelah cuti bersama paling diminati, sehingga jadwal vendor dan venue paling cepat penuh di rentang ini. Bila kalender kantor longgar, menggeser acara ke minggu ketiga atau keempat memberi pilihan tanggal yang lebih leluasa.
+
 ## Kapan sebaiknya memesan catering halal bihalal?
 
 Banyak perusahaan menggelar halal bihalal pada minggu-minggu yang sama setelah Lebaran, sehingga jadwal vendor cepat terisi. Untuk acara besar, konfirmasi paling lambat H-30, artinya pemesanan idealnya sudah dilakukan sebelum Ramadan berakhir. Bila perusahaan Anda juga menggelar buka puasa bersama, kedua acara bisa dibicarakan sekaligus dengan vendor yang sama. Persiapan bukber kami bahas di [buka puasa bersama kantor](/panduan/buka-puasa-bersama-kantor). Bingkisan untuk klien dan mitra menjelang Lebaran kami bahas di [hampers Lebaran perusahaan](/panduan/hampers-lebaran-perusahaan).
 
-Untuk kantor di kawasan seperti Pulogadung atau Cawang di [Jakarta Timur](/area/jakarta-timur), sampaikan juga akses gedung dan jam bongkar muat kepada vendor sejak awal.`,
+Untuk kantor di kawasan seperti Pulogadung atau Cawang di [Jakarta Timur](/area/jakarta-timur), sampaikan juga akses gedung dan jam bongkar muat kepada vendor sejak awal.
+
+## Halalbihalal atau halal bihalal, mana yang benar?
+
+Dalam Kamus Besar Bahasa Indonesia, bentuk bakunya adalah **halalbihalal**, ditulis serangkai. KBBI mengartikannya sebagai hal maaf-memaafkan setelah menunaikan ibadah puasa Ramadan, yang biasanya diadakan di sebuah tempat seperti auditorium atau aula oleh sekelompok orang. Kata kerjanya *berhalalbihalal*, yang berarti bermaaf-maafan pada Lebaran. KBBI juga mencontohkan bahwa halalbihalal merupakan kebiasaan khas Indonesia.
+
+Meski begitu, penulisan *halal bihalal* dengan spasi jauh lebih sering dipakai di undangan, spanduk, dan pencarian internet, termasuk di panduan ini. Bentuk *halal bi halal* juga sering ditemui. Untuk surat undangan resmi, surat edaran internal, atau dokumen yang mengikuti kaidah bahasa baku, pakai halalbihalal.`,
   faq: [
+    {
+      q: "Yang benar halalbihalal atau halal bihalal?",
+      a: "Bentuk baku menurut KBBI adalah halalbihalal, ditulis serangkai. Halal bihalal dengan spasi lebih sering dipakai sehari-hari, tetapi untuk surat resmi pakai halalbihalal.",
+    },
+    {
+      q: "Halal bihalal biasanya sampai kapan?",
+      a: "Tidak ada batas baku. Halal bihalal kantor umumnya digelar satu sampai lima minggu setelah Lebaran, paling ramai di minggu pertama dan kedua setelah cuti bersama berakhir.",
+    },
     {
       q: "Apa menu catering halal bihalal yang umum?",
       a: "Ketupat atau lontong, opor ayam, rendang, sambal goreng ati, dan sayur labu siam, ditambah buah atau kue kering sebagai pencuci mulut.",

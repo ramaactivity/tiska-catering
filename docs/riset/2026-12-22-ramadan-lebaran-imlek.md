@@ -200,6 +200,13 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
 - 22 Des: **#6 `takjil-box` tayang** ("lanjut artikel takjil box" Rama). Dibingkai sebagai snack box berisi takjil: pricelist tidak punya
   produk bernama takjil box, tetapi Drive 006/001. MARCH 2024 mendokumentasikan "Snack box (Takjil & Buko pandan mangga)" dan
   002. APRIL 2024/003. Kolak. Isi dari pricelist 03 (snack box reguler 3 kue + air 220 ml), 09 (takjil iftar), 10 (dawet botol, puding).
+- 22 Des: **Bagian A (panen artikel lama) selesai** ("lanjut artikel berikutnya dari riset"):
+  hampers-lebaran-perusahaan (judul "Kapan Diberikan", H2 waktu tiba dengan kalender SKB 2027: Nyepi 8 Mar, Idulfitri 10–11 Mar,
+  cuti bersama 9/12/15 Mar → hari kerja terakhir Jum 5 Mar; H2 makanan matang vs kue kering; H2 gratifikasi bersumber siaran pers
+  KPK SE 7/2025 + Setkab; PO 2026 dikoreksi: ditutup 24 Mar, setelah Idulfitri) · halal-bihalal-kantor (H2 ejaan KBBI halalbihalal
+  + "sampai kapan" dari pola Drive) · buka-puasa-bersama-kantor (judul diawali "Menu Buka Puasa Bersama Kantor", keyword utuh
+  dipertahankan) · hampers-imlek-perusahaan (H2 makna diganti "kue keranjang, bacang, dan mi" + baris bacang/bakpao) ·
+  istilah-katering (paragraf takjil & iftar). Sisa riset: bagian C (keputusan Rama).
 - **Temuan saat menulis — PB1 tidak konsisten:** `syarat.json` Tiska Ops (harga_buffet, harga_box) menulis "sudah termasuk PB-1 (10%)",
   tetapi PDF pricelist 01 (JKT), 02 (Bogor), dan 04 (box) bertanda "++" / "Harga belum termasuk Service Charge & PB-1" / "akan dikenakan PB-1",
   dan FAQ situs (lib/content.ts) menulis "Seluruh harga dikenakan PB1 10%". Pricelist 09 (iftar), 12 (meeting), 16 (ATF) = nett.

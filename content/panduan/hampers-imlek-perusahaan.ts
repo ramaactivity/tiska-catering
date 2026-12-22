@@ -10,6 +10,7 @@ const artikel: Panduan = {
   kategori: "Tumpeng & Hampers",
   keyword: "hampers imlek",
   terbit: "2026-12-15",
+  diperbarui: "2026-12-22",
   sampul: "/panduan/hampers-imlek-perusahaan.jpg",
   sampulAlt: "Siomay ayam berisi kuning telur di wadah saji pada jamuan Imlek",
   terkait: ["/layanan/tumpeng-dan-hampers", "/area/jakarta"],
@@ -27,20 +28,22 @@ Tahun Baru Imlek 2027 jatuh pada Sabtu, 6 Februari 2027, dengan malam tahun baru
 
 Tahun 2027 punya tantangan tersendiri: Ramadan diperkirakan dimulai sekitar 8 Februari, hanya dua hari setelah Imlek. Bagi vendor makanan, pesanan hampers Imlek bertemu dengan persiapan buka puasa dan hampers Lebaran. Karena itu, hubungi vendor pada awal Januari, atau lebih awal bila pengadaan internal Anda membutuhkan PO.
 
-## Apa isi hampers Imlek yang bermakna?
+## Apa makna kue keranjang, bacang, dan mi di hampers Imlek?
 
-Dalam tradisi Imlek, banyak hidangan dipilih karena namanya atau bentuknya melambangkan harapan baik. Memilih isi yang bermakna membuat hampers terasa lebih personal bagi penerima yang merayakan.
+Dalam tradisi Imlek, banyak hidangan dipilih karena namanya atau bentuknya melambangkan harapan baik. Memilih isi yang bermakna membuat hampers terasa lebih personal bagi penerima yang merayakan. Makna ini berasal dari tradisi dan permainan kata dalam bahasa Mandarin, sehingga tafsirnya bisa berbeda antarkeluarga.
 
 | Hidangan | Makna yang umum dipercaya |
 |---|---|
 | Kue keranjang | Rezeki dan kehidupan yang terus meningkat, keluarga yang lekat |
 | Mi panjang | Umur panjang; disajikan tanpa dipotong |
+| Bacang | Aslinya hidangan khas Peh Cun; di hampers Imlek hadir sebagai kudapan ketan yang mengenyangkan |
+| Bakpao | Bentuknya bulat dan mengembang, sering diartikan rezeki yang bertambah |
 | Dimsum dan pangsit | Bentuknya menyerupai kantong uang, lambang kemakmuran |
 | Kue mangkok | Kue yang merekah, lambang usaha yang berkembang |
 | Onde-onde | Bulat keemasan, lambang keutuhan dan rezeki |
 | Kue ku merah | Umur panjang dan keberuntungan |
 
-Selain hidangannya, perhatikan juga kemasannya. Warna merah dan emas lazim dipakai karena melambangkan keberuntungan. Kartu ucapan cukup berisi "Selamat Tahun Baru Imlek" atau "Gong Xi Fa Cai" beserta nama perusahaan pengirim.
+Kue keranjang, bacang, bakpao, onde-onde, dan mi termasuk dalam isi rantang Imlek Tiska yang kami uraikan di bagian berikutnya. Selain hidangannya, perhatikan juga kemasannya. Warna merah dan emas lazim dipakai karena melambangkan keberuntungan. Kartu ucapan cukup berisi "Selamat Tahun Baru Imlek" atau "Gong Xi Fa Cai" beserta nama perusahaan pengirim.
 
 ## Seperti apa pilihan hampers Imlek dari Tiska?
 
@@ -86,6 +89,10 @@ Banyak perusahaan memadukan pilihan ini: kue untuk seluruh relasi, dan rantang h
     {
       q: "Kapan hampers Imlek sebaiknya diberikan?",
       a: "Idealnya tiba satu sampai dua minggu sebelum Imlek, saat penerima masih di kantor. Hidangan siap santap untuk penerima utama dikirim ke rumah menjelang malam tahun baru. Hampers yang terlewat masih pantas dikirim sampai Cap Go Meh.",
+    },
+    {
+      q: "Apa makna kue keranjang di hampers Imlek?",
+      a: "Kue keranjang melambangkan rezeki dan kehidupan yang terus meningkat, serta keluarga yang tetap lekat. Karena itu kue keranjang hampir selalu ada di hampers Imlek.",
     },
     {
       q: "Apa isi hampers Imlek yang bagus untuk klien?",

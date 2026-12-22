@@ -50,6 +50,8 @@ Dalam satu acara, cara penyajian ini sering digabung, misalnya prasmanan dengan 
 
 Istilah susunan hidangan juga sering muncul: **appetizer** (hidangan pembuka), **main course** (hidangan utama), dan **dessert** (hidangan penutup). Paket rapat sehari penuh Tiska, misalnya, berisi satu kali prasmanan dengan satu appetizer, satu sup, enam main course, dan tiga dessert, ditambah dua kali coffee break. Pilihan kudapannya ada di [menu coffee break rapat](/panduan/menu-coffee-break-rapat).
 
+Selama Ramadan, dua istilah lain sering muncul di penawaran. **Takjil** adalah hidangan ringan yang disantap paling awal saat berbuka, seperti kurma, kolak, atau es dawet; ejaan bakunya menurut KBBI adalah takjil, bukan ta'jil. **Iftar** adalah berbuka puasa secara keseluruhan, dan di hotel atau kantor sering dipakai untuk acara buka puasa bersama. Bedanya kami uraikan di [iftar adalah](/panduan/iftar-adalah), sedangkan isi takjil yang dikemas per orang ada di [takjil box](/panduan/takjil-box).
+
 ## Apa saja istilah peralatan dan layanan katering?
 
 | Istilah | Artinya |
