@@ -37,7 +37,7 @@ Angka di kolom terakhir belum termasuk cadangan, yang dibahas di bawah. Pesanan 
 
 ## Bagaimana memperkirakan jumlah tamu yang hadir?
 
-Gunakan tiga angka: jumlah undangan, rata-rata orang per undangan, dan perkiraan persentase kehadiran. Dua angka terakhir berbeda di setiap keluarga dan lingkungan, jadi gunakan pengalaman acara keluarga sebelumnya sebagai acuan.
+Gunakan tiga angka: jumlah undangan, rata-rata orang per undangan, dan perkiraan persentase kehadiran. Dua angka terakhir berbeda di setiap keluarga dan lingkungan, jadi gunakan pengalaman acara keluarga sebelumnya sebagai acuan. Contoh hitungan per keluarga inti untuk acara 100 sampai 300 orang ada di [menu halal bihalal keluarga besar](/panduan/menu-halal-bihalal-keluarga-besar).
 
 | Langkah | Contoh perhitungan |
 |---|---|

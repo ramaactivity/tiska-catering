@@ -33,7 +33,7 @@ Bila bukber dirangkai dengan santunan anak yatim atau warga sekitar, hitung tamu
 
 ## Takjil apa yang perlu disiapkan?
 
-Takjil adalah hidangan pertama yang disantap saat berbuka, dan fungsinya mengembalikan tenaga secara perlahan setelah seharian berpuasa. Takjil yang umum di Indonesia antara lain kurma, kolak, bubur sumsum, es buah, atau kue tradisional, ditemani air mineral, teh manis, atau minuman segar.
+Takjil adalah hidangan pertama yang disantap saat berbuka, dan fungsinya mengembalikan tenaga secara perlahan setelah seharian berpuasa. Takjil yang umum di Indonesia antara lain kurma, kolak, bubur sumsum, es buah, atau kue tradisional, ditemani air mineral, teh manis, atau minuman segar. Asal kata takjil dan bedanya dengan iftar kami jelaskan di [iftar adalah berbuka puasa](/panduan/iftar-adalah).
 
 Hal terpenting tentang takjil adalah waktunya. Takjil harus sudah ada di meja atau di tangan peserta sebelum azan, bukan baru dibagikan saat azan berkumandang. Untuk acara dengan banyak peserta, letakkan takjil per meja atau bagikan dalam kemasan kecil saat tausiyah hampir selesai, agar tidak ada antrean di detik-detik berbuka.
 

@@ -72,7 +72,7 @@ Bila acara digelar di beberapa kantor sekaligus, misalnya kantor pusat di Jakart
 
 ## Berapa porsi yang perlu disiapkan?
 
-Halal bihalal sering dihadiri lebih banyak orang daripada perkiraan awal, karena karyawan dari kantor cabang, pensiunan, atau mitra ikut diundang. Hitung semua kelompok tamu ini, lalu tambahkan cadangan yang wajar. Langkah menghitungnya ada di [menghitung porsi prasmanan](/panduan/menghitung-porsi-prasmanan). Di Tiska, perubahan porsi prasmanan dapat dilakukan paling lambat H-5 pada jam kantor.
+Halal bihalal sering dihadiri lebih banyak orang daripada perkiraan awal, karena karyawan dari kantor cabang, pensiunan, atau mitra ikut diundang. Hitung semua kelompok tamu ini, lalu tambahkan cadangan yang wajar. Langkah menghitungnya ada di [menghitung porsi prasmanan](/panduan/menghitung-porsi-prasmanan). Di Tiska, perubahan porsi prasmanan dapat dilakukan paling lambat H-5 pada jam kantor. Untuk halal bihalal keluarga, contoh menu dan hitungan porsinya ada di [menu halal bihalal keluarga besar](/panduan/menu-halal-bihalal-keluarga-besar).
 
 ## Kapan sebaiknya memesan catering halal bihalal?
 
