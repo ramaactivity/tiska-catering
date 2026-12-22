@@ -182,7 +182,7 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
   halal-bihalal-perusahaan-jakarta, acara-imlek-di-kantor. Saling menautkan artikel pasangan (photobooth ↔ katering untuk acara
   yang sama) wajar bagi pembaca. Dua bisnis yang terkait Rama → keputusan Rama.
   **✅ 22 Des (Rama: "lanjut"): 4 pasang, satu kalimat per artikel, panduan ↔ panduan (bukan ke halaman jualan):**
-  Tiska halal-bihalal-kantor ↔ Tetra halal-bihalal-perusahaan-jakarta / halal-bihalal-kantor · menu-halal-bihalal-keluarga-besar ↔
+  Tiska halal-bihalal-kantor ↔ Tetra halal-bihalal-kantor (disamakan 22 Des, sebelumnya ke halal-bihalal-perusahaan-jakarta) · menu-halal-bihalal-keluarga-besar ↔
   halal-bihalal-keluarga-besar · menu-imlek-halal-kantor ↔ acara-imlek-di-kantor · buka-puasa-bersama-kantor ↔ bukber-perusahaan-jakarta.
 - **E-order BPPBJ DKI** menjual "Snack Box (Takjil)" dan muncul di halaman 1 "takjil box": jalur pengadaan instansi Pemprov DKI.
   Mendaftar ke sana keputusan bisnis, bukan konten.
