@@ -62,7 +62,7 @@ Karena itu, cek bentuk usaha vendor sebelum membayar, misalnya dari nama yang te
 
 Sebagai gambaran, alur pembayaran katering untuk acara kantor biasanya seperti ini:
 
-1. **Penawaran akhir** memuat harga menu, service charge, biaya pengiriman, dan pajak PB1 sebagai baris terpisah.
+1. **Penawaran akhir** memuat harga menu beserta komponen lain seperti service charge, biaya pengiriman, dan pajak PB1, baik yang sudah termasuk di harga maupun yang ditagih terpisah.
 2. **PO atau SPK** diterbitkan perusahaan berdasarkan penawaran akhir.
 3. **Invoice** dikirim vendor setelah acara atau sesuai termin yang disepakati.
 4. **Pembayaran** dilakukan sebesar tagihan dikurangi PPh 23 bila perusahaan Anda pemotong pajak.

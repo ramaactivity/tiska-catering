@@ -10,6 +10,7 @@ const artikel: Panduan = {
   kategori: "Perencanaan",
   keyword: "istilah catering",
   terbit: "2026-12-15",
+  diperbarui: "2026-12-22",
   sampul: "/panduan/istilah-katering.jpg",
   sampulAlt: "Deretan chafing dish dengan papan nama menu di meja prasmanan bertaplak gelap dan runner emas",
   terkait: ["/layanan/katering-korporat", "/layanan/katering-pernikahan"],
@@ -74,7 +75,7 @@ Dalam paket prasmanan Tiska, tata meja dengan taplak, chafing dish, peralatan ma
 | Booking fee dan DP | Tanda jadi dan uang muka | Jadwal pelunasan |
 | PPh 23 | Pajak 2 persen yang dipotong perusahaan saat membayar vendor berbadan usaha | Tidak menambah tagihan |
 
-Harga paket prasmanan, nasi box, dan snack box Tiska sudah termasuk PB1 10 persen dan service charge, sedangkan tumpeng dan tampahan dikenakan PB1 dan ongkos kirim terpisah. Standar service charge Tiska mencakup acara sekitar enam jam: satu jam persiapan, empat jam penyajian, dan satu jam penutupan. Penjelasan pajaknya lengkap di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan), dan cara membandingkan penawaran yang memakai istilah berbeda ada di [membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering).
+Harga paket prasmanan, nasi box, dan snack box Tiska sudah termasuk PB1 10 persen. Service charge sudah termasuk dalam harga untuk acara di Bogor dan sekitarnya, dan dihitung terpisah untuk acara di Jabodetabek. Tumpeng dan tampahan dikenakan PB1 dan ongkos kirim terpisah. Standar service charge Tiska mencakup acara sekitar enam jam: satu jam persiapan, empat jam penyajian, dan satu jam penutupan. Penjelasan pajaknya lengkap di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan), dan cara membandingkan penawaran yang memakai istilah berbeda ada di [membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering).
 
 ## Istilah apa yang paling sering tertukar?
 

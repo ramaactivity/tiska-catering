@@ -668,7 +668,7 @@ export const services: Landing[] = [
         faq: [
           {
             q: "Berapa minimum pesanan box?",
-            a: "Pesanan bentuk box minimal 25 box, dan harganya sudah termasuk pajak PB1 10%.",
+            a: "Pesanan bentuk box minimal 25 box, dan harganya sudah termasuk pajak PB1 10%. Untuk acara di Jabodetabek, service charge dihitung terpisah.",
           },
           {
             q: "Apakah hampers bisa dikirim ke banyak alamat?",
@@ -727,7 +727,7 @@ export const services: Landing[] = [
         faq: [
           {
             q: "What is the minimum box order?",
-            a: "Box orders start from 25 boxes, and prices already include the 10% PB1 restaurant tax.",
+            a: "Box orders start from 25 boxes, and prices already include the 10% PB1 restaurant tax. For events in Greater Jakarta, the service charge is charged separately.",
           },
           {
             q: "Can hampers be sent to multiple addresses?",

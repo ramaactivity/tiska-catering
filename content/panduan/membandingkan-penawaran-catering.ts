@@ -61,7 +61,7 @@ Setelah semua asumsi disamakan, hitung **total biaya akhir** setiap penawaran, t
 
 Dua komponen ini paling sering membuat penawaran terlihat berbeda.
 
-**Service charge** mencakup tenaga yang menata, menyajikan, dan merapikan hidangan selama acara. Sebagian vendor memasukkannya ke harga per pax, sebagian menagihnya sebagai persentase dari total. Di Tiska, service charge terpisah dari harga menu, dihitung sebagai persentase dari total dengan nilai minimum, dan besarnya berbeda antara Bogor dan wilayah Jabodetabek lainnya. Rinciannya tercantum di bagian [tanya jawab biaya](/#faq) di beranda, dan pilihan hidangan untuk acara kantor ada di halaman [katering korporat](/layanan/katering-korporat).
+**Service charge** mencakup tenaga yang menata, menyajikan, dan merapikan hidangan selama acara. Sebagian vendor memasukkannya ke harga per pax, sebagian menagihnya sebagai persentase dari total. Di Tiska, service charge sudah termasuk dalam harga paket untuk acara di Bogor dan sekitarnya. Untuk acara di Jabodetabek, service charge dihitung terpisah sebagai persentase dari total dengan nilai minimum. Rinciannya tercantum di bagian [tanya jawab biaya](/#faq) di beranda, dan pilihan hidangan untuk acara kantor ada di halaman [katering korporat](/layanan/katering-korporat).
 
 **Pengiriman** biasanya bergantung pada jarak dan jumlah pesanan. Untuk acara di Depok, Bekasi, Cikarang, Tangerang, atau BSD, tanyakan sejak awal apakah pengiriman sudah termasuk. Pelayanan Tiska ke wilayah timur Jakarta dijelaskan di halaman [Depok dan Bekasi](/area/depok-bekasi).
 
@@ -91,7 +91,7 @@ Bila hasil test food sudah ada, sertakan catatan singkat dari peserta yang ikut 
     },
     {
       q: "Apakah harga catering Tiska sudah termasuk pajak?",
-      a: "Harga paket prasmanan dan nasi box sudah termasuk pajak PB1 sebesar 10%; untuk tumpeng dan tampahan, PB1 dihitung terpisah. Service charge dan biaya pengiriman dihitung terpisah dari harga menu, menyesuaikan lokasi dan jumlah pesanan.",
+      a: "Harga paket prasmanan dan nasi box sudah termasuk pajak PB1 sebesar 10%; untuk tumpeng dan tampahan, PB1 dihitung terpisah. Service charge sudah termasuk untuk acara di Bogor dan sekitarnya, dan dihitung terpisah untuk Jabodetabek. Biaya pengiriman menyesuaikan lokasi dan jumlah pesanan.",
     },
     {
       q: "Berapa lama durasi layanan standar catering Tiska?",

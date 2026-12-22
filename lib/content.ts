@@ -773,17 +773,17 @@ export const faqCategories: FaqCategory[] = [
         q: "Apa itu Minimum Layanan Service (Service Charge), dan berapa besarnya?",
         a: [
           {
-            p: "Minimum Layanan Service (Service Charge) adalah biaya layanan yang menyesuaikan kebutuhan acara — terpisah dari harga menu makanan. Besarnya mengikuti lokasi acara:",
+            p: "Minimum Layanan Service (Service Charge) adalah biaya layanan tim kami di lokasi acara. Ketentuannya mengikuti lokasi acara:",
           },
           {
             list: [
               {
                 term: "Bogor & sekitarnya",
-                text: "15% dari total, atau minimal Rp1.500.000 — dipilih yang lebih besar.",
+                text: "sudah termasuk dalam harga paket — minimal Rp1.500.000 atau mulai 15% dari total.",
               },
               {
                 term: "Jabodetabek",
-                text: "hingga 21% dari total, atau minimal Rp2.500.000 — dipilih yang lebih besar.",
+                text: "dikenakan terpisah dari harga paket — minimal Rp2.500.000 atau mulai 21% dari total, menyesuaikan kondisi dan kebutuhan acara.",
               },
             ],
           },
@@ -809,7 +809,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Bagaimana dengan pesanan bentuk box — ada biaya tambahan?",
         a: [
           {
-            p: "Tidak ada biaya tambahan. Pesanan khusus bentuk box minimal 25 box, dan harganya sudah termasuk pajak PB1 sebesar 10%.",
+            p: "Untuk Bogor dan sekitarnya, tidak ada: harga nasi box sudah termasuk pajak PB1 10% dan service charge. Untuk Jabodetabek, service charge dikenakan terpisah sesuai ketentuan di atas. Pesanan bentuk box minimal 25 box.",
           },
         ],
       },

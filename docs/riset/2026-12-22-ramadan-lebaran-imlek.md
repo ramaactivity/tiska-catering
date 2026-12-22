@@ -205,6 +205,9 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
   **Diputuskan 22 Des:** Rama — S&K di Tiska Ops jadi acuan. Prasmanan & box sudah termasuk PB1; tumpeng/tampahan PB1 terpisah.
   Dikoreksi: FAQ situs (lib/content.ts, content-en.ts, landing.ts), pajak-catering-perusahaan, membandingkan-penawaran-catering,
   menu-catering-harian-kantor; rab-buka-puasa-bersama diberi kalimat Tiska. Service charge belum diubah (S&K ambigu, tunggu Rama).
+  **Service charge diputuskan 22 Des** ("ikutin S&K, Bogor termasuk, Jakarta terpisah"): FAQ situs ID/EN, landing, llms.txt, istilah-katering,
+  menu-catering-syukuran, rab-konsumsi-rapat, pencatatan-biaya-konsumsi-rapat, membandingkan-penawaran-catering, pajak-catering-perusahaan,
+  rab-buka-puasa-bersama dikoreksi. Kabar "membaca-biaya-katering" (Supabase Storage kabar/posts.json) menunggu izin apply.
 
 ## 8. Butuh jawaban Rama
 

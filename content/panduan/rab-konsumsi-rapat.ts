@@ -10,6 +10,7 @@ const artikel: Panduan = {
   kategori: "Korporat",
   keyword: "rab konsumsi rapat",
   terbit: "2026-12-15",
+  diperbarui: "2026-12-22",
   sampul: "/panduan/rab-konsumsi-rapat.jpg",
   sampulAlt: "Meja coffee break rapat dengan kudapan di rak bertingkat, punch, dan teko kopi berlabel menu",
   terkait: ["/layanan/katering-korporat", "/area/jakarta"],
@@ -74,7 +75,7 @@ Belum tentu, dan inilah sumber selisih yang paling sering. Ada tiga hal yang per
 - **Service charge.** Sama seperti PB1, bisa sudah termasuk atau ditambahkan terpisah.
 - **PPh 23 sebesar 2 persen.** Pajak ini dipotong perusahaan saat membayar vendor berbadan usaha, sehingga tidak menambah anggaran. Yang berubah hanya jumlah yang ditransfer.
 
-Harga paket rapat, prasmanan, dan box Tiska sudah termasuk PB1 10 persen dan service charge, sehingga harga satuan di penawaran bisa langsung dipakai di RAB. Penjelasan lengkap soal PB1, PPN, dan PPh 23 ada di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan). Bila Anda membandingkan beberapa vendor, samakan dulu dasar hitungannya, seperti dijelaskan di [cara membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering). Arti istilah lain di penawaran, seperti harga nett dan cover charge, ada di [kamus istilah catering](/panduan/istilah-katering).
+Paket rapat Tiska berharga nett, dan harga prasmanan serta box sudah termasuk PB1 10 persen. Untuk acara di Bogor dan sekitarnya, service charge juga sudah termasuk, sehingga harga satuan bisa langsung dipakai di RAB; untuk Jabodetabek, service charge tercantum sebagai baris terpisah di penawaran. Penjelasan lengkap soal PB1, PPN, dan PPh 23 ada di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan). Bila Anda membandingkan beberapa vendor, samakan dulu dasar hitungannya, seperti dijelaskan di [cara membandingkan penawaran catering](/panduan/membandingkan-penawaran-catering). Arti istilah lain di penawaran, seperti harga nett dan cover charge, ada di [kamus istilah catering](/panduan/istilah-katering).
 
 ## Bagaimana cara membuat RAB konsumsi di Excel?
 

@@ -78,7 +78,7 @@ Belum tentu, dan inilah sumber selisih yang paling sering antara RAB dan tagihan
 - **Tanda ++** berarti harga belum termasuk service charge dan PB1. Keduanya ditambahkan di akhir tagihan.
 - **PPh 23 sebesar 2 persen** dipotong perusahaan saat membayar vendor berbadan usaha. Pajak ini tidak menambah anggaran, hanya mengurangi jumlah yang ditransfer.
 
-Satu vendor bisa memakai keduanya untuk produk berbeda, jadi cek per baris. Di Tiska, harga prasmanan dan nasi box sudah termasuk PB1 10 persen. Penjelasan lengkap soal PB1, PPN, dan PPh 23 ada di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan).
+Satu vendor bisa memakai keduanya untuk produk berbeda, jadi cek per baris. Di Tiska, harga prasmanan dan nasi box sudah termasuk PB1 10 persen; service charge sudah termasuk untuk acara di Bogor dan dihitung terpisah untuk Jabodetabek. Penjelasan lengkap soal PB1, PPN, dan PPh 23 ada di [pajak catering perusahaan](/panduan/pajak-catering-perusahaan).
 
 ## Biaya non-konsumsi apa yang biasanya ikut masuk?
 

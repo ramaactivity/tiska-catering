@@ -10,6 +10,7 @@ const artikel: Panduan = {
   kategori: "Acara Keluarga",
   keyword: "menu catering syukuran",
   terbit: "2026-12-15",
+  diperbarui: "2026-12-22",
   sampul: "/panduan/menu-catering-syukuran.jpg",
   sampulAlt: "Tumpeng nasi kuning dengan sate dan ayam di samping tampah urap sayur, tertata di meja acara pengajian di rumah",
   terkait: ["/layanan/acara-privat", "/layanan/tumpeng-dan-hampers"],
@@ -83,7 +84,7 @@ Batas waktu yang berlaku di Tiska:
 3. **Perubahan porsi atau menu prasmanan** paling lambat lima hari sebelum acara, pada jam kantor.
 4. **Perubahan jam dan susunan acara** paling lambat tiga hari sebelum acara.
 
-Harga paket prasmanan dan nasi box kami sudah termasuk PB1 dan service charge, sedangkan tumpeng dan tampahan dikenakan PB1 dan ongkos kirim terpisah. Istilah lain yang mungkin muncul di penawaran dijelaskan di [kamus istilah catering](/panduan/istilah-katering). Untuk syukuran di kantor, polanya berbeda dan kami bahas di [tumpeng syukuran kantor](/panduan/tumpeng-syukuran-kantor). Layanan kami untuk syukuran, ulang tahun, dan jamuan di rumah ada di halaman [acara privat](/layanan/acara-privat).`,
+Harga paket prasmanan dan nasi box kami sudah termasuk PB1. Service charge sudah termasuk untuk acara di Bogor dan sekitarnya, dan dihitung terpisah untuk Jabodetabek. Tumpeng dan tampahan dikenakan PB1 dan ongkos kirim terpisah. Istilah lain yang mungkin muncul di penawaran dijelaskan di [kamus istilah catering](/panduan/istilah-katering). Untuk syukuran di kantor, polanya berbeda dan kami bahas di [tumpeng syukuran kantor](/panduan/tumpeng-syukuran-kantor). Layanan kami untuk syukuran, ulang tahun, dan jamuan di rumah ada di halaman [acara privat](/layanan/acara-privat).`,
   faq: [
     {
       q: "Menu apa yang cocok untuk syukuran di rumah?",

@@ -577,17 +577,17 @@ export const faqCategories: typeof id.faqCategories = [
         q: "What is the Minimum Service Charge, and how much is it?",
         a: [
           {
-            p: "The Minimum Service Charge is a service fee that reflects the needs of your event — separate from the food menu price. The amount depends on the event location:",
+            p: "The Minimum Service Charge covers our team's service at your event. How it applies depends on the event location:",
           },
           {
             list: [
               {
                 term: "Bogor & surrounding area",
-                text: "15% of the total, or a minimum of Rp1,500,000 — whichever is greater.",
+                text: "already included in the package price — a minimum of Rp1,500,000 or from 15% of the total.",
               },
               {
                 term: "Greater Jakarta (Jabodetabek)",
-                text: "up to 21% of the total, or a minimum of Rp2,500,000 — whichever is greater.",
+                text: "charged separately from the package price — a minimum of Rp2,500,000 or from 21% of the total, depending on the event's conditions and needs.",
               },
             ],
           },
@@ -613,7 +613,7 @@ export const faqCategories: typeof id.faqCategories = [
         q: "What about boxed orders — are there extra charges?",
         a: [
           {
-            p: "There are no extra charges. Boxed orders require a minimum of 25 boxes, and prices already include the 10% PB1 tax.",
+            p: "For Bogor and the surrounding area, no: boxed meal prices already include the 10% PB1 tax and the service charge. For Greater Jakarta, the service charge is charged separately as described above. Boxed orders require a minimum of 25 boxes.",
           },
         ],
       },
