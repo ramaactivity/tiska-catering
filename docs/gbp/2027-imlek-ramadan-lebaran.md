@@ -43,7 +43,7 @@ Foto: `foto/01-hampers-imlek.jpg` (dimsum dalam chafing dish, jamuan Imlek 2025)
 Tombol **Pelajari lebih lanjut** →
 `https://tiskacatering.com/panduan/hampers-imlek-perusahaan?utm_source=google&utm_medium=organic&utm_campaign=gbp-hampers-imlek`
 
-## 2. Makan siang Imlek di kantor — Senin, 11 Januari 2027
+## 2. Makan siang Imlek di kantor — ⏰ terjadwal Senin, 11 Januari 2027 08.00
 
 Foto: `foto/02-acara-imlek-kantor.jpg` (mangkuk mi, jamuan Imlek Feb 2025)
 
@@ -58,7 +58,7 @@ Foto: `foto/02-acara-imlek-kantor.jpg` (mangkuk mi, jamuan Imlek Feb 2025)
 Tombol **Pelajari lebih lanjut** →
 `https://tiskacatering.com/panduan/menu-imlek-halal-kantor?utm_source=google&utm_medium=organic&utm_campaign=gbp-imlek-kantor`
 
-## 3. Catering buka puasa kantor — Senin, 18 Januari 2027
+## 3. Catering buka puasa kantor — ⏰ terjadwal Senin, 18 Januari 2027 08.00
 
 Foto: `foto/03-catering-buka-puasa.jpg` (setting lesehan Berkah Ramadan 2025)
 
@@ -71,7 +71,7 @@ Foto: `foto/03-catering-buka-puasa.jpg` (setting lesehan Berkah Ramadan 2025)
 Tombol **Pelajari lebih lanjut** →
 `https://tiskacatering.com/layanan/catering-buka-puasa?utm_source=google&utm_medium=organic&utm_campaign=gbp-buka-puasa`
 
-## 4. Takjil box untuk kantor dan berbagi — Senin, 25 Januari 2027
+## 4. Takjil box untuk kantor dan berbagi — ⏰ terjadwal Senin, 25 Januari 2027 08.00
 
 Foto: `foto/04-takjil-box.jpg` (snack box takjil Ramadan 2024)
 
@@ -86,7 +86,7 @@ Foto: `foto/04-takjil-box.jpg` (snack box takjil Ramadan 2024)
 Tombol **Pelajari lebih lanjut** →
 `https://tiskacatering.com/panduan/takjil-box?utm_source=google&utm_medium=organic&utm_campaign=gbp-takjil-box`
 
-## 5. Buka puasa bersama anak yatim — Senin, 1 Februari 2027
+## 5. Buka puasa bersama anak yatim — ⏰ terjadwal Senin, 1 Februari 2027 08.00
 
 Foto: `foto/05-bukber-anak-yatim.jpg` (bakso dan sayur dalam chafing dish)
 
@@ -101,7 +101,7 @@ Foto: `foto/05-bukber-anak-yatim.jpg` (bakso dan sayur dalam chafing dish)
 Tombol **Pelajari lebih lanjut** →
 `https://tiskacatering.com/panduan/buka-puasa-anak-yatim-perusahaan?utm_source=google&utm_medium=organic&utm_campaign=gbp-bukber-yatim`
 
-## 6. Hampers Lebaran perusahaan — Senin, 15 Februari 2027
+## 6. Hampers Lebaran perusahaan — ⏰ terjadwal Senin, 15 Februari 2027 08.00
 
 Foto: `foto/06-hampers-lebaran.jpg` (hampers kue kering Lebaran 2023: nastar, kaastengels, putri salju)
 
@@ -114,7 +114,7 @@ Foto: `foto/06-hampers-lebaran.jpg` (hampers kue kering Lebaran 2023: nastar, ka
 Tombol **Pelajari lebih lanjut** →
 `https://tiskacatering.com/panduan/hampers-lebaran-perusahaan?utm_source=google&utm_medium=organic&utm_campaign=gbp-hampers-lebaran`
 
-## 7. Open house Lebaran — Senin, 22 Februari 2027
+## 7. Open house Lebaran — ⏰ terjadwal Senin, 22 Februari 2027 08.00
 
 Foto: `foto/07-open-house-lebaran.jpg` (gerabah ketupat, opor, sambal goreng, halal bihalal 2025)
 
@@ -127,7 +127,7 @@ Foto: `foto/07-open-house-lebaran.jpg` (gerabah ketupat, opor, sambal goreng, ha
 Tombol **Pelajari lebih lanjut** →
 `https://tiskacatering.com/panduan/menu-open-house-lebaran?utm_source=google&utm_medium=organic&utm_campaign=gbp-open-house`
 
-## 8. Halal bihalal kantor — Senin, 1 Maret 2027
+## 8. Halal bihalal kantor — ⏰ terjadwal Senin, 1 Maret 2027 08.00
 
 Foto: `foto/08-halal-bihalal-kantor.jpg` (tamu di meja hidangan, halal bihalal korporat)
 
