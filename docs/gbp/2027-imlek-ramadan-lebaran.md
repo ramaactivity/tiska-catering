@@ -1,5 +1,8 @@
 # Postingan Google Business Profile — Imlek, Ramadan & Lebaran 2027
 
+Form posting bisa dibuka langsung (akun catering.tiska = authuser 5):
+https://www.google.com/local/business/6920030908478463005/promote/updates/add?authuser=5
+
 Disusun 22 Des 2026 dari riset `docs/riset/2026-12-22-ramadan-lebaran-imlek.md` §7C. Semua fakta diambil dari artikel
 panduan dan halaman layanan yang sudah tayang (sumbernya pricelist & S&K Tiska Ops). Tanpa harga.
 
@@ -12,8 +15,9 @@ panduan dan halaman layanan yang sudah tayang (sumbernya pricelist & S&K Tiska O
    pembaruan** (atau business.google.com → profil Tiska → Postingan).
 2. Pilih jenis **Pembaruan**. Unggah foto dari `docs/gbp/foto/` (nomor sama dengan nomor postingan, 1200×900 px).
 3. Tempel teks postingan apa adanya.
-4. Tombol: **Pelajari lebih lanjut** → tempel tautan di bawah tiap postingan.
-5. Posting. Status "Ditinjau" biasanya berubah menjadi "Aktif" dalam beberapa jam. Kalau ditolak, ikon tanda tanya di
+4. Tombol: **Pelajari lebih lanjut** (UI Inggris: Add more details → Button → **Learn more**) → tempel tautan di bawah tiap postingan.
+5. Mau tayang di tanggalnya tanpa buka lagi? Nyalakan **Schedule this post** di form yang sama.
+6. Posting. Status "Ditinjau" biasanya berubah menjadi "Aktif" dalam beberapa jam. Kalau ditolak, ikon tanda tanya di
    sebelah status menyebut kebijakan yang dilanggar.
 
 **Aturan Google yang dipegang di semua draf:** tidak ada nomor telepon, email, atau akun media sosial di teks postingan
@@ -24,11 +28,11 @@ dibedakan di statistik situs.
 
 ---
 
-## 1. Hampers Imlek untuk klien — Senin, 4 Januari 2027
+## 1. Hampers Imlek untuk klien — ✅ diposting 22 Des 2026 (dipercepat dari 4 Jan)
 
 Foto: `foto/01-hampers-imlek.jpg` (dimsum dalam chafing dish, jamuan Imlek 2025)
 
-> Hampers Imlek untuk klien dan relasi sebaiknya tiba satu sampai dua minggu sebelum Tahun Baru Imlek, yang tahun ini jatuh pada Sabtu, 6 Februari 2027.
+> Hampers Imlek untuk klien dan relasi sebaiknya tiba satu sampai dua minggu sebelum Tahun Baru Imlek, yang jatuh pada Sabtu, 6 Februari 2027.
 >
 > Isi yang lazim dipilih adalah hidangan bermakna baik: kue keranjang, mi panjang umur, dimsum, kue mangkok, dan onde-onde. Rantang hidangan siap santap cocok untuk penerima utama yang makan malam bersama keluarga. Dimsum dalam box cocok dikirim ke kantor. Kue kering paling aman untuk penerima di banyak alamat.
 >
