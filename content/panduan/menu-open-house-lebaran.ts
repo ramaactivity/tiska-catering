@@ -13,7 +13,7 @@ const artikel: Panduan = {
   sampul: "/panduan/menu-open-house-lebaran.jpg",
   sampulAlt: "Deretan gerabah berisi ketupat, sayur labu siam, opor ayam, sambal goreng printil, dan telur pindang di meja prasmanan Lebaran",
   terkait: ["/layanan/acara-privat", "/area/jakarta"],
-  isi: `Open house Lebaran berbeda dari jamuan biasa. Tidak ada jam makan yang sama untuk semua tamu: tetangga datang pagi, rekan kerja datang siang, kerabat jauh datang sore. Tuan rumah perlu menyiapkan hidangan yang tetap layak disantap dari tamu pertama sampai tamu terakhir. Panduan ini membahas menu open house Lebaran: hidangan yang biasa ada, pilihan selain opor, cara menghitung porsi untuk tamu yang datang bergelombang, dan cara mengatur meja. Contohnya kami ambil dari [katering acara privat](/layanan/acara-privat) dan jamuan Lebaran yang kami siapkan, termasuk sajian ketupat, opor ayam, sayur labu siam, sambal goreng printil, dan telur pindang dalam gerabah di halal bihalal Indosat 2025 seperti pada foto di atas.
+  isi: `Open house Lebaran berbeda dari jamuan biasa. Tidak ada jam makan yang sama untuk semua tamu: tetangga datang pagi, rekan kerja datang siang, kerabat jauh datang sore. Tuan rumah perlu menyiapkan hidangan yang tetap layak disantap dari tamu pertama sampai tamu terakhir. Panduan ini membahas menu open house Lebaran: hidangan yang biasa ada, pilihan selain opor, cara menghitung porsi untuk tamu yang datang bergelombang, dan cara mengatur meja. Contohnya kami ambil dari [katering acara privat](/layanan/acara-privat) dan jamuan Lebaran yang kami siapkan, termasuk sajian ketupat, opor ayam, sayur labu siam, sambal goreng printil, dan telur pindang dalam gerabah di halal bihalal Indosat 2025 seperti pada foto di atas, serta open house Idulfitri 2026 di Rumah Dinas Wali Kota Bogor.
 
 ## Apa itu open house Lebaran?
 
@@ -79,6 +79,12 @@ Beberapa hal sederhana membuat open house berjalan lancar dari pagi sampai sore:
 - **Siapkan piring yang cukup** dan petugas yang mengganti piring kotor, karena tamu datang terus-menerus.
 - **Sediakan meja dan kursi untuk tamu lansia**, sehingga mereka tidak perlu makan sambil berdiri.
 
+## Apakah katering bisa melayani open house tepat di hari raya?
+
+Bisa, tetapi persiapannya lebih panjang dari acara biasa. Selama ini dapur Tiska selalu libur pada hari raya Idulfitri. Pada Lebaran 2026, untuk pertama kalinya kami membuka dapur tepat di hari Lebaran, untuk open house Idulfitri di Rumah Dinas Wali Kota Bogor. Hidangan disajikan secara prasmanan dan gubukan di bawah tenda di halaman, sementara tamu datang silih berganti sepanjang hari.
+
+Yang paling menentukan justru terjadi jauh sebelum hari raya. Kru perlu dipastikan bersedia menunda mudik, dan bahan baku harus sudah tersedia sebelum pasar tutup menjelang Lebaran. Karena itu, bila open house Anda jatuh pada hari pertama atau kedua Lebaran, sampaikan tanggalnya sejak awal pembicaraan, bersama perkiraan jumlah tamu dan jam terbuka rumah.
+
 ## Kapan memesan katering open house Lebaran 2027?
 
 Idulfitri 1448 H diperkirakan jatuh sekitar 10 sampai 11 Maret 2027. Open house biasanya berlangsung pada hari raya dan akhir pekan setelahnya, bersamaan dengan musim halal bihalal kantor. Pesan katering minimal 30 hari sebelum acara, dan tanyakan ketersediaan untuk tanggal hari raya sejak awal, karena jadwal dapur dan kru di hari raya terbatas.
@@ -100,6 +106,10 @@ Katalog Ramadan dan Lebaran Tiska dibuka dengan masa pemesanan terbatas setiap t
     {
       q: "Bagaimana menghitung porsi open house?",
       a: "Hitung dari perkiraan seluruh tamu yang makan sepanjang acara, bukan yang hadir bersamaan, tambahkan cadangan 5 sampai 10 persen, lalu bagi menjadi dua gelombang sajian bila acara lebih dari empat jam.",
+    },
+    {
+      q: "Apakah katering bisa melayani open house di hari Lebaran?",
+      a: "Bisa, dengan persiapan lebih awal. Pada Lebaran 2026, Tiska untuk pertama kalinya membuka dapur tepat di hari raya untuk open house Idulfitri di Rumah Dinas Wali Kota Bogor. Sampaikan tanggal dan perkiraan jumlah tamu sejak awal pemesanan.",
     },
     {
       q: "Berapa lama hidangan open house boleh tersaji di meja?",

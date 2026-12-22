@@ -10,7 +10,7 @@ const artikel: Panduan = {
   kategori: "Korporat",
   keyword: "membandingkan penawaran catering",
   terbit: "2026-12-04",
-  diperbarui: "2026-12-15",
+  diperbarui: "2026-12-22",
   sampul: "/panduan/membandingkan-penawaran-catering.jpg",
   sampulAlt: "Deretan chafing dish di meja prasmanan acara kantor",
   terkait: ["/layanan/katering-korporat", "/area/depok-bekasi"],
@@ -91,7 +91,7 @@ Bila hasil test food sudah ada, sertakan catatan singkat dari peserta yang ikut 
     },
     {
       q: "Apakah harga catering Tiska sudah termasuk pajak?",
-      a: "Seluruh harga dikenakan pajak PB1 sebesar 10%. Service charge dan biaya pengiriman dihitung terpisah dari harga menu, menyesuaikan lokasi dan jumlah pesanan.",
+      a: "Harga paket prasmanan dan nasi box sudah termasuk pajak PB1 sebesar 10%; untuk tumpeng dan tampahan, PB1 dihitung terpisah. Service charge dan biaya pengiriman dihitung terpisah dari harga menu, menyesuaikan lokasi dan jumlah pesanan.",
     },
     {
       q: "Berapa lama durasi layanan standar catering Tiska?",

@@ -202,6 +202,9 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
   dan FAQ situs (lib/content.ts) menulis "Seluruh harga dikenakan PB1 10%". Pricelist 09 (iftar), 12 (meeting), 16 (ATF) = nett.
   Artikel lama yang menulis "sudah termasuk PB1": rab-konsumsi-rapat, nasi-box-rapat, pencatatan-biaya-konsumsi-rapat, istilah-katering,
   menu-catering-syukuran. Artikel baru ditulis netral. **Perlu keputusan Rama mana yang benar** sebelum artikel lama dikoreksi.
+  **Diputuskan 22 Des:** Rama — S&K di Tiska Ops jadi acuan. Prasmanan & box sudah termasuk PB1; tumpeng/tampahan PB1 terpisah.
+  Dikoreksi: FAQ situs (lib/content.ts, content-en.ts, landing.ts), pajak-catering-perusahaan, membandingkan-penawaran-catering,
+  menu-catering-harian-kantor; rab-buka-puasa-bersama diberi kalimat Tiska. Service charge belum diubah (S&K ambigu, tunggu Rama).
 
 ## 8. Butuh jawaban Rama
 

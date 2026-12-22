@@ -597,7 +597,7 @@ export const faqCategories: typeof id.faqCategories = [
         q: "Are there taxes or other charges beyond the menu price?",
         a: [
           {
-            p: "Yes. All prices are subject to 10% Restaurant Tax (PB1), and menu prices may change from time to time. Standard service covers an event duration of 4–6 hours (counted from arrival on site); events outside Greater Jakarta incur an additional transport fee as required.",
+            p: "Buffet and boxed meal packages already include the 10% Restaurant Tax (PB1). For tumpeng and tampah platters, PB1 and delivery are charged separately. Menu prices may change from time to time. Standard service covers an event duration of 4–6 hours (counted from arrival on site); events outside Greater Jakarta incur an additional transport fee as required.",
           },
         ],
       },
@@ -613,7 +613,7 @@ export const faqCategories: typeof id.faqCategories = [
         q: "What about boxed orders — are there extra charges?",
         a: [
           {
-            p: "There are no extra charges. Boxed orders require a minimum of 25 boxes and are subject to 10% PB1 tax.",
+            p: "There are no extra charges. Boxed orders require a minimum of 25 boxes, and prices already include the 10% PB1 tax.",
           },
         ],
       },

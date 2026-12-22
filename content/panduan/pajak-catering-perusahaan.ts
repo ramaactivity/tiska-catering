@@ -10,7 +10,7 @@ const artikel: Panduan = {
   kategori: "Korporat",
   keyword: "pajak catering perusahaan",
   terbit: "2026-12-04",
-  diperbarui: "2026-12-15",
+  diperbarui: "2026-12-22",
   sampul: "/panduan/pajak-catering-perusahaan.jpg",
   sampulAlt: "Meja prasmanan kantor dengan rangkaian bunga dan taplak motif batik",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-pusat"],
@@ -32,7 +32,7 @@ Beberapa hal yang perlu diketahui:
 - **Dipungut oleh vendor.** Pajak ini dibayar oleh konsumen melalui tagihan, lalu disetorkan vendor ke pemerintah daerah.
 - **Nama di tagihan bisa berbeda.** Sebagian vendor masih menulis PB1, sebagian menulis PBJT atau pajak restoran. Maknanya sama.
 
-Di Tiska, seluruh harga dikenakan pajak PB1 sebesar 10%, termasuk pesanan dalam bentuk box, dan angkanya tercantum terpisah dalam penawaran.
+Di Tiska, harga paket prasmanan dan nasi box sudah termasuk PB1 sebesar 10%, sehingga tidak ada pajak daerah yang ditambahkan lagi di tagihan. Untuk tumpeng dan tampahan, PB1 10% dihitung terpisah dari harga.
 
 ## Apakah pembayaran katering dipotong PPh 23?
 
@@ -98,7 +98,7 @@ Penjelasan dalam panduan ini merujuk pada ulasan pajak katering dari [DDTC News]
     },
     {
       q: "Berapa tarif PB1 atau PBJT untuk catering?",
-      a: "Paling tinggi 10% menurut UU HKPD, dengan besaran yang ditetapkan peraturan daerah. Di Tiska, seluruh harga dikenakan PB1 sebesar 10%.",
+      a: "Paling tinggi 10% menurut UU HKPD, dengan besaran yang ditetapkan peraturan daerah. Di Tiska, harga paket prasmanan dan nasi box sudah termasuk PB1 10%; untuk tumpeng dan tampahan, PB1 dihitung terpisah.",
     },
     {
       q: "Berapa persen PPh 23 untuk jasa catering?",

@@ -793,7 +793,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Apakah ada pajak atau biaya lain di luar harga menu?",
         a: [
           {
-            p: "Ya. Seluruh harga dikenakan Pajak Restoran (PB1) 10%, dan harga menu dapat menyesuaikan sewaktu-waktu. Standar layanan berlaku untuk durasi acara 4–6 jam (terhitung sejak tiba di lokasi); untuk acara di luar Jabodetabek dikenakan tambahan bea transportasi sesuai kebutuhan.",
+            p: "Harga paket prasmanan dan nasi box sudah termasuk Pajak Restoran (PB1) 10%. Untuk tumpeng dan tampahan, PB1 10% dan ongkos kirim dihitung terpisah. Harga menu dapat menyesuaikan sewaktu-waktu. Standar layanan berlaku untuk durasi acara 4–6 jam (terhitung sejak tiba di lokasi); untuk acara di luar Jabodetabek dikenakan tambahan bea transportasi sesuai kebutuhan.",
           },
         ],
       },
@@ -809,7 +809,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Bagaimana dengan pesanan bentuk box — ada biaya tambahan?",
         a: [
           {
-            p: "Tidak ada biaya tambahan. Pesanan khusus bentuk box minimal 25 box dan dikenakan pajak PB1 sebesar 10%.",
+            p: "Tidak ada biaya tambahan. Pesanan khusus bentuk box minimal 25 box, dan harganya sudah termasuk pajak PB1 sebesar 10%.",
           },
         ],
       },

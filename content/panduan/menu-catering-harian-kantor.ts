@@ -10,6 +10,7 @@ const artikel: Panduan = {
   kategori: "Korporat",
   keyword: "menu catering harian kantor",
   terbit: "2026-12-04",
+  diperbarui: "2026-12-22",
   sampul: "layanan.7",
   sampulAlt: "Nasi kotak lengkap untuk makan siang harian karyawan",
   terkait: ["/layanan/katering-korporat", "/area/jakarta-timur"],
@@ -65,7 +66,7 @@ Dapur Tiska berada di Bogor dan melayani kantor di seluruh Jakarta. Cara kami me
 
 ## Berapa minimum pesanan dan bagaimana mengubah jumlahnya?
 
-Di Tiska, pesanan dalam bentuk box minimal 25 box dan dikenakan pajak PB1 sebesar 10%. Jumlah karyawan yang makan sering berubah karena cuti, dinas luar, atau rapat di luar kantor. Perubahan jumlah pesanan nasi box dapat dilakukan paling lambat H-2 pada jam kantor, sehingga bagian GA bisa menyesuaikan pesanan dengan daftar hadir minggu berjalan.
+Di Tiska, pesanan dalam bentuk box minimal 25 box, dan harganya sudah termasuk pajak PB1 sebesar 10%. Jumlah karyawan yang makan sering berubah karena cuti, dinas luar, atau rapat di luar kantor. Perubahan jumlah pesanan nasi box dapat dilakukan paling lambat H-2 pada jam kantor, sehingga bagian GA bisa menyesuaikan pesanan dengan daftar hadir minggu berjalan.
 
 Biaya pengiriman berlaku untuk semua area dan menyesuaikan jarak lokasi serta jumlah pesanan. Rincian komponen biaya di luar harga menu dijelaskan di artikel [membaca biaya katering](/kabar/membaca-biaya-katering).
 
@@ -85,7 +86,7 @@ Untuk vendor yang akan menjadi rekanan tetap, daftar dokumen dan ketentuan di [s
   faq: [
     {
       q: "Berapa minimum pesanan katering harian kantor di Tiska?",
-      a: "Pesanan dalam bentuk box minimal 25 box dan dikenakan pajak PB1 sebesar 10%. Perubahan jumlah dapat dilakukan paling lambat H-2 pada jam kantor.",
+      a: "Pesanan dalam bentuk box minimal 25 box, dan harganya sudah termasuk pajak PB1 sebesar 10%. Perubahan jumlah dapat dilakukan paling lambat H-2 pada jam kantor.",
     },
     {
       q: "Seberapa sering menu katering harian sebaiknya diganti?",
