@@ -63,7 +63,7 @@ Seluruh hidangan Tiska diolah di dapur bersertifikat Halal Indonesia. Bila Anda 
 
 ## Bagaimana menyajikan iftar untuk banyak orang?
 
-Tantangan terbesar acara iftar adalah waktu. Semua peserta berbuka di menit yang sama, sehingga takjil harus sudah ada di meja atau di tangan peserta sebelum azan, bukan baru dibagikan saat azan berkumandang. Untuk peserta yang banyak, takjil bisa diletakkan per meja atau dibagikan dalam mangkuk kecil menjelang akhir tausiyah.
+Tantangan terbesar acara iftar adalah waktu. Semua peserta berbuka di menit yang sama, sehingga takjil harus sudah ada di meja atau di tangan peserta sebelum azan, bukan baru dibagikan saat azan berkumandang. Untuk peserta yang banyak, takjil bisa diletakkan per meja atau dibagikan dalam mangkuk kecil menjelang akhir tausiyah. Bila peserta tersebar di beberapa ruangan, takjil yang dikemas per orang lebih praktis; isinya kami bahas di [takjil box](/panduan/takjil-box).
 
 Hidangan utama bisa disajikan secara prasmanan, dengan beberapa gubukan seperti soto atau bakso agar antrean menyebar. Bedanya kami jelaskan di [beda prasmanan dan gubukan](/panduan/beda-prasmanan-dan-gubukan). Bila ruangan terbatas atau peserta perlu segera pulang, nasi box juga bisa dipilih. Rundown lengkap dari tausiyah sampai penutupan ada di [buka puasa bersama kantor](/panduan/buka-puasa-bersama-kantor).
 

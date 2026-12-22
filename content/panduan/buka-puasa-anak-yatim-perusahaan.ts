@@ -43,7 +43,7 @@ Sajikan sambal dan saus pedas terpisah agar anak bisa memilih sendiri. Pilih lau
 Format hidangan bergantung pada tempat acara:
 
 - **Prasmanan dengan stall** cocok bila anak-anak, karyawan, dan pengurus berbuka bersama di satu tempat. Stall seperti bakso atau siomay membuat suasana lebih hidup, dan anak-anak senang memilih sendiri. Perbedaan kedua format ini kami bahas di [beda prasmanan dan gubukan](/panduan/beda-prasmanan-dan-gubukan).
-- **Nasi box** cocok bila hidangan dikirim ke beberapa panti sekaligus, atau bila acara berbuka diadakan di yayasan dengan ruang terbatas. Pesanan box di Tiska minimal 25 box, dan isinya baik dikonsumsi dalam empat jam sejak diterima. Aturan praktisnya ada di [nasi box rapat](/panduan/nasi-box-rapat).
+- **Nasi box** cocok bila hidangan dikirim ke beberapa panti sekaligus, atau bila acara berbuka diadakan di yayasan dengan ruang terbatas. Pesanan box di Tiska minimal 25 box, dan isinya baik dikonsumsi dalam empat jam sejak diterima. Aturan praktisnya ada di [nasi box rapat](/panduan/nasi-box-rapat), dan isi takjil yang dikemas per anak kami bahas di [takjil box](/panduan/takjil-box).
 - **Hidangan berkuah dalam dandang** bisa menjadi pilihan untuk dikirim ke panti dengan keluarga besar. Paket seperti Hampers Sedandang Tiska berisi bakso malang, miesoa, atau mie kari untuk empat sampai sepuluh porsi.
 
 ## Bagaimana mengatur waktu menjelang magrib?

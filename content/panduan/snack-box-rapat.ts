@@ -80,6 +80,8 @@ Untuk gedung perkantoran di [Jakarta](/area/jakarta), perhitungkan juga waktu an
 - **Simpan di tempat sejuk.** Jauhkan dari sinar matahari langsung dan ruangan tanpa pendingin udara.
 - **Pisahkan pesanan khusus.** Bila ada peserta vegetarian atau dengan pantangan tertentu, minta vendor memberi tanda pada box tersebut agar tidak tertukar.
 
+Selama Ramadan, snack box yang sama bisa diisi kurma dan hidangan manis untuk karyawan yang berbuka di kantor. Pilihan isi dan jadwal kirimnya kami bahas di [takjil box](/panduan/takjil-box).
+
 ## Snack box atau coffee break prasmanan?
 
 Snack box praktis untuk ruang rapat kecil dan peserta yang tidak meninggalkan kursinya. Coffee break prasmanan lebih cocok untuk rapat panjang, seminar, atau acara dengan jeda yang jelas, karena kopi dan teh disajikan hangat dan peserta bisa memilih sendiri. Perbandingan lengkapnya ada di [menu coffee break rapat](/panduan/menu-coffee-break-rapat).

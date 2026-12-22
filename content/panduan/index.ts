@@ -41,6 +41,7 @@ import iftarAdalah from "./iftar-adalah.ts";
 import menuHalalBihalalKeluargaBesar from "./menu-halal-bihalal-keluarga-besar.ts";
 import menuOpenHouseLebaran from "./menu-open-house-lebaran.ts";
 import nasiKebuliUntukBerapaOrang from "./nasi-kebuli-untuk-berapa-orang.ts";
+import takjilBox from "./takjil-box.ts";
 
 // Registri panduan. Tambah artikel baru di sini; tayang otomatis saat tanggal `terbit` (WIB) tiba.
 // Jadwal & rencana topik: docs/09-artikel-seo-geo.md.
@@ -87,4 +88,5 @@ export const semuaPanduan: Panduan[] = [
   menuHalalBihalalKeluargaBesar,
   menuOpenHouseLebaran,
   nasiKebuliUntukBerapaOrang,
+  takjilBox,
 ];

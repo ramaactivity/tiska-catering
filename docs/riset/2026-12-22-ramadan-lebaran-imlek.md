@@ -158,7 +158,7 @@ Ringkasan AI (AI Overview) muncul di **ke-15 kueri**, termasuk yang komersial. T
 | 3 | `iftar-adalah` | iftar adalah · beda iftar dan takjil · takjil atau ta'jil · menu iftar untuk acara kantor | kueri definisi = tempat dikutip AI; iftar indeks 105 (puncak 1.102); menu Iftar Western nyata (pricelist 09) | — | Jum 8 Jan |
 | 4 | `menu-halal-bihalal-keluarga-besar` | menu halal bihalal keluarga besar · menu prasmanan halal bihalal · halal bihalal 100–300 orang | halaman 1 berisi PDF Scribd "250 porsi"; kategori Acara Keluarga | Daftar menu + hitungan porsi (Excel) | Sel 12 Jan |
 | 5 | `menu-open-house-lebaran` | menu open house lebaran · menu lebaran untuk tamu · catering open house | tidak ada pesaing yang menghitung porsi untuk tamu yang datang bergelombang; aturan 4 jam penyajian Tiska relevan | — | Jum 15 Jan |
-| 6 | `takjil-box` | takjil box · snack box takjil · isi snack box takjil | puncak takjil 1.464; **menunggu konfirmasi** apakah Tiska menjual takjil box terpisah | — | setelah Rama jawab |
+| 6 | `takjil-box` | takjil box · snack box takjil · isi snack box takjil | puncak takjil 1.464; bukti snack box takjil Ramadan 2024 di Drive | — | ✅ tayang 22 Des |
 | 7 | `nasi-kebuli-untuk-berapa-orang` | 1 kg nasi kebuli untuk berapa orang · nasi kebuli bogor | pola "tumpeng untuk berapa orang"; ukuran 4–6 / 10–12 / kendil 10 orang dari pricelist 10 | — | kandidat, SERP belum dicek |
 
 Semua artikel menaut ke /layanan/katering-korporat atau /layanan/tumpeng-dan-hampers, dan saling menaut dengan artikel
@@ -196,7 +196,10 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
 - 22 Des: **#3 `iftar-adalah` dan #4 `menu-halal-bihalal-keluarga-besar` tayang** ("lanjut" Rama). Freebie Excel porsi halal bihalal belum dibuat
   (artikel menautkan ke menghitung-porsi-prasmanan). Tautan masuk dari buka-puasa-bersama-kantor, halal-bihalal-kantor, menghitung-porsi-prasmanan.
 - 22 Des: **#5 `menu-open-house-lebaran` dan #7 `nasi-kebuli-untuk-berapa-orang` tayang**. SERP nasi kebuli dicek (2 kueri SerpApi):
-  halaman 1 hanya video/marketplace/Cookpad, AI Overview menjawab "10–12 porsi per kg". Tersisa #6 `takjil-box` (menunggu Rama).
+  halaman 1 hanya video/marketplace/Cookpad, AI Overview menjawab "10–12 porsi per kg". #6 `takjil-box` menyusul.
+- 22 Des: **#6 `takjil-box` tayang** ("lanjut artikel takjil box" Rama). Dibingkai sebagai snack box berisi takjil: pricelist tidak punya
+  produk bernama takjil box, tetapi Drive 006/001. MARCH 2024 mendokumentasikan "Snack box (Takjil & Buko pandan mangga)" dan
+  002. APRIL 2024/003. Kolak. Isi dari pricelist 03 (snack box reguler 3 kue + air 220 ml), 09 (takjil iftar), 10 (dawet botol, puding).
 - **Temuan saat menulis — PB1 tidak konsisten:** `syarat.json` Tiska Ops (harga_buffet, harga_box) menulis "sudah termasuk PB-1 (10%)",
   tetapi PDF pricelist 01 (JKT), 02 (Bogor), dan 04 (box) bertanda "++" / "Harga belum termasuk Service Charge & PB-1" / "akan dikenakan PB-1",
   dan FAQ situs (lib/content.ts) menulis "Seluruh harga dikenakan PB1 10%". Pricelist 09 (iftar), 12 (meeting), 16 (ATF) = nett.
@@ -213,6 +216,6 @@ musiman yang sudah ada. Jangan tulis tahun di judul panduan acara (#1–#5); unt
 
 1. **Ramadan 2026**: folder Drive Feb–Mar 2026 kosong. Ada bukber/halal bihalal korporat tahun ini yang tidak didokumentasikan?
    (Kalau ada, nama klien + jenis acara boleh disebut di artikel, sesuai aturan nama klien.)
-2. **Takjil box**: apakah Tiska menjual takjil box / snack box takjil terpisah dari paket iftar? Isinya apa?
+2. ~~**Takjil box**~~ — artikel tayang 22 Des sebagai snack box berisi takjil (bukti Drive Ramadan 2024); Rama cukup koreksi kalau tidak lagi dijual.
 3. **Halaman musiman `/layanan/catering-buka-puasa`** (§7C): boleh dibuat?
 4. **Tautan dari/ke artikel Tetra** (§7C): boleh?
